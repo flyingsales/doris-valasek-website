@@ -1,0 +1,8 @@
+# Fertige Website: wird bei jedem Veröffentlichen neu gebaut
+/public/
+# Lokale Dateien
+quelle/daten/protokoll/
+quelle/daten/roh/
+node_modules/
+.claude/settings.local.json
+*.log

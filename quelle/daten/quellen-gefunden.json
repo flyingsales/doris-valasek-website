@@ -1,0 +1,3861 @@
+{
+ "stand": "2026-12-07",
+ "geprueft": 413,
+ "quellen": [
+  {
+   "name": "jsvp-aargau.ch",
+   "host": "jsvp-aargau.ch",
+   "kanton": "AG",
+   "typ": "html",
+   "url": "https://www.jsvp-aargau.ch/calendar/termine-jsvp-aargau-liste/"
+  },
+  {
+   "name": "svp-bezirkbaden.ch",
+   "host": "svp-bezirkbaden.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirkbaden.ch/termine/"
+  },
+  {
+   "name": "svp-bezirkbremgarten.ch",
+   "host": "svp-bezirkbremgarten.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirkbremgarten.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-brugg.ch",
+   "host": "svp-bezirk-brugg.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-brugg.ch/termine/"
+  },
+  {
+   "name": "svp-kulm.ch",
+   "host": "svp-kulm.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-kulm.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-laufenburg.ch",
+   "host": "svp-bezirk-laufenburg.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-laufenburg.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-lenzburg.ch",
+   "host": "svp-bezirk-lenzburg.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-lenzburg.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-rheinfelden.ch",
+   "host": "svp-bezirk-rheinfelden.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-rheinfelden.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-zofingen.ch",
+   "host": "svp-bezirk-zofingen.ch",
+   "kanton": "AG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-zofingen.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-zurzach.ch",
+   "host": "svp-bezirk-zurzach.ch",
+   "kanton": "AG",
+   "typ": "html",
+   "url": "https://www.svp-bezirk-zurzach.ch/termine/"
+  },
+  {
+   "name": "svp-rehag.ch",
+   "host": "svp-rehag.ch",
+   "kanton": "BL",
+   "typ": "html",
+   "url": "https://svp-rehag.ch/schweiz-eu-der-vertrag-und-seine-folgen-informationsveranstaltung-mit-adrian-amstutz/"
+  },
+  {
+   "name": "svp-riehen.ch",
+   "host": "svp-riehen.ch",
+   "kanton": "BS",
+   "typ": "svp",
+   "url": "https://www.svp-riehen.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-senioren.ch",
+   "host": "svp-senioren.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-senioren.ch/termine/"
+  },
+  {
+   "name": "svp-wahlkreisverband-thun.ch",
+   "host": "svp-wahlkreisverband-thun.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-wahlkreisverband-thun.ch/termine/"
+  },
+  {
+   "name": "svp-heimberg.ch",
+   "host": "svp-heimberg.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-heimberg.ch/termine/"
+  },
+  {
+   "name": "svp-hilterfingen.ch",
+   "host": "svp-hilterfingen.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://svp-hilterfingen.ch/agenda.php"
+  },
+  {
+   "name": "svp-oberhofen.ch",
+   "host": "svp-oberhofen.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://www.svp-oberhofen.ch/index.php/termine/termine-der-sektion"
+  },
+  {
+   "name": "svp-seftigen.ch",
+   "host": "svp-seftigen.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://www.svp-seftigen.ch/termine"
+  },
+  {
+   "name": "svp-sigriswil.ch",
+   "host": "svp-sigriswil.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-sigriswil.ch/termine/"
+  },
+  {
+   "name": "svp-steffisburg.ch",
+   "host": "svp-steffisburg.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-steffisburg.ch/termine/"
+  },
+  {
+   "name": "svp-stockhorn.ch",
+   "host": "svp-stockhorn.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://svp-stockhorn.ch/veranstaltungen-der-sektion-2024/svp-ausflug-sektion-stockhorn-2024"
+  },
+  {
+   "name": "svp-uetendorf.ch",
+   "host": "svp-uetendorf.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-uetendorf.ch/termine/"
+  },
+  {
+   "name": "svp-uttigen.ch",
+   "host": "svp-uttigen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-uttigen.ch/termine-uebersicht/"
+  },
+  {
+   "name": "svp-mittelland-sued.ch",
+   "host": "svp-mittelland-sued.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-mittelland-sued.ch/termine/"
+  },
+  {
+   "name": "svp-belp.ch",
+   "host": "svp-belp.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-belp.ch/termine/"
+  },
+  {
+   "name": "svp-koeniz.ch",
+   "host": "svp-koeniz.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-koeniz.ch/termine/"
+  },
+  {
+   "name": "svp-muensingen.ch",
+   "host": "svp-muensingen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-muensingen.ch/termine/"
+  },
+  {
+   "name": "svp-schwarzenburg.ch",
+   "host": "svp-schwarzenburg.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-schwarzenburg.ch/termine/"
+  },
+  {
+   "name": "svp-toffen.ch",
+   "host": "svp-toffen.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://www.svp-toffen.ch/kopie-von-termine"
+  },
+  {
+   "name": "svp-wichtrach.ch",
+   "host": "svp-wichtrach.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-wichtrach.ch/termine/"
+  },
+  {
+   "name": "svp-burgdorf.ch",
+   "host": "svp-burgdorf.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-burgdorf.ch/termine/"
+  },
+  {
+   "name": "svp-ersigen.ch",
+   "host": "svp-ersigen.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://www.svp-ersigen.ch/agenda"
+  },
+  {
+   "name": "svp-hasle.ch",
+   "host": "svp-hasle.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-hasle.ch/termine/"
+  },
+  {
+   "name": "svp-lauperswil.ch",
+   "host": "svp-lauperswil.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-lauperswil.ch/termine/"
+  },
+  {
+   "name": "svp-luetzelflueh.ch",
+   "host": "svp-luetzelflueh.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-luetzelflueh.ch/termine/"
+  },
+  {
+   "name": "svp-stadt-bern.ch",
+   "host": "svp-stadt-bern.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-stadt-bern.ch/agenda/termine-der-sektion/"
+  },
+  {
+   "name": "svp-mittelland-nord.ch",
+   "host": "svp-mittelland-nord.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-mittelland-nord.ch/termine-2/"
+  },
+  {
+   "name": "svp-fraubrunnen.ch",
+   "host": "svp-fraubrunnen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-fraubrunnen.ch/aktuelles/termine/"
+  },
+  {
+   "name": "svp-jegenstorf.ch",
+   "host": "svp-jegenstorf.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-jegenstorf.ch/termine/"
+  },
+  {
+   "name": "svp-kirchlindach.ch",
+   "host": "svp-kirchlindach.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-kirchlindach.ch/termine/"
+  },
+  {
+   "name": "svp-laupen.ch",
+   "host": "svp-laupen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-laupen.ch/termine/"
+  },
+  {
+   "name": "svp-moosseedorf.ch",
+   "host": "svp-moosseedorf.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-moosseedorf.ch/termine-der-sektion/"
+  },
+  {
+   "name": "svp-ostermundigen.ch",
+   "host": "svp-ostermundigen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-ostermundigen.ch/termine/"
+  },
+  {
+   "name": "svp-vechigen.ch",
+   "host": "svp-vechigen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-vechigen.ch/termine/"
+  },
+  {
+   "name": "svp-zollikofen.ch",
+   "host": "svp-zollikofen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-zollikofen.ch/termine/"
+  },
+  {
+   "name": "svp-seeland.ch",
+   "host": "svp-seeland.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-seeland.ch/termine/"
+  },
+  {
+   "name": "svp-aarberg.ch",
+   "host": "svp-aarberg.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-aarberg.ch/termine/"
+  },
+  {
+   "name": "svp-bueren.ch",
+   "host": "svp-bueren.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-bueren.ch/termine/"
+  },
+  {
+   "name": "svp-ins.ch",
+   "host": "svp-ins.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-ins.ch/termine/"
+  },
+  {
+   "name": "svp-jolimont.ch",
+   "host": "svp-jolimont.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-jolimont.ch/termine/"
+  },
+  {
+   "name": "svp-lyss-busswil.ch",
+   "host": "svp-lyss-busswil.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-lyss-busswil.ch/termine/"
+  },
+  {
+   "name": "svp-nidau.ch",
+   "host": "svp-nidau.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://www.svp-nidau.ch/news/offentlicher-anlass-mit-adrian-amstutz-zum-eu-unterwerfungsvertrag"
+  },
+  {
+   "name": "svp-schuepfen.ch",
+   "host": "svp-schuepfen.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://www.svp-schuepfen.ch/termine/svp-uebeschi-svp-bi-de-luet-sessionsrueckblick/"
+  },
+  {
+   "name": "svp-seedorf.ch",
+   "host": "svp-seedorf.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-seedorf.ch/termine/"
+  },
+  {
+   "name": "svp-sutzlattrigen.ch",
+   "host": "svp-sutzlattrigen.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-sutzlattrigen.ch/termine/"
+  },
+  {
+   "name": "svp-worben.ch",
+   "host": "svp-worben.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-worben.ch/termine/"
+  },
+  {
+   "name": "svp-oberaargau.ch",
+   "host": "svp-oberaargau.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://svp-oberaargau.ch/termine/termine-wahlkreis/"
+  },
+  {
+   "name": "svp-herzogenbuchsee.ch",
+   "host": "svp-herzogenbuchsee.ch",
+   "kanton": "BE",
+   "typ": "html",
+   "url": "https://svp-herzogenbuchsee.ch/mitteilung/oeffentlicher-anlass-mit-bundesrat-albert-roesti/"
+  },
+  {
+   "name": "svp-langenthal.ch",
+   "host": "svp-langenthal.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-langenthal.ch/termine/"
+  },
+  {
+   "name": "svp-oberbipp.ch",
+   "host": "svp-oberbipp.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-oberbipp.ch/termine/"
+  },
+  {
+   "name": "svp-thunstetten-buetzberg.ch",
+   "host": "svp-thunstetten-buetzberg.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-thunstetten-buetzberg.ch/termine/"
+  },
+  {
+   "name": "svp-wiatfaru.ch",
+   "host": "svp-wiatfaru.ch",
+   "kanton": "BE",
+   "typ": "svp",
+   "url": "https://www.svp-wiatfaru.ch/termine/"
+  },
+  {
+   "name": "udc-fr.ch",
+   "host": "udc-fr.ch",
+   "kanton": "FR",
+   "typ": "svp",
+   "url": "https://www.udc-fr.ch/agenda/"
+  },
+  {
+   "name": "svp-sense.ch",
+   "host": "svp-sense.ch",
+   "kanton": "FR",
+   "typ": "svp",
+   "url": "https://www.svp-sense.ch/termine/"
+  },
+  {
+   "name": "jsvp-gr.ch",
+   "host": "jsvp-gr.ch",
+   "kanton": "GR",
+   "typ": "svp",
+   "url": "https://www.jsvp-gr.ch/termine/"
+  },
+  {
+   "name": "svp-chur.ch",
+   "host": "svp-chur.ch",
+   "kanton": "GR",
+   "typ": "html",
+   "url": "https://www.svp-chur.ch/veranstaltungen"
+  },
+  {
+   "name": "udc-valposchiavo.ch",
+   "host": "udc-valposchiavo.ch",
+   "kanton": "GR",
+   "typ": "svp",
+   "url": "https://www.udc-valposchiavo.ch/termine/"
+  },
+  {
+   "name": "svp-imboden.ch",
+   "host": "svp-imboden.ch",
+   "kanton": "GR",
+   "typ": "svp",
+   "url": "https://www.svp-gr.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-mittelpraettigau.ch",
+   "host": "svp-mittelpraettigau.ch",
+   "kanton": "GR",
+   "typ": "svp",
+   "url": "https://www.svp-gr.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-davos.ch",
+   "host": "svp-davos.ch",
+   "kanton": "GR",
+   "typ": "html",
+   "url": "https://www.svp-davos.ch/veranstaltungen"
+  },
+  {
+   "name": "svp-wahlkreisentlebuch.ch",
+   "host": "svp-wahlkreisentlebuch.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-wahlkreisentlebuch.ch/termine/"
+  },
+  {
+   "name": "svp-wahlkreishochdorf.ch",
+   "host": "svp-wahlkreishochdorf.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-wahlkreishochdorf.ch/termine/"
+  },
+  {
+   "name": "svp-wahlkreisluzernland.ch",
+   "host": "svp-wahlkreisluzernland.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-wahlkreisluzernland.ch/termine/"
+  },
+  {
+   "name": "svp-wahlkreissursee.ch",
+   "host": "svp-wahlkreissursee.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-wahlkreissursee.ch/termine/"
+  },
+  {
+   "name": "svp-wahlkreiswillisau.ch",
+   "host": "svp-wahlkreiswillisau.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-wahlkreiswillisau.ch/termine/"
+  },
+  {
+   "name": "svp-ebikon.ch",
+   "host": "svp-ebikon.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-lu.ch/termine/"
+  },
+  {
+   "name": "svp-hitzkirch.ch",
+   "host": "svp-hitzkirch.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-hitzkirch.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-kriens.ch",
+   "host": "svp-kriens.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-kriens.ch/termine/"
+  },
+  {
+   "name": "svp-root.ch",
+   "host": "svp-root.ch",
+   "kanton": "LU",
+   "typ": "html",
+   "url": "https://svp-root.ch/events-termine/"
+  },
+  {
+   "name": "svp-schenkon.ch",
+   "host": "svp-schenkon.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-schenkon.ch/termine/"
+  },
+  {
+   "name": "svp-sempach.ch",
+   "host": "svp-sempach.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-sempach.ch/termine/"
+  },
+  {
+   "name": "svp-wauwil.ch",
+   "host": "svp-wauwil.ch",
+   "kanton": "LU",
+   "typ": "svp",
+   "url": "https://www.svp-wauwil.ch/termine/"
+  },
+  {
+   "name": "svp-weggis.ch",
+   "host": "svp-weggis.ch",
+   "kanton": "LU",
+   "typ": "html",
+   "url": "https://www.svp-weggis.ch/termine"
+  },
+  {
+   "name": "svp-einsiedeln.ch",
+   "host": "svp-einsiedeln.ch",
+   "kanton": "SZ",
+   "typ": "html",
+   "url": "https://svp-einsiedeln.ch/veranstaltungen/"
+  },
+  {
+   "name": "svp-freienbach.ch",
+   "host": "svp-freienbach.ch",
+   "kanton": "SZ",
+   "typ": "html",
+   "url": "https://www.svp-freienbach.ch/termine"
+  },
+  {
+   "name": "svp-tuggen.ch",
+   "host": "svp-tuggen.ch",
+   "kanton": "SZ",
+   "typ": "html",
+   "url": "https://www.svp-tuggen.ch/agenda"
+  },
+  {
+   "name": "svp-morschach.ch",
+   "host": "svp-morschach.ch",
+   "kanton": "SZ",
+   "typ": "html",
+   "url": "https://www.svp-morschach.ch/termine"
+  },
+  {
+   "name": "svp-schwarzbubenland.ch",
+   "host": "svp-schwarzbubenland.ch",
+   "kanton": "SO",
+   "typ": "svp",
+   "url": "https://www.svp-schwarzbubenland.ch/termine/"
+  },
+  {
+   "name": "svp-bettlach.ch",
+   "host": "svp-bettlach.ch",
+   "kanton": "SO",
+   "typ": "svp",
+   "url": "https://www.svp-bettlach.ch/termine/"
+  },
+  {
+   "name": "svp-deitingen.ch",
+   "host": "svp-deitingen.ch",
+   "kanton": "SO",
+   "typ": "html",
+   "url": "https://www.svp-deitingen.ch/anlaesse-termine"
+  },
+  {
+   "name": "svp-gerlafingen.ch",
+   "host": "svp-gerlafingen.ch",
+   "kanton": "SO",
+   "typ": "html",
+   "url": "https://www.svp-gerlafingen.ch/termine/kantonale-mitgliederversammlung-16/"
+  },
+  {
+   "name": "svp-grenchen.ch",
+   "host": "svp-grenchen.ch",
+   "kanton": "SO",
+   "typ": "html",
+   "url": "https://svp-grenchen.ch/termine/"
+  },
+  {
+   "name": "svp-haerkingen.ch",
+   "host": "svp-haerkingen.ch",
+   "kanton": "SO",
+   "typ": "html",
+   "url": "https://www.svp-haerkingen.ch/termine/"
+  },
+  {
+   "name": "svp-hofstetten-flueh.ch",
+   "host": "svp-hofstetten-flueh.ch",
+   "kanton": "SO",
+   "typ": "svp",
+   "url": "https://www.svp-hofstetten-flueh.ch/termine/"
+  },
+  {
+   "name": "svp-leimental.ch",
+   "host": "svp-leimental.ch",
+   "kanton": "SO",
+   "typ": "svp",
+   "url": "https://www.svp-leimental.ch/termine/"
+  },
+  {
+   "name": "svp-rorschach.ch",
+   "host": "svp-rorschach.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-rorschach.ch/termine/"
+  },
+  {
+   "name": "svp-sarganserland.ch",
+   "host": "svp-sarganserland.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-sarganserland.ch/termine/"
+  },
+  {
+   "name": "svp-see-gaster.ch",
+   "host": "svp-see-gaster.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-see-gaster.ch/termine/"
+  },
+  {
+   "name": "svp-eschenbach-sg.ch",
+   "host": "svp-eschenbach-sg.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-eschenbach-sg.ch/termine/"
+  },
+  {
+   "name": "svp-uznach.ch",
+   "host": "svp-uznach.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-uznach.ch/termine/"
+  },
+  {
+   "name": "svp-rj.ch",
+   "host": "svp-rj.ch",
+   "kanton": "SG",
+   "typ": "html",
+   "url": "https://svp-rj.ch/agenda/"
+  },
+  {
+   "name": "svp-kreispartei-sg.ch",
+   "host": "svp-kreispartei-sg.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-kreispartei-sg.ch/agenda/"
+  },
+  {
+   "name": "svp-gossau.ch",
+   "host": "svp-gossau.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-gossau.ch/termine/"
+  },
+  {
+   "name": "svp-waldkirch.ch",
+   "host": "svp-waldkirch.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-waldkirch.ch/termine/"
+  },
+  {
+   "name": "svp-stgallen.ch",
+   "host": "svp-stgallen.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-stgallen.ch/agenda/"
+  },
+  {
+   "name": "svp-toggenburg.ch",
+   "host": "svp-toggenburg.ch",
+   "kanton": "SG",
+   "typ": "html",
+   "url": "https://www.svp-toggenburg.ch/agenda"
+  },
+  {
+   "name": "svp-werdenberg.ch",
+   "host": "svp-werdenberg.ch",
+   "kanton": "SG",
+   "typ": "svp",
+   "url": "https://www.svp-werdenberg.ch/termine/"
+  },
+  {
+   "name": "jsvp-thurgau.ch",
+   "host": "jsvp-thurgau.ch",
+   "kanton": "TG",
+   "typ": "html",
+   "url": "https://jsvp-thurgau.ch/veranstaltungen/"
+  },
+  {
+   "name": "svp-amriswil.ch",
+   "host": "svp-amriswil.ch",
+   "kanton": "TG",
+   "typ": "svp",
+   "url": "https://www.svp-amriswil.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-frauenfeld.ch",
+   "host": "svp-bezirk-frauenfeld.ch",
+   "kanton": "TG",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-frauenfeld.ch/termine/"
+  },
+  {
+   "name": "svp-frauenfeld.ch",
+   "host": "svp-frauenfeld.ch",
+   "kanton": "TG",
+   "typ": "svp",
+   "url": "https://www.svp-frauenfeld.ch/termine/"
+  },
+  {
+   "name": "svp-kreuzlingen.ch",
+   "host": "svp-kreuzlingen.ch",
+   "kanton": "TG",
+   "typ": "svp",
+   "url": "https://www.svp-kreuzlingen.ch/termine/"
+  },
+  {
+   "name": "svp-waeldi-raperswilen.ch",
+   "host": "svp-waeldi-raperswilen.ch",
+   "kanton": "TG",
+   "typ": "svp",
+   "url": "https://www.svp-waeldi-raperswilen.ch/termine/"
+  },
+  {
+   "name": "svp-buerglen.ch",
+   "host": "svp-buerglen.ch",
+   "kanton": "TG",
+   "typ": "svp",
+   "url": "https://www.svp-buerglen.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-affoltern.ch",
+   "host": "svp-bezirk-affoltern.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-affoltern.ch/termine/"
+  },
+  {
+   "name": "bezirk.svp-andelfingen.ch",
+   "host": "bezirk.svp-andelfingen.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://svp-bezirk-andelfingen.ch/termine/"
+  },
+  {
+   "name": "svp-bezirkbuelach.ch",
+   "host": "svp-bezirkbuelach.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-bezirkbuelach.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-dielsdorf.ch",
+   "host": "svp-bezirk-dielsdorf.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-dielsdorf.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-dietikon.ch",
+   "host": "svp-bezirk-dietikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-dietikon.ch/termine/"
+  },
+  {
+   "name": "svp-oberland.ch",
+   "host": "svp-oberland.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-oberland.ch/termine/"
+  },
+  {
+   "name": "svp-bezirk-pfaeffikon.ch",
+   "host": "svp-bezirk-pfaeffikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-pfaeffikon.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-bezirk-winterthur.ch",
+   "host": "svp-bezirk-winterthur.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-bezirk-winterthur.ch/termine/"
+  },
+  {
+   "name": "svp-winterthur.ch",
+   "host": "svp-winterthur.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-winterthur.ch/termine/"
+  },
+  {
+   "name": "svp-stadt-zuerich.ch",
+   "host": "svp-stadt-zuerich.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-stadt-zuerich.ch/termine/"
+  },
+  {
+   "name": "svp-andelfingen.ch",
+   "host": "svp-andelfingen.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://svp-andelfingen.ch/veranstaltungen/"
+  },
+  {
+   "name": "svp-marthalen-benken.ch",
+   "host": "svp-marthalen-benken.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-marthalen-benken.ch/termine/"
+  },
+  {
+   "name": "svp-bachenbuelach.ch",
+   "host": "svp-bachenbuelach.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://www.svp-bachenbuelach.ch/Termine.html"
+  },
+  {
+   "name": "svp-dietlikon.ch",
+   "host": "svp-dietlikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-dietlikon.ch/termine/"
+  },
+  {
+   "name": "svp-eglisau.ch",
+   "host": "svp-eglisau.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-eglisau.ch/termine/"
+  },
+  {
+   "name": "svp-hoeri.ch",
+   "host": "svp-hoeri.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-hoeri.ch/termine/"
+  },
+  {
+   "name": "svp-oberembrach.ch",
+   "host": "svp-oberembrach.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-oberembrach.ch/termine/"
+  },
+  {
+   "name": "svp-wallisellen.ch",
+   "host": "svp-wallisellen.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-wallisellen.ch/termine/"
+  },
+  {
+   "name": "svp-boppelsen.ch",
+   "host": "svp-boppelsen.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-boppelsen.ch/termine/"
+  },
+  {
+   "name": "svp-daellikon.ch",
+   "host": "svp-daellikon.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://svp-daellikon.ch/termine"
+  },
+  {
+   "name": "svp-daenikon.ch",
+   "host": "svp-daenikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-daenikon.ch/termine/"
+  },
+  {
+   "name": "svp-dielsdorf.ch",
+   "host": "svp-dielsdorf.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-dielsdorf.ch/termine/"
+  },
+  {
+   "name": "svp-niederglatt.ch",
+   "host": "svp-niederglatt.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-niederglatt.ch/termine/"
+  },
+  {
+   "name": "svp-niederhasli.ch",
+   "host": "svp-niederhasli.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-niederhasli.ch/termine/"
+  },
+  {
+   "name": "svp-regensdorf.ch",
+   "host": "svp-regensdorf.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://www.svp-regensdorf.ch/agenda"
+  },
+  {
+   "name": "svp-ruemlang.ch",
+   "host": "svp-ruemlang.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-ruemlang.ch/termine/"
+  },
+  {
+   "name": "svp-stadlerberg.ch",
+   "host": "svp-stadlerberg.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-stadlerberg.ch/termine/"
+  },
+  {
+   "name": "svp-oberengstringen.ch",
+   "host": "svp-oberengstringen.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-oberengstringen.ch/termine/"
+  },
+  {
+   "name": "svp-oetwil.ch",
+   "host": "svp-oetwil.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://www.svp-oetwil-geroldswil.ch/artikel/3-11-2026-oeffentlicher-anlass/"
+  },
+  {
+   "name": "svp-uitikon.ch",
+   "host": "svp-uitikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-uitikon.ch/termine/"
+  },
+  {
+   "name": "svp-unterengstringen.ch",
+   "host": "svp-unterengstringen.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-unterengstringen.ch/termine/"
+  },
+  {
+   "name": "svp-urdorf.ch",
+   "host": "svp-urdorf.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-urdorf.ch/termine/"
+  },
+  {
+   "name": "svp-baeretswil.ch",
+   "host": "svp-baeretswil.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-baeretswil.ch/termine/"
+  },
+  {
+   "name": "svp-duernten.ch",
+   "host": "svp-duernten.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-duernten.ch/termine/"
+  },
+  {
+   "name": "svp-gossau-zh.ch",
+   "host": "svp-gossau-zh.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-gossau-zh.ch/termine/"
+  },
+  {
+   "name": "svp-hinwil.ch",
+   "host": "svp-hinwil.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-hinwil.ch/termine/"
+  },
+  {
+   "name": "svp-seegraeben.ch",
+   "host": "svp-seegraeben.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-seegraeben.ch/termine/"
+  },
+  {
+   "name": "svp-wald.ch",
+   "host": "svp-wald.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-wald.ch/termine/"
+  },
+  {
+   "name": "svp-wetzikon.ch",
+   "host": "svp-wetzikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-wetzikon.ch/termine/"
+  },
+  {
+   "name": "svp-thalwil.ch",
+   "host": "svp-thalwil.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-thalwil.ch/termine/"
+  },
+  {
+   "name": "svp-erlenbach.ch",
+   "host": "svp-erlenbach.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://svp-erlenbach.ch/agenda/"
+  },
+  {
+   "name": "svp-hombrechtikon.ch",
+   "host": "svp-hombrechtikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-hombrechtikon.ch/termine/"
+  },
+  {
+   "name": "svp-kuesnacht.ch",
+   "host": "svp-kuesnacht.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-kuesnacht.ch/termine/"
+  },
+  {
+   "name": "svp-maennedorf.ch",
+   "host": "svp-maennedorf.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-maennedorf.ch/termine/"
+  },
+  {
+   "name": "svp-oetwilamsee.ch",
+   "host": "svp-oetwilamsee.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-oetwilamsee.ch/agenda/"
+  },
+  {
+   "name": "svp-staefa.ch",
+   "host": "svp-staefa.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-staefa.ch/termine/"
+  },
+  {
+   "name": "svp-zollikon.ch",
+   "host": "svp-zollikon.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://www.svp-zollikon.ch/agenda.php"
+  },
+  {
+   "name": "svp-zumikon.ch",
+   "host": "svp-zumikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-zumikon.ch/agenda/"
+  },
+  {
+   "name": "svp-bauma.ch",
+   "host": "svp-bauma.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-bauma.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-fehraltorf.ch",
+   "host": "svp-fehraltorf.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-fehraltorf.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-hittnau.ch",
+   "host": "svp-hittnau.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-hittnau.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-illnau-effretikon.ch",
+   "host": "svp-illnau-effretikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-illnau-effretikon.ch/termine/"
+  },
+  {
+   "name": "svp-lindau.ch",
+   "host": "svp-lindau.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-lindau.ch/termine/"
+  },
+  {
+   "name": "svp-pfaeffikon.ch",
+   "host": "svp-pfaeffikon.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-pfaeffikon.ch/termine/"
+  },
+  {
+   "name": "svp-russikon.ch",
+   "host": "svp-russikon.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://www.svp-russikon.ch/termine/partei-und-generalversammlung/"
+  },
+  {
+   "name": "svp-weisslingen.ch",
+   "host": "svp-weisslingen.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-weisslingen.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-wila.ch",
+   "host": "svp-wila.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-wila.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-faellanden.ch",
+   "host": "svp-faellanden.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-faellanden.ch/termine/"
+  },
+  {
+   "name": "svp-uster.ch",
+   "host": "svp-uster.ch",
+   "kanton": "ZH",
+   "typ": "html",
+   "url": "https://www.svp-uster.ch/partei/veranstaltungen/"
+  },
+  {
+   "name": "svp-wb.ch",
+   "host": "svp-wb.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-wb.ch/aktuell/termine/"
+  },
+  {
+   "name": "svp-hettlingen.ch",
+   "host": "svp-hettlingen.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-hettlingen.ch/termine/"
+  },
+  {
+   "name": "svp-neftenbach.ch",
+   "host": "svp-neftenbach.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-neftenbach.ch/termine/"
+  },
+  {
+   "name": "svp-seuzach.ch",
+   "host": "svp-seuzach.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-seuzach.ch/termine/"
+  },
+  {
+   "name": "svp-wiesendangen.ch",
+   "host": "svp-wiesendangen.ch",
+   "kanton": "ZH",
+   "typ": "svp",
+   "url": "https://www.svp-wiesendangen.ch/aktuell/termine/"
+  },
+  {
+   "name": "martullo-blocher.ch",
+   "host": "martullo-blocher.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://www.martullo-blocher.ch/veranstaltungen"
+  },
+  {
+   "name": "hannesgermann.ch",
+   "host": "hannesgermann.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://www.hannesgermann.ch/agenda/"
+  },
+  {
+   "name": "manuel-strupler.ch",
+   "host": "manuel-strupler.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://www.manuel-strupler.ch/termine.html"
+  },
+  {
+   "name": "marcochiesa.ch",
+   "host": "marcochiesa.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://marcochiesa.ch/agenda/"
+  },
+  {
+   "name": "martinhuebscher.ch",
+   "host": "martinhuebscher.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://www.martin-huebscher.ch/event-details/session-in-bern-2"
+  },
+  {
+   "name": "thomasmatter.ch",
+   "host": "thomasmatter.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://www.thomasmatter.ch/aktuelles/termine/"
+  },
+  {
+   "name": "gregor-rutz.ch",
+   "host": "gregor-rutz.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://www.gregor-rutz.ch/termine"
+  },
+  {
+   "name": "therese-schlaepfer.ch",
+   "host": "therese-schlaepfer.ch",
+   "kanton": "",
+   "typ": "html",
+   "url": "https://therese-schlaepfer.ch/termine/"
+  }
+ ],
+ "alle": [
+  {
+   "host": "jsvp-aargau.ch",
+   "url": "https://jsvp-aargau.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirk-aarau.ch",
+   "url": "https://www.svp-bezirk-aarau.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirkbaden.ch",
+   "url": "https://www.svp-bezirkbaden.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirkbremgarten.ch",
+   "url": "https://www.svp-bezirkbremgarten.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirk-brugg.ch",
+   "url": "https://www.svp-bezirk-brugg.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-kulm.ch",
+   "url": "https://www.svp-kulm.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirk-laufenburg.ch",
+   "url": "https://www.svp-bezirk-laufenburg.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirk-lenzburg.ch",
+   "url": "https://www.svp-bezirk-lenzburg.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirk-rheinfelden.ch",
+   "url": "https://www.svp-bezirk-rheinfelden.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirk-zofingen.ch",
+   "url": "https://www.svp-bezirk-zofingen.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-bezirk-zurzach.ch",
+   "url": "https://www.svp-bezirk-zurzach.ch/",
+   "kanton": "AG",
+   "via": "https://www.svpag.ch/"
+  },
+  {
+   "host": "svp-herisau.ch",
+   "url": "https://www.svp-herisau.ch/",
+   "kanton": "AR",
+   "via": "https://www.svp-ar.ch/"
+  },
+  {
+   "host": "svp-speicher.ch",
+   "url": "https://www.svp-speicher.ch/",
+   "kanton": "AR",
+   "via": "https://www.svp-ar.ch/"
+  },
+  {
+   "host": "jsvp-bl.ch",
+   "url": "https://www.jsvp-bl.ch/",
+   "kanton": "BL",
+   "via": "https://www.svp-bl.ch/"
+  },
+  {
+   "host": "svp-bottmingen.ch",
+   "url": "https://www.svp-bottmingen.ch/",
+   "kanton": "BL",
+   "via": "https://www.svp-bl.ch/"
+  },
+  {
+   "host": "svp-arlesheim.ch",
+   "url": "https://svp-arlesheim.ch/",
+   "kanton": "BL",
+   "via": "https://www.svp-bl.ch/"
+  },
+  {
+   "host": "svp-wk-oberwil.ch",
+   "url": "https://www.svp-wk-oberwil.ch/",
+   "kanton": "BL",
+   "via": "https://www.svp-bl.ch/"
+  },
+  {
+   "host": "svp-rehag.ch",
+   "url": "https://svp-rehag.ch/",
+   "kanton": "BL",
+   "via": "https://www.svp-bl.ch/"
+  },
+  {
+   "host": "svp-reigoldswil.ch",
+   "url": "https://www.svp-reigoldswil.ch/",
+   "kanton": "BL",
+   "via": "https://www.svp-bl.ch/"
+  },
+  {
+   "host": "svp-riehen.ch",
+   "url": "https://www.svp-riehen.ch/",
+   "kanton": "BS",
+   "via": "https://www.svp-basel.ch/"
+  },
+  {
+   "host": "jsvp-bs.ch",
+   "url": "https://www.jsvp-bs.ch/",
+   "kanton": "BS",
+   "via": "https://www.svp-basel.ch/"
+  },
+  {
+   "host": "svp-bern.us7.list-manage.com",
+   "url": "https://svp-bern.us7.list-manage.com/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-senioren.ch",
+   "url": "https://svp-senioren.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-beo.ch",
+   "url": "https://www.svp-beo.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-frutigland.ch",
+   "url": "https://www.svp-frutigland.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-matten.ch",
+   "url": "https://svp-matten.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-unterseen.ch",
+   "url": "https://www.svp-unterseen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-wahlkreisverband-thun.ch",
+   "url": "https://www.svp-wahlkreisverband-thun.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-heimberg.ch",
+   "url": "https://www.svp-heimberg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-hilterfingen.ch",
+   "url": "https://www.svp-hilterfingen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-oberhofen.ch",
+   "url": "https://www.svp-oberhofen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-seftigen.ch",
+   "url": "https://www.svp-seftigen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-sigriswil.ch",
+   "url": "https://www.svp-sigriswil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-steffisburg.ch",
+   "url": "https://www.svp-steffisburg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-stockhorn.ch",
+   "url": "https://svp-stockhorn.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-thierachern.ch",
+   "url": "https://svp-thierachern.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-thun.ch",
+   "url": "https://www.svp-thun.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-uetendorf.ch",
+   "url": "https://www.svp-uetendorf.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-uttigen.ch",
+   "url": "https://www.svp-uttigen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-wattenwil.ch",
+   "url": "https://svp-wattenwil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-mittelland-sued.ch",
+   "url": "https://www.svp-mittelland-sued.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-belp.ch",
+   "url": "https://www.svp-belp.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-gerzensee.ch",
+   "url": "https://www.svp-gerzensee.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-grosshoechstetten.ch",
+   "url": "https://www.svp-grosshoechstetten.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-kehrsatz.ch",
+   "url": "https://www.svp-kehrsatz.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-kiesen-oppligen.ch",
+   "url": "https://www.svp-kiesen-oppligen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-koeniz.ch",
+   "url": "https://www.svp-koeniz.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-konolfingen.ch",
+   "url": "https://www.svp-konolfingen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-muensingen.ch",
+   "url": "https://www.svp-muensingen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-oberdiessbach.ch",
+   "url": "https://www.svp-oberdiessbach.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-riggisberg.org",
+   "url": "https://www.svp-riggisberg.org/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-rueschegg.ch",
+   "url": "https://www.svp-rueschegg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-schwarzenburg.ch",
+   "url": "https://www.svp-schwarzenburg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-toffen.ch",
+   "url": "https://www.svp-toffen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-wichtrach.ch",
+   "url": "https://www.svp-wichtrach.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-emmental.ch",
+   "url": "https://svp-emmental.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-affoltern.ch",
+   "url": "https://www.svp-affoltern.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-baetterkinden.ch",
+   "url": "https://www.svp-baetterkinden.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-burgdorf.ch",
+   "url": "https://www.svp-burgdorf.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-ersigen.ch",
+   "url": "https://www.svp-ersigen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-hasle.ch",
+   "url": "https://www.svp-hasle.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-krauchthal.ch",
+   "url": "https://www.svp-krauchthal.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-langnau.ch",
+   "url": "https://www.svp-langnau.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-lauperswil.ch",
+   "url": "https://www.svp-lauperswil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-luetzelflueh.ch",
+   "url": "https://www.svp-luetzelflueh.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-lyssach.ch",
+   "url": "https://www.svp-lyssach.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-oberburg.ch",
+   "url": "https://www.svp-oberburg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-rual.ch",
+   "url": "https://www.svp-rual.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-ruegsau.ch",
+   "url": "https://www.svp-ruegsau.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-sumiswald-wasen.ch",
+   "url": "https://www.svp-sumiswald-wasen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-utzenstorf.ch",
+   "url": "https://www.svp-utzenstorf.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-stadt-bern.ch",
+   "url": "https://www.svp-stadt-bern.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-mittelland-nord.ch",
+   "url": "https://svp-mittelland-nord.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-ferenbalm.ch",
+   "url": "https://www.svp-ferenbalm.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-fraubrunnen.ch",
+   "url": "https://www.svp-fraubrunnen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-frauenkappelen.ch",
+   "url": "https://www.svp-frauenkappelen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-jegenstorf.ch",
+   "url": "https://www.svp-jegenstorf.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-kirchlindach.ch",
+   "url": "https://www.svp-kirchlindach.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-laupen.ch",
+   "url": "https://www.svp-laupen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-meikirch.ch",
+   "url": "https://www.svp-meikirch.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-moosseedorf.ch",
+   "url": "https://www.svp-moosseedorf.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-muehleberg.ch",
+   "url": "https://www.svp-muehleberg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-muenchenbuchsee.ch",
+   "url": "https://www.svp-muenchenbuchsee.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-muri-be.ch",
+   "url": "https://www.svp-muri-be.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-neuenegg.ch",
+   "url": "https://www.svp-neuenegg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-ostermundigen.ch",
+   "url": "https://www.svp-ostermundigen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-urtenen-schoenbuehl-baeriswil.ch",
+   "url": "https://www.svp-urtenen-schoenbuehl-baeriswil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-vechigen.ch",
+   "url": "https://www.svp-vechigen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-wohlen.ch",
+   "url": "https://www.svp-wohlen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-zollikofen.ch",
+   "url": "https://www.svp-zollikofen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-seeland.ch",
+   "url": "https://svp-seeland.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-aarberg.ch",
+   "url": "https://www.svp-aarberg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-biel.ch",
+   "url": "https://www.svp-biel.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-bueren.ch",
+   "url": "https://www.svp-bueren.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-dotzigen.ch",
+   "url": "https://www.svp-dotzigen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-gromo.ch",
+   "url": "https://www.svp-gromo.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-ins.ch",
+   "url": "https://www.svp-ins.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-ipsach.ch",
+   "url": "https://www.svp-ipsach.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-jolimont.ch",
+   "url": "https://www.svp-jolimont.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-kallnach.ch",
+   "url": "https://www.svp-kallnach.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-lengnau.ch",
+   "url": "https://www.svp-lengnau.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-lyss-busswil.ch",
+   "url": "https://www.svp-lyss-busswil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-meinisberg.ch",
+   "url": "https://svp-meinisberg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-muentschemier.ch",
+   "url": "https://svp-muentschemier.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-nidau.ch",
+   "url": "https://www.svp-nidau.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-orpund.ch",
+   "url": "https://www.svp-orpund.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-port.ch",
+   "url": "https://www.svp-port.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-radelfingen.ch",
+   "url": "https://www.svp-radelfingen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-schuepfen.ch",
+   "url": "https://www.svp-schuepfen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-schwadernau.ch",
+   "url": "https://www.svp-schwadernau.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-seedorf.ch",
+   "url": "https://www.svp-seedorf.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-sutzlattrigen.ch",
+   "url": "https://www.svp-sutzlattrigen.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-worben.ch",
+   "url": "https://www.svp-worben.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-oberaargau.ch",
+   "url": "https://svp-oberaargau.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-bleienbach.ch",
+   "url": "https://www.svp-bleienbach.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-melchnau-busswil.ch",
+   "url": "https://www.svp-melchnau-busswil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-herzogenbuchsee.ch",
+   "url": "https://www.svp-herzogenbuchsee.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-huttwil.ch",
+   "url": "https://www.svp-huttwil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-langenthal.ch",
+   "url": "https://www.svp-langenthal.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-lotzwil.ch",
+   "url": "https://www.svp-lotzwil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-niederbipp.ch",
+   "url": "https://www.svp-niederbipp.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-oberbipp.ch",
+   "url": "https://www.svp-oberbipp.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-roggwil.ch",
+   "url": "https://www.svp-roggwil.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "xn--svp-thrigen-wfb.ch",
+   "url": "https://www.xn--svp-thrigen-wfb.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-thunstetten-buetzberg.ch",
+   "url": "https://www.svp-thunstetten-buetzberg.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "svp-wiatfaru.ch",
+   "url": "https://www.svp-wiatfaru.ch/",
+   "kanton": "BE",
+   "via": "https://www.svp-bern.ch/"
+  },
+  {
+   "host": "udc-fr.ch",
+   "url": "https://www.udc-fr.ch/",
+   "kanton": "FR",
+   "via": "https://www.svp-fr.ch/"
+  },
+  {
+   "host": "udc-fribourg.ch",
+   "url": "https://www.udc-fribourg.ch/",
+   "kanton": "FR",
+   "via": "https://www.svp-fr.ch/"
+  },
+  {
+   "host": "svp-see.ch",
+   "url": "https://www.svp-see.ch/",
+   "kanton": "FR",
+   "via": "https://www.svp-fr.ch/"
+  },
+  {
+   "host": "svp-sense.ch",
+   "url": "https://www.svp-sense.ch/",
+   "kanton": "FR",
+   "via": "https://www.svp-fr.ch/"
+  },
+  {
+   "host": "jsvp-gr.ch",
+   "url": "https://jsvp-gr.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "svp-chur.ch",
+   "url": "https://www.svp-chur.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "svp-mittelbuenden.ch",
+   "url": "https://svp-mittelbuenden.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "svp-oberengadin.ch",
+   "url": "https://www.svp-oberengadin.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "udc-valposchiavo.ch",
+   "url": "https://www.udc-valposchiavo.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "svp-imboden.ch",
+   "url": "https://www.svp-imboden.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "svp-surselva.ch",
+   "url": "https://www.svp-surselva.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "svp-mittelpraettigau.ch",
+   "url": "https://svp-mittelpraettigau.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "svp-davos.ch",
+   "url": "https://www.svp-davos.ch/",
+   "kanton": "GR",
+   "via": "https://www.svp-gr.ch/"
+  },
+  {
+   "host": "jsvp-luzern.ch",
+   "url": "https://jsvp-luzern.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-wahlkreisentlebuch.ch",
+   "url": "https://www.svp-wahlkreisentlebuch.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-wahlkreishochdorf.ch",
+   "url": "https://www.svp-wahlkreishochdorf.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-wahlkreisluzernland.ch",
+   "url": "https://www.svp-wahlkreisluzernland.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-wahlkreissursee.ch",
+   "url": "https://www.svp-wahlkreissursee.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-wahlkreiswillisau.ch",
+   "url": "https://www.svp-wahlkreiswillisau.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-international.ch",
+   "url": "https://www.svp-international.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-ballwil.ch",
+   "url": "https://www.svp-ballwil.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-buchrain-perlen.ch",
+   "url": "https://svp-buchrain-perlen.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-buttisholz.ch",
+   "url": "https://www.svp-buttisholz.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-ebikon.ch",
+   "url": "https://www.svp-ebikon.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-ermensee.ch",
+   "url": "https://svp-ermensee.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-greppen.ch",
+   "url": "https://www.svp-greppen.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-hitzkirch.ch",
+   "url": "https://www.svp-hitzkirch.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-kriens.ch",
+   "url": "https://www.svp-kriens.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-malters.ch",
+   "url": "https://www.svp-malters.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-neuenkirch.ch",
+   "url": "https://www.svp-neuenkirch.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-root.ch",
+   "url": "https://svp-root.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-schenkon.ch",
+   "url": "https://www.svp-schenkon.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-sempach.ch",
+   "url": "https://svp-sempach.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-vitznau.ch",
+   "url": "https://svp-vitznau.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-wauwil.ch",
+   "url": "https://www.svp-wauwil.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-weggis.ch",
+   "url": "https://www.svp-weggis.ch/",
+   "kanton": "LU",
+   "via": "https://www.svp-lu.ch/"
+  },
+  {
+   "host": "svp-einsiedeln.ch",
+   "url": "https://www.svp-einsiedeln.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-march.ch",
+   "url": "https://www.svp-march.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-feusisberg.ch",
+   "url": "https://www.svp-feusisberg.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-freienbach.ch",
+   "url": "https://www.svp-freienbach.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-wollerau.ch",
+   "url": "https://www.svp-wollerau.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-altendorf.ch",
+   "url": "https://www.svp-altendorf.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-galgenen.ch",
+   "url": "https://www.svp-galgenen.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-lachen.ch",
+   "url": "https://www.svp-lachen.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-reichenburg.ch",
+   "url": "https://svp-reichenburg.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-tuggen.ch",
+   "url": "https://www.svp-tuggen.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-ingenbohl-brunnen.ch",
+   "url": "https://www.svp-ingenbohl-brunnen.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-morschach.ch",
+   "url": "https://www.svp-morschach.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-muotathal.ch",
+   "url": "https://svp-muotathal.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-gemeindeschwyz.ch",
+   "url": "https://svp-gemeindeschwyz.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-steinen.ch",
+   "url": "https://www.svp-steinen.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-ybrig.ch",
+   "url": "https://www.svp-ybrig.ch/",
+   "kanton": "SZ",
+   "via": "https://www.svp-sz.ch/"
+  },
+  {
+   "host": "svp-schwarzbubenland.ch",
+   "url": "https://www.svp-schwarzbubenland.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-balsthal.ch",
+   "url": "https://www.svp-balsthal.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-bellach.ch",
+   "url": "https://www.svp-bellach.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-bettlach.ch",
+   "url": "https://www.svp-bettlach.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-biberist.ch",
+   "url": "https://www.svp-biberist.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-deitingen.ch",
+   "url": "https://www.svp-deitingen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-egerkingen.ch",
+   "url": "https://www.svp-egerkingen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-erlinsbach-so.ch",
+   "url": "https://www.svp-erlinsbach-so.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-gerlafingen.ch",
+   "url": "https://www.svp-gerlafingen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-grenchen.ch",
+   "url": "https://www.svp-grenchen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-gretzenbach.ch",
+   "url": "https://www.svp-gretzenbach.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-haerkingen.ch",
+   "url": "https://svp-haerkingen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-hofstetten-flueh.ch",
+   "url": "https://www.svp-hofstetten-flueh.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-leimental.ch",
+   "url": "https://www.svp-leimental.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-luterbach.ch",
+   "url": "https://www.svp-luterbach.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-oberbuchsiten.ch",
+   "url": "https://www.svp-oberbuchsiten.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-oensingen.ch",
+   "url": "https://www.svp-oensingen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-ruettenen.ch",
+   "url": "https://svp-ruettenen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-solothurn.ch",
+   "url": "https://www.svp-solothurn.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-subingen.ch",
+   "url": "https://svp-subingen.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-zuchwil.ch",
+   "url": "https://www.svp-zuchwil.ch/",
+   "kanton": "SO",
+   "via": "https://www.svp-so.ch/"
+  },
+  {
+   "host": "svp-rheintal.ch",
+   "url": "https://www.svp-rheintal.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "xn--svp-rthi-b6a.ch",
+   "url": "https://www.xn--svp-rthi-b6a.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-rorschach.ch",
+   "url": "https://www.svp-rorschach.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-sarganserland.ch",
+   "url": "https://www.svp-sarganserland.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-see-gaster.ch",
+   "url": "https://www.svp-see-gaster.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-eschenbach-sg.ch",
+   "url": "https://www.svp-eschenbach-sg.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-kaltbrunn.com",
+   "url": "https://svp-kaltbrunn.com/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-schmerikon.ch",
+   "url": "https://www.svp-schmerikon.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-uznach.ch",
+   "url": "https://www.svp-uznach.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-rj.ch",
+   "url": "https://svp-rj.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-kreispartei-sg.ch",
+   "url": "https://www.svp-kreispartei-sg.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-andwil.ch",
+   "url": "https://www.svp-andwil.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-gaiserwald.ch",
+   "url": "https://www.svp-gaiserwald.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-gossau.ch",
+   "url": "https://www.svp-gossau.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-waldkirch.ch",
+   "url": "https://www.svp-waldkirch.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-stgallen.ch",
+   "url": "https://www.svp-stgallen.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-toggenburg.ch",
+   "url": "https://www.svp-toggenburg.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "svp-werdenberg.ch",
+   "url": "https://www.svp-werdenberg.ch/",
+   "kanton": "SG",
+   "via": "https://www.svp-sg.ch/"
+  },
+  {
+   "host": "udc-ti.us18.list-manage.com",
+   "url": "https://udc-ti.us18.list-manage.com/",
+   "kanton": "TI",
+   "via": "https://udc-ti.ch/"
+  },
+  {
+   "host": "jsvp-thurgau.ch",
+   "url": "https://jsvp-thurgau.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-amriswil.ch",
+   "url": "https://www.svp-amriswil.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-bezirk-frauenfeld.ch",
+   "url": "https://www.svp-bezirk-frauenfeld.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-frauenfeld.ch",
+   "url": "https://www.svp-frauenfeld.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-matzingen-stettfurt.ch",
+   "url": "https://www.svp-matzingen-stettfurt.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-kreuzlingen.ch",
+   "url": "https://www.svp-kreuzlingen.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-ermatingen-salenstein.ch",
+   "url": "https://www.svp-ermatingen-salenstein.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-taegerwilen.ch",
+   "url": "https://www.svp-taegerwilen.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-waeldi-raperswilen.ch",
+   "url": "https://www.svp-waeldi-raperswilen.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-muenchwilen.ch",
+   "url": "https://www.svp-muenchwilen.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-bezirk-weinfelden.ch",
+   "url": "https://www.svp-bezirk-weinfelden.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-buerglen.ch",
+   "url": "https://www.svp-buerglen.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-weinfelden.ch",
+   "url": "https://www.svp-weinfelden.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-kemmental.ch",
+   "url": "https://www.svp-kemmental.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-bezirk-muenchwilen.ch",
+   "url": "https://www.svp-bezirk-muenchwilen.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "svp-affeltrangen-bussnang.ch",
+   "url": "https://www.svp-affeltrangen-bussnang.ch/",
+   "kanton": "TG",
+   "via": "https://www.svp-thurgau.ch/"
+  },
+  {
+   "host": "jsvp-uri.ch",
+   "url": "https://www.jsvp-uri.ch/",
+   "kanton": "UR",
+   "via": "https://www.svpuri.ch/"
+  },
+  {
+   "host": "udc-vd.ch",
+   "url": "https://www.udc-vd.ch/",
+   "kanton": "VD",
+   "via": "https://www.udc-vaud.ch/"
+  },
+  {
+   "host": "svp-zaniglas.ch",
+   "url": "https://www.svp-zaniglas.ch/",
+   "kanton": "VS",
+   "via": "https://www.svpo.ch/"
+  },
+  {
+   "host": "svp-werbevorlagen.ch",
+   "url": "https://svp-werbevorlagen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bezirk-affoltern.ch",
+   "url": "https://www.svp-bezirk-affoltern.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "bezirk.svp-andelfingen.ch",
+   "url": "https://bezirk.svp-andelfingen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bezirkbuelach.ch",
+   "url": "https://www.svp-bezirkbuelach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bezirk-dielsdorf.ch",
+   "url": "https://www.svp-bezirk-dielsdorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bezirk-dietikon.ch",
+   "url": "https://www.svp-bezirk-dietikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-oberland.ch",
+   "url": "https://www.svp-oberland.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bezirk-horgen.ch",
+   "url": "https://www.svp-bezirk-horgen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bezirk-pfaeffikon.ch",
+   "url": "https://www.svp-bezirk-pfaeffikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bezirk-winterthur.ch",
+   "url": "https://www.svp-bezirk-winterthur.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-winterthur.ch",
+   "url": "https://www.svp-winterthur.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-stadt-zuerich.ch",
+   "url": "https://www.svp-stadt-zuerich.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-affoltern-albis.ch",
+   "url": "https://www.svp-affoltern-albis.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bonstetten.ch",
+   "url": "https://www.svp-bonstetten.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wettswil.ch",
+   "url": "https://www.svp-wettswil.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-andelfingen.ch",
+   "url": "https://www.svp-andelfingen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-marthalen-benken.ch",
+   "url": "https://www.svp-marthalen-benken.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-truellikon.ch",
+   "url": "https://www.svp-truellikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bachenbuelach.ch",
+   "url": "https://www.svp-bachenbuelach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bassersdorf.ch",
+   "url": "https://www.svp-bassersdorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-dietlikon.ch",
+   "url": "https://www.svp-dietlikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-eglisau.ch",
+   "url": "https://www.svp-eglisau.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-embrach.ch",
+   "url": "https://www.svp-embrach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-glattfelden.ch",
+   "url": "https://www.svp-glattfelden.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-hoeri.ch",
+   "url": "https://www.svp-hoeri.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-nuerensdorf.ch",
+   "url": "https://www.svp-nuerensdorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-oberembrach.ch",
+   "url": "https://www.svp-oberembrach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-opfikon.ch",
+   "url": "https://www.svp-opfikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-rafz.ch",
+   "url": "https://www.svp-rafz.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wallisellen.ch",
+   "url": "https://www.svp-wallisellen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wil-zh.ch",
+   "url": "https://www.svp-wil-zh.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-winkel.ch",
+   "url": "https://www.svp-winkel.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-boppelsen.ch",
+   "url": "https://www.svp-boppelsen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-daellikon.ch",
+   "url": "https://svp-daellikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-daenikon.ch",
+   "url": "https://www.svp-daenikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-dielsdorf.ch",
+   "url": "https://www.svp-dielsdorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-neerach.ch",
+   "url": "https://www.svp-neerach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-niederglatt.ch",
+   "url": "https://www.svp-niederglatt.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-niederhasli.ch",
+   "url": "https://www.svp-niederhasli.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-oberglatt.ch",
+   "url": "https://www.svp-oberglatt.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-otelfingen.ch",
+   "url": "https://www.svp-otelfingen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-regensdorf.ch",
+   "url": "https://www.svp-regensdorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-ruemlang.ch",
+   "url": "https://www.svp-ruemlang.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-stadlerberg.ch",
+   "url": "https://www.svp-stadlerberg.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-birmensdorf.ch",
+   "url": "https://www.svp-birmensdorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-oberengstringen.ch",
+   "url": "https://www.svp-oberengstringen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-oetwil.ch",
+   "url": "https://www.svp-oetwil.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-uitikon.ch",
+   "url": "https://www.svp-uitikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-unterengstringen.ch",
+   "url": "https://www.svp-unterengstringen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-urdorf.ch",
+   "url": "https://www.svp-urdorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-weiningen.ch",
+   "url": "https://www.svp-weiningen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-baeretswil.ch",
+   "url": "https://www.svp-baeretswil.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bubikon.ch",
+   "url": "https://www.svp-bubikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-duernten.ch",
+   "url": "https://www.svp-duernten.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-fischenthal.ch",
+   "url": "https://www.svp-fischenthal.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-gossau-zh.ch",
+   "url": "https://www.svp-gossau-zh.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-grueningen.ch",
+   "url": "https://www.svp-grueningen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-hinwil.ch",
+   "url": "https://www.svp-hinwil.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-rueti.ch",
+   "url": "https://www.svp-rueti.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-seegraeben.ch",
+   "url": "https://www.svp-seegraeben.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wald.ch",
+   "url": "https://www.svp-wald.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wetzikon.ch",
+   "url": "https://www.svp-wetzikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-richterswil.ch",
+   "url": "https://www.svp-richterswil.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-rueschlikon.ch",
+   "url": "https://www.svp-rueschlikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-thalwil.ch",
+   "url": "https://www.svp-thalwil.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-erlenbach.ch",
+   "url": "https://www.svp-erlenbach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-hombrechtikon.ch",
+   "url": "https://www.svp-hombrechtikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-kuesnacht.ch",
+   "url": "https://svp-kuesnacht.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-maennedorf.ch",
+   "url": "https://www.svp-maennedorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-meilen.ch",
+   "url": "https://www.svp-meilen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-oetwilamsee.ch",
+   "url": "https://www.svp-oetwilamsee.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-staefa.ch",
+   "url": "https://www.svp-staefa.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-uetikon.ch",
+   "url": "https://www.svp-uetikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-zollikon.ch",
+   "url": "https://www.svp-zollikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-zumikon.ch",
+   "url": "https://www.svp-zumikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-bauma.ch",
+   "url": "https://www.svp-bauma.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-fehraltorf.ch",
+   "url": "https://www.svp-fehraltorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-hittnau.ch",
+   "url": "https://www.svp-hittnau.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-illnau-effretikon.ch",
+   "url": "https://www.svp-illnau-effretikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-lindau.ch",
+   "url": "https://www.svp-lindau.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-pfaeffikon.ch",
+   "url": "https://www.svp-pfaeffikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-russikon.ch",
+   "url": "https://www.svp-russikon.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-weisslingen.ch",
+   "url": "https://www.svp-weisslingen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wila.ch",
+   "url": "https://www.svp-wila.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wildberg.ch",
+   "url": "https://www.svp-wildberg.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-duebendorf.ch",
+   "url": "https://svp-duebendorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-egg.ch",
+   "url": "https://www.svp-egg.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-faellanden.ch",
+   "url": "https://www.svp-faellanden.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-maur.ch",
+   "url": "https://www.svp-maur.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-moenchaltorf.ch",
+   "url": "https://www.svp-moenchaltorf.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-uster.ch",
+   "url": "https://www.svp-uster.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-volketswil.ch",
+   "url": "https://www.svp-volketswil.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wb.ch",
+   "url": "https://www.svp-wb.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-elgg.ch",
+   "url": "https://www.svp-elgg.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-elsau.ch",
+   "url": "https://www.svp-elsau.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-hettlingen.ch",
+   "url": "https://www.svp-hettlingen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-neftenbach.ch",
+   "url": "https://www.svp-neftenbach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-pfungen.ch",
+   "url": "https://www.svp-pfungen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-seuzach.ch",
+   "url": "https://www.svp-seuzach.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-wiesendangen.ch",
+   "url": "https://www.svp-wiesendangen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-zuerich6.ch",
+   "url": "https://svp-zuerich6.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-zuerich10.ch",
+   "url": "https://www.svp-zuerich10.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "svp-schwamendingen.ch",
+   "url": "https://www.svp-schwamendingen.ch/",
+   "kanton": "ZH",
+   "via": "https://www.svp-zuerich.ch/"
+  },
+  {
+   "host": "martina-bircher.ch",
+   "url": "http://martina-bircher.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "thomasburgherr.ch",
+   "url": "https://www.thomasburgherr.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "gallati.ag",
+   "url": "http://www.gallati.ag/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "benjamin-giezendanner.ch",
+   "url": "https://benjamin-giezendanner.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "andreas-glarner.ch",
+   "url": "https://www.andreas-glarner.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "glur-christian.ch",
+   "url": "http://www.glur-christian.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "stefanie-heimgartner.ch",
+   "url": "https://stefanie-heimgartner.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "aloishuber.ch",
+   "url": "http://www.aloishuber.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "christoph-riner.ch",
+   "url": "http://www.christoph-riner.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "manfredbuehler.ch",
+   "url": "https://www.manfredbuehler.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "larsguggisberg.ch",
+   "url": "http://larsguggisberg.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "erichhess.ch",
+   "url": "http://www.erichhess.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "thomas-knutti.ch",
+   "url": "http://www.thomas-knutti.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "raphaellanz.ch",
+   "url": "http://www.raphaellanz.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "hjruegsegger.ch",
+   "url": "http://www.hjruegsegger.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "werner-salzmann.ch",
+   "url": "http://www.werner-salzmann.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "pierre-alain-schnegg.ch",
+   "url": "http://www.pierre-alain-schnegg.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "katja-riem.ch",
+   "url": "http://www.katja-riem.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "nadja-pieren.ch",
+   "url": "http://www.nadja-pieren.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "ernstwandfluh.ch",
+   "url": "http://www.ernstwandfluh.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "decourten.info",
+   "url": "https://www.decourten.info/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "sandrasollberger.ch",
+   "url": "https://www.sandrasollberger.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "pierreandrepage.ch",
+   "url": "https://www.pierreandrepage.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "marianne-lienhard.ch",
+   "url": "http://marianne-lienhard.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "wahlen-glarus.ch",
+   "url": "http://www.wahlen-glarus.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "roman-hug.ch",
+   "url": "https://roman-hug.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "martullo-blocher.ch",
+   "url": "https://www.martullo-blocher.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "franz-grueter.ch",
+   "url": "http://www.franz-grueter.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "hartmann2023.ch",
+   "url": "https://hartmann2023.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "michele-bloechliger.ch",
+   "url": "https://www.michele-bloechliger.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "xn--monika-regger-3ob.ch",
+   "url": "https://www.xn--monika-regger-3ob.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "rolandbuechel.ch",
+   "url": "http://www.rolandbuechel.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "mike-egger.ch",
+   "url": "http://mike-egger.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "esther-friedli.ch",
+   "url": "http://www.esther-friedli.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "walter-gartmann.ch",
+   "url": "http://www.walter-gartmann.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "christof-hartmann.ch",
+   "url": "http://www.christof-hartmann.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "lukas-reimann.ch",
+   "url": "http://www.lukas-reimann.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "hannesgermann.ch",
+   "url": "http://www.hannesgermann.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "thomas-hurter.ch",
+   "url": "http://www.thomas-hurter.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "dino-tamagni.ch",
+   "url": "https://dino-tamagni.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "schwarzbuben.ch",
+   "url": "https://www.schwarzbuben.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "remy-wyssmann.ch",
+   "url": "https://remy-wyssmann.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "roman-buergi.ch",
+   "url": "http://www.roman-buergi.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "marcel-dettling.ch",
+   "url": "https://www.marcel-dettling.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "herbert-huwiler.ch",
+   "url": "https://www.herbert-huwiler.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "xaver-schuler.ch",
+   "url": "http://www.xaver-schuler.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "pirmin-schwander.ch",
+   "url": "http://www.pirmin-schwander.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "diana-gutjahr.ch",
+   "url": "http://www.diana-gutjahr.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "ursmartin.ch",
+   "url": "https://ursmartin.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "denise-neuweiler.ch",
+   "url": "http://www.denise-neuweiler.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "pascal-schmid.ch",
+   "url": "http://www.pascal-schmid.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "jakob-stark.ch",
+   "url": "https://jakob-stark.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "manuel-strupler.ch",
+   "url": "http://www.manuel-strupler.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "marcochiesa.ch",
+   "url": "https://www.marcochiesa.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "vais.ch",
+   "url": "http://www.vais.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "pieromarchesi.ch",
+   "url": "https://www.pieromarchesi.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "paolopamini.ch",
+   "url": "http://www.paolopamini.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "yvan-pahud.ch",
+   "url": "http://www.yvan-pahud.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "ruppen2015.ch",
+   "url": "http://www.ruppen2015.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "aeschi.com",
+   "url": "https://www.aeschi.com/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "stephan-schleiss.ch",
+   "url": "http://www.stephan-schleiss.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "heinz-taennler.ch",
+   "url": "https://heinz-taennler.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "xn--ninafehrdsel-llb.ch",
+   "url": "http://www.xn--ninafehrdsel-llb.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "benjamin-fischer.ch",
+   "url": "https://benjamin-fischer.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "martinhaab.ch",
+   "url": "http://www.martinhaab.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "martinhuebscher.ch",
+   "url": "http://www.martinhuebscher.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "thomasmatter.ch",
+   "url": "http://www.thomasmatter.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "natalie-rickli.ch",
+   "url": "http://www.natalie-rickli.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "gregor-rutz.ch",
+   "url": "http://www.gregor-rutz.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "therese-schlaepfer.ch",
+   "url": "https://therese-schlaepfer.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "barbara-steinemann.ch",
+   "url": "https://www.barbara-steinemann.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "ernst-stocker.ch",
+   "url": "http://www.ernst-stocker.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  },
+  {
+   "host": "nationalrat.brunowalliser.ch",
+   "url": "http://www.nationalrat.brunowalliser.ch/",
+   "kanton": "",
+   "via": "svp.ch/menschen",
+   "person": ""
+  }
+ ]
+}

@@ -1,0 +1,2154 @@
+{
+  "hinweis": "status: aktiv = auf der Website sichtbar, neu = Entwurf (noch prüfen), aus = ausgeblendet. manuell: true = wird vom Skript nie überschrieben. doris_dabei: true = Doris nimmt teil (wird hervorgehoben).",
+  "anlaesse": [
+    {
+      "id": "svp:svp-hinwil.ch/termine/stammtisch-8/",
+      "slug": "stammtisch-2026-12-03",
+      "status": "aus",
+      "titel": "Stammtisch",
+      "start": "2026-12-03",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-hinwil.ch/termine/stammtisch-8/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-hinwil.ch",
+        "url": "https://svp-hinwil.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-hinwil.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-bezirk-dietikon.ch/termine/standaktion-zuhoeren-3/",
+      "slug": "standaktion-zuhoeren-2026-12-05",
+      "status": "aktiv",
+      "titel": "Standaktion \"zuhören\"",
+      "start": "2026-12-05",
+      "ende": null,
+      "ort": {
+        "name": "Birmensdorf"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-dietikon.ch/termine/standaktion-zuhoeren-3/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Dietikon",
+        "url": "https://svp-bezirk-dietikon.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Dietikon",
+      "prio": 5,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-thurgau.ch/aktuell/termine/fuer-einen-schlanken-staat-unterschriftensammlung/",
+      "slug": "fuer-einen-schlanken-staat-unterschriftensammlung-2026-12-05",
+      "status": "aktiv",
+      "titel": "«Für einen schlanken Staat» Unterschriftensammlung",
+      "start": "2026-12-05T09:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Maitlibrunnen, Frauenfelder Altstadt"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-thurgau.ch/aktuell/termine/fuer-einen-schlanken-staat-unterschriftensammlung/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Thurgau",
+        "url": "https://www.svp-thurgau.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Thurgau",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "geo": {
+        "x": 224.87,
+        "y": 27.74,
+        "lat": 47.5559,
+        "lon": 8.89842,
+        "kanton": "TG",
+        "plz": "8500",
+        "ort": "Frauenfeld",
+        "genau": true
+      }
+    },
+    {
+      "id": "pro-schweiz:114@proschweiz.ch",
+      "slug": "eisstockschiessen-jungi-fuerd-schwiiz-bis-30-jahre-2026-12-05",
+      "status": "aktiv",
+      "titel": "Eisstockschiessen «Jungi fürd Schwiiz» (Bis 30 Jahre)",
+      "start": "2026-12-05T14:00:00+01:00",
+      "ende": null,
+      "online": false,
+      "ort": {
+        "name": "Radisson Blu Hotel Luzern",
+        "strasse": "Inseliquai 12",
+        "plz": "6005",
+        "stadt": "Luzern"
+      },
+      "veranstalter": {
+        "name": "Pro Schweiz",
+        "url": "https://proschweiz.ch/"
+      },
+      "rednerinnen": [],
+      "beschreibung": "Wichtig: Diese Veranstaltung richtet sich ausschliesslich an Personen bis 30 Jahre. \n\nBeim Eisstockschiessen «Jungi fürd Schwiiz» stehen Austausch, Teamgeist und gute Gespräche im Vordergrund.\n\nDie Veranstaltung ist kostenlos.\n\nJetzt anmelden!",
+      "quelle": "Pro Schweiz",
+      "quelle_url": "https://proschweiz.ch/events/eisstockschiessen-jungi-fuerd-schwiiz/",
+      "gefunden_am": "2026-12-02",
+      "stichworte": [],
+      "kategorie": "eu",
+      "geo": {
+        "x": 181.44,
+        "y": 85.77,
+        "lat": 47.03977,
+        "lon": 8.31283,
+        "kanton": "LU",
+        "plz": "6005",
+        "ort": "Luzern",
+        "genau": true
+      },
+      "kostenlos": true
+    },
+    {
+      "id": "svp:svp-thalwil.ch/termine/stammtisch-11/",
+      "slug": "stammtisch-2026-12-07",
+      "status": "aus",
+      "titel": "Stammtisch",
+      "start": "2026-12-07T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Rest. Höfli, thalwil"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-thalwil.ch/termine/stammtisch-11/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-thalwil.ch",
+        "url": "https://svp-thalwil.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-thalwil.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 199.97,
+        "y": 57.35,
+        "lat": 47.29325,
+        "lon": 8.56193,
+        "kanton": "ZH",
+        "plz": "8800",
+        "ort": "Thalwil",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-zuerich.ch/aktuell/termine/delegiertenversammlung-der-svp-des-kantons-zuerich-18/",
+      "slug": "delegiertenversammlung-der-svp-des-kantons-zuerich-2026-12-15",
+      "status": "aus",
+      "titel": "Delegiertenversammlung der SVP des Kantons Zürich",
+      "start": "2026-12-15T19:30:00+01:00",
+      "ende": null,
+      "online": false,
+      "ort": null,
+      "veranstalter": {
+        "name": "SVP Kanton Zürich",
+        "url": "https://www.svp-zuerich.ch/"
+      },
+      "rednerinnen": [],
+      "beschreibung": "Forum AgroVet-Strickhof, Eschikon 29, Lindau. Zur Einladung",
+      "quelle": "SVP Kanton Zürich",
+      "quelle_url": "https://www.svp-zuerich.ch/aktuell/termine/delegiertenversammlung-der-svp-des-kantons-zuerich-18/",
+      "gefunden_am": "2026-12-02",
+      "stichworte": [
+        "Delegiertenversammlung"
+      ],
+      "kategorie": "weitere",
+      "geo": null
+    },
+    {
+      "id": "svp:svp-seeland.ch/aktuell/termine/svp-bi-de-luet-port/",
+      "slug": "svp-bi-de-luet-port-2026-12-16",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt (Port)",
+      "start": "2026-12-16T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Feuerwehrmagazin Port"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-seeland.ch/aktuell/termine/svp-bi-de-luet-port/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Seeland",
+        "url": "https://svp-seeland.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Seeland",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-aarberg.ch/termine/svp-bi-de-luet-port/"
+      ],
+      "geo": {
+        "x": 100.9,
+        "y": 77.8,
+        "lat": 47.11462,
+        "lon": 7.25282,
+        "kanton": "BE",
+        "plz": "2562",
+        "ort": "Port",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalrae-2026-12-22",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Alois Huber und Nationalrätin Stefanie Heimgartner und Nationalrat Thomas Burgherr und Nationalrat Andreas Glarner und Benjamin Giezendanner und Nationalrat Christoph Riner und Nationalrat Christian Glur",
+      "start": "2026-12-22T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Gasthof zum Schützen",
+        "strasse": "",
+        "plz": "5000",
+        "stadt": "Aarau"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 161.03,
+        "y": 47.05,
+        "lat": 47.38973,
+        "lon": 8.0482,
+        "kanton": "AG",
+        "plz": "5000",
+        "ort": "Aarau",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Alois Huber",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Stefanie Heimgartner",
+          "rolle": "Nationalrätin"
+        },
+        {
+          "name": "Thomas Burgherr",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Andreas Glarner",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Christoph Riner",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Christian Glur",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "Politapéro mit Sessionsrückblick",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.udc.ch/actualites/agenda/ludc-proche-de-vous-avec-le-conseiller-national-alois-huber-et-la-conseillere-nationale-stefanie-heimgartner-et-le-conseiller-national-thomas-burgherr-et-le-conseiller-national-andreas-glarne-3/",
+        "https://www.svpag.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+        "https://www.svp-bezirkbaden.ch/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+        "https://www.svp-kulm.ch/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+        "https://www.svp-bezirk-laufenburg.ch/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+        "https://www.svp-bezirkbremgarten.ch/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+        "https://www.svp-bezirk-lenzburg.ch/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
+        "https://www.svp-bezirk-rheinfelden.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/"
+      ]
+    },
+    {
+      "id": "svp:svp-hitzkirch.ch/termine/neujahrsgruss-2027-svp-hitzkirch/",
+      "slug": "neujahrsgruss-2027-svp-hitzkirch-2026-12-31",
+      "status": "aus",
+      "titel": "Neujahrsgruss 2027 – SVP Hitzkirch",
+      "start": "2026-12-31",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-hitzkirch.ch/termine/neujahrsgruss-2027-svp-hitzkirch/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-hitzkirch.ch",
+        "url": "https://svp-hitzkirch.ch/"
+      },
+      "beschreibung": "Neujahrsgruss – SVP Hitzkirch\nLiebe Einwohnerinnen und Einwohner von Hitzkirch\nZum Jahreswechsel wünschen wir Ihnen allen ein gutes neues Jahr, viel Gesundheit, Zuversicht und persönliche Erfolge.\nEin neues Jahr bringt neue Chancen, neue Herausforderungen und Raum für konstruktive Gespräche. Uns ist wichtig, auch im kommenden Jahr den Dialog mit der Bevölkerung zu pflegen und uns mit Augenmass, Verantwortung und Respekt für unsere Gemeinde einzusetzen.\nWir wünschen Ihnen einen gelungenen Start ins neue Jahr und alles Gute für die kommenden Monate.\nFreundliche Grüsse SVP Hitzkirch\nDer Vorstand",
+      "quelle": "svp-hitzkirch.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 177.35,
+        "y": 65.3,
+        "lat": 47.22433,
+        "lon": 8.2619,
+        "kanton": "LU",
+        "plz": "6285",
+        "ort": "Hitzkirch",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-moosseedorf.ch/termine/neujahrsapero-der-gemeinde/",
+      "slug": "neujahrsapero-gemeinde-2027-01-02",
+      "status": "aus",
+      "titel": "Neujahrsapéro Gemeinde",
+      "start": "2027-01-02T11:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Kirchgemeindehaus"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-moosseedorf.ch/termine/neujahrsapero-der-gemeinde/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 121.61,
+        "y": 95.63,
+        "kanton": "BE",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-moosseedorf.ch",
+        "url": "https://svp-moosseedorf.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-moosseedorf.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-frauenfeld.ch/aktuell/termine/neujahrsapero/"
+      ],
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp-weinfelden-ch:2027-01-03:sonntag-03-januar-2027-neujahrsapero-mit",
+      "slug": "sonntag-03-januar-2027-neujahrsapero-mit-der-bezirkspartei-2027-01-03",
+      "status": "aus",
+      "titel": "Sonntag, 03. Januar 2027 | Neujahrsapéro mit der Bezirkspartei Weinfelden",
+      "start": "2027-01-03",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://svp-weinfelden.ch/termine/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-weinfelden.ch",
+        "url": "https://svp-weinfelden.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-weinfelden.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 240.78,
+        "y": 26.25,
+        "lat": 47.56638,
+        "lon": 9.11022,
+        "kanton": "TG",
+        "plz": "8570",
+        "ort": "Weinfelden",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp-bezirk-weinfelden-ch:2027-01-03:neujahres-apero-im-waldschulzimmer-weinf",
+      "slug": "neujahres-apero-im-waldschulzimmer-weinfelden-2027-01-03",
+      "status": "aus",
+      "titel": "Neujahres-Apéro im Waldschulzimmer, Weinfelden",
+      "start": "2027-01-03T03:01:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "03.01.2027            Neujahres-Apéro im Waldschulzimmer, Weinfelden"
+      },
+      "online": false,
+      "quelle_url": "https://svp-bezirk-weinfelden.ch/termine/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-bezirk-weinfelden.ch",
+        "url": "https://svp-bezirk-weinfelden.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-bezirk-weinfelden.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 62.23,
+        "y": 102.72,
+        "lat": 46.88854,
+        "lon": 6.74619,
+        "kanton": "NE",
+        "plz": "2027",
+        "ort": "Fresens",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-kriens.ch/termine/neujahrstreffen-svp-kriens/",
+      "slug": "neujahrstreffen-svp-kriens-2027-01-06",
+      "status": "aus",
+      "titel": "Neujahrstreffen SVP Kriens",
+      "start": "2027-01-06T19:15:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Infos folgen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-kriens.ch/termine/neujahrstreffen-svp-kriens/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-kriens.ch",
+        "url": "https://svp-kriens.ch/"
+      },
+      "beschreibung": "Anmeldung via pr&#x61;&#x65;&#x73;ide&#x6e;&#x74;@sv&#x70;&#x2d;kri&#x65;&#x6e;&#x73;.c&#x68;",
+      "quelle": "svp-kriens.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 179.1,
+        "y": 86.62,
+        "lat": 47.03235,
+        "lon": 8.28188,
+        "kanton": "LU",
+        "plz": "6010",
+        "ort": "Kriens",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-thalwil.ch/termine/neujahrsempfang-svp-thalwil-und-friends/",
+      "slug": "neujahrsempfang-svp-thalwil-und-friends-2027-01-12",
+      "status": "aus",
+      "titel": "Neujahrsempfang SVP Thalwil und Friends",
+      "start": "2027-01-12",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-thalwil.ch/termine/neujahrsempfang-svp-thalwil-und-friends/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-thalwil.ch",
+        "url": "https://svp-thalwil.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-thalwil.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 199.97,
+        "y": 57.35,
+        "lat": 47.29325,
+        "lon": 8.56193,
+        "kanton": "ZH",
+        "plz": "8800",
+        "ort": "Thalwil",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-sz.ch/aktuell/termine/oeffentlicher-informationsabend-zum-vertragspaket-eu-schweiz/",
+      "slug": "oeffentlicher-informationsabend-zum-vertragspaket-eu-schwe-2027-01-12",
+      "status": "aktiv",
+      "titel": "Öffentlicher Informationsabend zum Vertragspaket EU/Schweiz",
+      "start": "2027-01-12T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Aula Schulhaus Seefeld Lachen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-sz.ch/aktuell/termine/oeffentlicher-informationsabend-zum-vertragspaket-eu-schweiz/",
+      "kategorie": "eu",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Kanton Schwyz",
+        "url": "https://www.svp-sz.ch/"
+      },
+      "beschreibung": "Referenten:\nNationalrat Benjamin Giezendanner\nNationalrat Franz Grüter\nNationalrat Gregor Rutz",
+      "quelle": "SVP Kanton Schwyz",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-morschach.ch/termine"
+      ],
+      "geo": {
+        "x": 222.36,
+        "y": 68.27,
+        "lat": 47.19177,
+        "lon": 8.8554,
+        "kanton": "SZ",
+        "plz": "8853",
+        "ort": "Lachen SZ",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-thurgau.ch/aktuell/termine/svp-bi-de-luet-informationen-und-diskussionen-ueber-die-eu-vertraege/",
+      "slug": "svp-bi-de-luet-informationen-und-diskussionen-ueber-die-eu-2027-01-13",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt | Informationen und Diskussionen über die EU-Verträge",
+      "start": "2027-01-13T20:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant Pizzeria Da Pulcinella Basadingerstrasse 18",
+        "strasse": "",
+        "plz": "8253",
+        "stadt": "Diessenhofen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-thurgau.ch/aktuell/termine/svp-bi-de-luet-informationen-und-diskussionen-ueber-die-eu-vertraege/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 213.53,
+        "y": 13.34,
+        "lat": 47.68715,
+        "lon": 8.75098,
+        "kanton": "TG",
+        "plz": "8253",
+        "ort": "Diessenhofen",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Thurgau",
+        "url": "https://www.svp-thurgau.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Thurgau",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag/",
+      "slug": "anlass-zum-eu-unterwerfungsvertrag-2027-01-14",
+      "status": "aktiv",
+      "titel": "Anlass zum EU-Unterwerfungsvertrag",
+      "start": "2027-01-14",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 176.75,
+        "y": 104.17,
+        "kanton": "OW",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Obwalden",
+        "url": "https://www.svp-ow.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Obwalden",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-eschenbach-sg.ch/termine/neujahrsapero-svp-see-gaster/",
+      "slug": "neujahrsapero-svp-see-gaster-2027-01-14",
+      "status": "aus",
+      "titel": "Neujahrsapéro SVP See-Gaster",
+      "start": "2027-01-14T20:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Offen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-eschenbach-sg.ch/termine/neujahrsapero-svp-see-gaster/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 253.5,
+        "y": 56.09,
+        "kanton": "SG",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-eschenbach-sg.ch",
+        "url": "https://svp-eschenbach-sg.ch/"
+      },
+      "beschreibung": "Besuch von Regierungsrat Christof Hartmann",
+      "quelle": "svp-eschenbach-sg.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-bezirk-dietikon.ch/termine/albisgueetlitagung/",
+      "slug": "albisgueetlitagung-2027-01-15",
+      "status": "aus",
+      "titel": "Albisgüetlitagung",
+      "start": "2027-01-15",
+      "ende": null,
+      "ort": {
+        "name": "Albisgüetli, Zürich"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-dietikon.ch/termine/albisgueetlitagung/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 194.26,
+        "y": 45.86,
+        "lat": 47.39733,
+        "lon": 8.48849,
+        "kanton": "ZH",
+        "plz": "8064",
+        "ort": "Zürich",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Dietikon",
+        "url": "https://svp-bezirk-dietikon.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Dietikon",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-bezirkbuelach.ch/aktuell/termine/albisgueetli-tagung/",
+        "https://www.svp-eglisau.ch/termine/albisgueetli-tagung/",
+        "https://www.svp-oberembrach.ch/termine/albisgueetli-tagung-2/",
+        "https://www.svp-bauma.ch/termine/albisgueetli-tagung/"
+      ],
+      "ausgeblendet_grund": "doppelt: albisgueetli-tagung-2027-01-15"
+    },
+    {
+      "id": "manuell:albisgueetli-2027",
+      "slug": "albisgueetli-tagung-2027-01-15",
+      "status": "aktiv",
+      "manuell": true,
+      "titel": "Albisgüetli-Tagung 2027",
+      "start": "2027-01-15T16:45:00+01:00",
+      "ende": null,
+      "online": false,
+      "ort": {
+        "name": "Festsaal Schützenhaus Albisgüetli",
+        "strasse": "Üetlibergstrasse 341",
+        "plz": "8045",
+        "stadt": "Zürich"
+      },
+      "veranstalter": {
+        "name": "SVP Kanton Zürich",
+        "url": "https://www.svp-zuerich.ch/"
+      },
+      "rednerinnen": [],
+      "beschreibung": "Die traditionelle Albisgüetli-Tagung der SVP des Kantons Zürich – einer der grössten politischen Anlässe der Schweiz zum Jahresauftakt.",
+      "quelle": "SVP Uitikon (Terminkalender)",
+      "quelle_url": "https://www.svp-uitikon.ch/termine/albisgueetli-tagung/",
+      "gefunden_am": "2026-12-02",
+      "stichworte": [
+        "Albisgüetli"
+      ],
+      "kategorie": "weitere",
+      "geo": {
+        "x": 196.14,
+        "y": 50.19,
+        "lat": 47.35816,
+        "lon": 8.51271,
+        "kanton": "ZH",
+        "plz": "8045",
+        "ort": "Zürich",
+        "genau": true
+      },
+      "weitere_quellen": [
+        "https://www.svp-bezirkbuelach.ch/aktuell/termine/albisgueetli-tagung/",
+        "https://www.svp-eglisau.ch/termine/albisgueetli-tagung/",
+        "https://www.svp-oberembrach.ch/termine/albisgueetli-tagung-2/",
+        "https://www.svp-bauma.ch/termine/albisgueetli-tagung/",
+        "https://www.svp-bezirk-dietikon.ch/termine/albisgueetlitagung/"
+      ]
+    },
+    {
+      "id": "bezirk-svp-andelfingen-ch:2027-01-20:neujahrsessen",
+      "slug": "neujahrsessen-2027-01-20",
+      "status": "aus",
+      "titel": "Neujahrsessen",
+      "start": "2027-01-20T20:01:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Mi 20.01.2027 Neujahrsessen"
+      },
+      "online": false,
+      "quelle_url": "https://svp-bezirk-andelfingen.ch/termine/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "bezirk.svp-andelfingen.ch",
+        "url": "https://bezirk.svp-andelfingen.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "bezirk.svp-andelfingen.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 62.23,
+        "y": 102.72,
+        "lat": 46.88854,
+        "lon": 6.74619,
+        "kanton": "NE",
+        "plz": "2027",
+        "ort": "Fresens",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-fr.ch/aktuell/termine/neujahrsanlass-svp-freiburg/",
+      "slug": "neujahrsanlass-svp-freiburg-2027-01-22",
+      "status": "aus",
+      "titel": "Neujahrsanlass SVP Freiburg",
+      "start": "2027-01-22",
+      "ende": null,
+      "ort": {
+        "name": "See"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-fr.ch/aktuell/termine/neujahrsanlass-svp-freiburg/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 83.88,
+        "y": 118.82,
+        "kanton": "FR",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Freiburg",
+        "url": "https://www.svp-fr.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Freiburg",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-sense.ch/termine/neujahrsanlass-svp-freiburg/"
+      ],
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-lu.ch/termine/wahlveranstaltung-mit-podium/",
+      "slug": "wahlveranstaltung-mit-podium-2027-01-22",
+      "status": "aktiv",
+      "titel": "Wahlveranstaltung mit Podium",
+      "start": "2027-01-22T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "WK Entlebuch"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-lu.ch/termine/wahlveranstaltung-mit-podium/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Ebikon",
+        "url": "https://svp-ebikon.ch/"
+      },
+      "beschreibung": "Programm:\n– 19.30 – 19.35 Begrüssung\n– 19.35 bis maximum 20.15 Vorstellung der 7 SVP-Kantonsratskandidaten\nkurze Pause\n– 20.30 Einführungsreferat von Patrick Hafner 10 bis 15 Minuten (Herausforderung Bauen ausserhalb BZ, RPG2, Gestaltungsvorgaben, Digitalisierung)\n– 20.45 Podium: Bauen Ausserhalb der Bauzone\nMit Patrick Hafner, Markus Kretz  (Moderation Fritz Gerber)\n-Anschliessend Beantwortung von Fragen aus dem Publikum\n22.00 Schluss",
+      "quelle": "SVP Ebikon",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-wahlkreisentlebuch.ch/termine/wahlveranstaltung-mit-podium/",
+        "https://www.svp-wahlkreishochdorf.ch/termine/wahlveranstaltung-mit-podium/",
+        "https://www.svp-wahlkreisluzernland.ch/termine/wahlveranstaltung-mit-podium/",
+        "https://www.svp-wahlkreissursee.ch/termine/wahlveranstaltung-mit-podium/",
+        "https://www.svp-wahlkreiswillisau.ch/aktuell/termine/wahlveranstaltung-mit-podium/"
+      ],
+      "geo": {
+        "x": 168.37,
+        "y": 76.54,
+        "kanton": "LU",
+        "genau": false
+      }
+    },
+    {
+      "id": "svp:svp-lu.ch/termine/eu-anlass/",
+      "slug": "eu-anlass-2027-01-27",
+      "status": "aktiv",
+      "titel": "EU-Anlass",
+      "start": "2027-01-27T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Sursee"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-lu.ch/termine/eu-anlass/",
+      "kategorie": "eu",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Ebikon",
+        "url": "https://svp-ebikon.ch/"
+      },
+      "beschreibung": "NR Martullo, NR Grüter",
+      "quelle": "SVP Ebikon",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-sempach.ch/termine/eu-anlass/"
+      ],
+      "geo": {
+        "x": 165.83,
+        "y": 71.26,
+        "lat": 47.17171,
+        "lon": 8.10906,
+        "kanton": "LU",
+        "plz": "6210",
+        "ort": "Sursee",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-bezirk-dietikon.ch/termine/svp-bi-de-lueuet/",
+      "slug": "svp-bi-de-lueuet-2027-01-29",
+      "status": "aus",
+      "titel": "«SVP bi de Lüüt»",
+      "start": "2027-01-29T17:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Rümlang"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-dietikon.ch/termine/svp-bi-de-lueuet/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Dietikon",
+        "url": "https://svp-bezirk-dietikon.ch/"
+      },
+      "beschreibung": "«SVP bi de Lüüt» im Rahmen der eidg. Delegiertenversammlung SVP Schweiz, voraussichtlich in Rümlang, ca. 17.30 Uhr",
+      "quelle": "SVP Bezirk Dietikon",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 197.28,
+        "y": 39.97,
+        "lat": 47.44988,
+        "lon": 8.52969,
+        "kanton": "ZH",
+        "plz": "8153",
+        "ort": "Rümlang",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/delegiertenversammlung-der-svp-schweiz-vom-30-januar-2027/",
+      "slug": "delegiertenversammlung-der-svp-schweiz-vom-30-januar-2027-2027-01-30",
+      "status": "aus",
+      "titel": "Delegiertenversammlung der SVP Schweiz vom 30. Januar 2027",
+      "start": "2027-01-30",
+      "ende": null,
+      "online": false,
+      "ort": null,
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "rednerinnen": [],
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "quelle_url": "https://www.svp.ch/aktuell/termine/delegiertenversammlung-der-svp-schweiz-vom-30-januar-2027/",
+      "gefunden_am": "2026-12-02",
+      "stichworte": [
+        "Delegiertenversammlung"
+      ],
+      "kategorie": "weitere",
+      "geo": null
+    },
+    {
+      "id": "svp:svp-lu.ch/termine/aschermittwoch2027/",
+      "slug": "aschermittwochsanlass-2027-02-10",
+      "status": "aktiv",
+      "titel": "Aschermittwochsanlass",
+      "start": "2027-02-10T18:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Dagmersellen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-lu.ch/termine/aschermittwoch2027/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Ebikon",
+        "url": "https://svp-ebikon.ch/"
+      },
+      "beschreibung": "a BR Ueli Maurer, Marcel Dettling",
+      "quelle": "SVP Ebikon",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-sempach.ch/termine/aschermittwochsanlass/"
+      ],
+      "geo": {
+        "x": 156.57,
+        "y": 66.54,
+        "lat": 47.21479,
+        "lon": 7.98736,
+        "kanton": "LU",
+        "plz": "6252",
+        "ort": "Dagmersellen",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-bezirk-winterthur.ch/termine/podium-in-neftenbach/",
+      "slug": "podium-in-neftenbach-2027-02-24",
+      "status": "aktiv",
+      "titel": "Podium in Neftenbach",
+      "start": "2027-02-24T20:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Neftenbach"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-winterthur.ch/termine/podium-in-neftenbach/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Winterthur",
+        "url": "https://svp-bezirk-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-wiesendangen.ch/termine/podium-in-neftenbach/"
+      ],
+      "geo": {
+        "x": 207.43,
+        "y": 31.39,
+        "lat": 47.5257,
+        "lon": 8.66601,
+        "kanton": "ZH",
+        "plz": "8413",
+        "ort": "Neftenbach",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-bezirkbuelach.ch/aktuell/termine/mobilisierungsanlass-svp-kanton-zuerich/",
+      "slug": "mobilisierungsanlass-svp-kanton-zuerich-2027-03-01",
+      "status": "aktiv",
+      "titel": "Mobilisierungsanlass SVP Kanton Zürich",
+      "start": "2027-03-01",
+      "ende": null,
+      "ort": {
+        "name": "Kanton Zürich"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirkbuelach.ch/aktuell/termine/mobilisierungsanlass-svp-kanton-zuerich/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Bülach",
+        "url": "https://svp-bezirkbuelach.ch/"
+      },
+      "beschreibung": "Datum noch offen (Februar / März 2027)",
+      "quelle": "SVP Bezirk Bülach",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-eglisau.ch/termine/mobilisierungsanlass-svp-kanton-zuerich/",
+        "https://www.svp-oberembrach.ch/termine/mobilisierungsanlass-svp-kanton-zuerich/"
+      ],
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      }
+    },
+    {
+      "id": "svp:svp-bezirk-winterthur.ch/termine/podium-der-handelskammer-im-casino-theater/",
+      "slug": "podium-der-handelskammer-im-casino-theater-2027-03-04",
+      "status": "aktiv",
+      "titel": "Podium der Handelskammer im Casino Theater",
+      "start": "2027-03-04",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-winterthur.ch/termine/podium-der-handelskammer-im-casino-theater/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Winterthur",
+        "url": "https://svp-bezirk-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-wiesendangen.ch/termine/podium-der-handelskammer-im-casino-theater/"
+      ]
+    },
+    {
+      "id": "svp:svp-bezirk-dietikon.ch/termine/prof-frank-urbaniok/",
+      "slug": "prof-frank-urbaniok-2027-03-10",
+      "status": "aus",
+      "titel": "Prof. Frank Urbaniok",
+      "start": "2027-03-10",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-dietikon.ch/termine/prof-frank-urbaniok/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Dietikon",
+        "url": "https://svp-bezirk-dietikon.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Dietikon",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-pfaeffikon.ch/termine/podiumsveranstaltung/",
+      "slug": "podiumsveranstaltung-2027-03-18",
+      "status": "aktiv",
+      "titel": "Podiumsveranstaltung",
+      "start": "2027-03-18",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-pfaeffikon.ch/termine/podiumsveranstaltung/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Pfäffikon",
+        "url": "https://svp-pfaeffikon.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Pfäffikon",
+      "prio": 5,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-duernten.ch/termine/svp-duernten-serviert/",
+      "slug": "svp-duernten-serviert-2027-03-18",
+      "status": "aus",
+      "titel": "SVP Dürnten Serviert",
+      "start": "2027-03-18T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Hessenhügel-Hütte",
+        "strasse": "",
+        "plz": "8632",
+        "stadt": "Dürnten"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-duernten.ch/termine/svp-duernten-serviert/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 221.79,
+        "y": 59.92,
+        "lat": 47.26699,
+        "lon": 8.84981,
+        "kanton": "ZH",
+        "plz": "8632",
+        "ort": "Tann",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-duernten.ch",
+        "url": "https://svp-duernten.ch/"
+      },
+      "beschreibung": "🥔🧀 SVP Dürnten serviert – gemeinsam ins Wahljahr 2027! 🇨🇭\nAm 18. März 2027 starten wir gemeinsam ins Wahljahr – gemütlich, gesellig und mitten in Dürnten.\nMit dabei ist unser Kantonsratskandidat Hansueli Stricker , der sich zusammen mit einem interessanten Gastredner auf persönliche Begegnungen, gute Gespräche und einen offenen Austausch freut.\nUnd weil Politik am besten dort stattfindet, wo Menschen zusammenkommen, wird natürlich auch aufgetischt: Wir servieren feines Raclette , schenken Getränke aus und sorgen für einen gemütlichen Abend in ungezwungener Atmosphäre.\nOb für ein gutes Gespräch, eine spannende Diskussion, ein Kennenlernen oder einfach für ein feines Raclette: Kommt vorbei und verbringt mit uns einen geselligen Abend.\nWir freuen uns auf viele bekannte und neue Gesichter – und ganz besonders auf die Dürtnerinnen und Dürtner!\n📅 18. März 2027\n🧀 Raclette & Getränke\n💬 Begegnungen, Gespräche & Austausch\nSVP Dürnten serviert – wir freuen uns auf euch!",
+      "quelle": "svp-duernten.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-pfaeffikon.ch/termine/standaktion-3/",
+      "slug": "standaktion-2027-03-27",
+      "status": "aktiv",
+      "titel": "Standaktion",
+      "start": "2027-03-27",
+      "ende": null,
+      "ort": {
+        "name": "Seestrasse Pfäffikon"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-pfaeffikon.ch/termine/standaktion-3/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Pfäffikon",
+        "url": "https://svp-pfaeffikon.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Pfäffikon",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "geo": {
+        "x": 218.49,
+        "y": 51.35,
+        "lat": 47.34459,
+        "lon": 8.80823,
+        "kanton": "ZH",
+        "plz": "8331",
+        "ort": "Auslikon",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-gossau-zh.ch/termine/podium-mit-rr-kandidaten/",
+      "slug": "podium-mit-rr-kandidaten-2027-03-Na",
+      "status": "aus",
+      "titel": "Podium mit RR-Kandidaten",
+      "start": "2027-03-NaN",
+      "ende": null,
+      "ort": {
+        "name": "Altrüti Gossau"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-gossau-zh.ch/termine/podium-mit-rr-kandidaten/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-gossau-zh.ch",
+        "url": "https://svp-gossau-zh.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-gossau-zh.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "ungültiges Datum"
+    },
+    {
+      "id": "svp:svp-bezirkbuelach.ch/aktuell/termine/bezirksanlass-eglisau-rafzerfeld/",
+      "slug": "bezirksanlass-eglisau-rafzerfeld-2027-04-01",
+      "status": "aus",
+      "titel": "Bezirksanlass Eglisau / Rafzerfeld",
+      "start": "2027-04-01",
+      "ende": null,
+      "ort": {
+        "name": "Bezirk Bülach"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirkbuelach.ch/aktuell/termine/bezirksanlass-eglisau-rafzerfeld/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Bülach",
+        "url": "https://svp-bezirkbuelach.ch/"
+      },
+      "beschreibung": "Datum noch offen (März / April 2027)",
+      "quelle": "SVP Bezirk Bülach",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-eglisau.ch/termine/bezirksanlass-eglisau-rafzerfeld/",
+        "https://www.svp-oberembrach.ch/termine/bezirksanlass-eglisau-rafzerfeld/"
+      ],
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 196.57,
+        "y": 26.01,
+        "lat": 47.57556,
+        "lon": 8.52279,
+        "kanton": "ZH",
+        "plz": "8193",
+        "ort": "Eglisau",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-eglisau.ch/termine/bezirksanlass-eglisau-rafzerfeld/",
+      "slug": "bezirksanlass-eglisau-rafzerfeld-2027-04-01-2",
+      "status": "aus",
+      "titel": "Bezirksanlass Eglisau / Rafzerfeld",
+      "start": "2027-04-01",
+      "ende": null,
+      "ort": {
+        "name": "Bezirk Bülach"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-eglisau.ch/termine/bezirksanlass-eglisau-rafzerfeld/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Eglisau",
+        "url": "https://svp-eglisau.ch/"
+      },
+      "beschreibung": "Datum noch offen (März / April 2027)",
+      "quelle": "SVP Eglisau",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-oberembrach.ch/termine/bezirksanlass-eglisau-rafzerfeld/"
+      ],
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 196.57,
+        "y": 26.01,
+        "lat": 47.57556,
+        "lon": 8.52279,
+        "kanton": "ZH",
+        "plz": "8193",
+        "ort": "Eglisau",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-oberembrach.ch/termine/bezirksanlass-eglisau-rafzerfeld/",
+      "slug": "bezirksanlass-eglisau-rafzerfeld-2027-04-01-2-2",
+      "status": "aus",
+      "titel": "Bezirksanlass Eglisau / Rafzerfeld",
+      "start": "2027-04-01",
+      "ende": null,
+      "ort": {
+        "name": "Bezirk Bülach"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-oberembrach.ch/termine/bezirksanlass-eglisau-rafzerfeld/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Oberembrach",
+        "url": "https://svp-oberembrach.ch/"
+      },
+      "beschreibung": "Datum noch offen (März / April 2027)",
+      "quelle": "SVP Oberembrach",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "geo": {
+        "x": 196.57,
+        "y": 26.01,
+        "lat": 47.57556,
+        "lon": 8.52279,
+        "kanton": "ZH",
+        "plz": "8193",
+        "ort": "Eglisau",
+        "genau": true
+      },
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-gr.ch/aktuell/termine/higa-chur-mit-kandidaten/",
+      "slug": "higa-chur-mit-kandidaten-2027-04-01",
+      "status": "aktiv",
+      "titel": "HIGA Chur mit Kandidaten",
+      "start": "2027-04-01T12:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Chur"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-gr.ch/aktuell/termine/higa-chur-mit-kandidaten/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Mittelprättigau",
+        "url": "https://svp-mittelpraettigau.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Mittelprättigau",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "geo": {
+        "x": 274.38,
+        "y": 104.4,
+        "lat": 46.85644,
+        "lon": 9.52879,
+        "kanton": "GR",
+        "plz": "7000",
+        "ort": "Chur",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-2/",
+      "slug": "anlass-zum-eu-unterwerfungsvertrag-2027-04-22",
+      "status": "aktiv",
+      "titel": "Anlass zum EU-Unterwerfungsvertrag",
+      "start": "2027-04-22",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-2/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 176.75,
+        "y": 104.17,
+        "kanton": "OW",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Obwalden",
+        "url": "https://www.svp-ow.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Obwalden",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-11/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-paolo-pamini-2027-04-24",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Paolo Pamini",
+      "start": "2027-04-24T09:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Palazzo die Congressi",
+        "strasse": "",
+        "plz": "6900",
+        "stadt": "Lugano"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-11/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 232.25,
+        "y": 199.65,
+        "lat": 46.00854,
+        "lon": 8.95234,
+        "kanton": "TI",
+        "plz": "6900",
+        "ort": "Lugano",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Paolo Pamini",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.udc.ch/actualites/agenda/udc-proche-de-vous-avec-le-conseiller-national-paolo-pamini-12/"
+      ]
+    },
+    {
+      "id": "svp:svp-bern.ch/aktuell/termine/bea-5/",
+      "slug": "bea-2027-04-30",
+      "status": "aktiv",
+      "titel": "BEA",
+      "start": "2027-04-30",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-bern.ch/aktuell/termine/bea-5/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Kanton Bern",
+        "url": "https://www.svp-bern.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Kanton Bern",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-senioren.ch/aktuell/termine/bea-4/",
+        "https://www.svp-heimberg.ch/termine/bea-4/",
+        "https://www.svp-belp.ch/termine/bea-4/",
+        "https://www.svp-lauperswil.ch/aktuell/termine/bea-4/",
+        "https://www.svp-vechigen.ch/aktuell/termine/bea-4/",
+        "https://www.svp-seeland.ch/aktuell/termine/bea-4/",
+        "https://www.svp-aarberg.ch/termine/bea-4/",
+        "https://www.svp-bueren.ch/termine/bea-3/",
+        "https://www.svp-ins.ch/aktuell/termine/bea-4/",
+        "https://www.svp-jolimont.ch/aktuell/termine/bea-4/"
+      ],
+      "geo": {
+        "x": 116.16,
+        "y": 94.77,
+        "lat": 46.9621,
+        "lon": 7.45386,
+        "kanton": "BE",
+        "plz": "3014",
+        "ort": "Bern",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-lu.ch/termine/luga-mit-svp-stand-2/",
+      "slug": "luga-stand-mit-lu-nw-ur-ow-2027-04-30",
+      "status": "aktiv",
+      "titel": "LUGA mit SVP Stand",
+      "start": "2027-04-30",
+      "ende": null,
+      "ort": {
+        "name": "LUGA Halle 2"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-lu.ch/termine/luga-mit-svp-stand-2/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Ebikon",
+        "url": "https://svp-ebikon.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Ebikon",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-ow.ch/termine/luga-stand-mit-lu-nw-ur-ow/"
+      ],
+      "geo": {
+        "x": 181.44,
+        "y": 85.77,
+        "lat": 47.03977,
+        "lon": 8.31283,
+        "kanton": "LU",
+        "plz": "6005",
+        "ort": "Luzern",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-10/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-paolo-pamini-2027-05-13",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Paolo Pamini",
+      "start": "2027-05-13T09:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Palazzo die Congressi",
+        "strasse": "",
+        "plz": "6900",
+        "stadt": "Lugano"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-10/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 232.25,
+        "y": 199.65,
+        "lat": 46.00854,
+        "lon": 8.95234,
+        "kanton": "TI",
+        "plz": "6900",
+        "ort": "Lugano",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Paolo Pamini",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.udc.ch/actualites/agenda/udc-proche-de-vous-avec-le-conseiller-national-paolo-pamini-11/"
+      ]
+    },
+    {
+      "id": "kampagne:9987",
+      "slug": "podium-veranstaltung-nein-zu-unterwerfungsvertrag-mit-svp-2027-05-19",
+      "status": "aktiv",
+      "titel": "Podium-Veranstaltung NEIN zu Unterwerfungsvertrag mit SVP-Präsident Marcel Dettling und Nationalrat Edgar Bischof",
+      "start": "2027-05-19T19:30:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Gemeindesaal",
+        "strasse": "",
+        "plz": "9055",
+        "stadt": "Bühler"
+      },
+      "online": false,
+      "quelle_url": "https://unterwerfungsvertrag.ch/veranstaltung/podium-veranstaltung-nein-zu-unterwerfungsvertrag-mit-svp-praesident-marcel-dettling-und-nationalrat-edgar-bischof/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 264.66,
+        "y": 47.01,
+        "lat": 47.37472,
+        "lon": 9.42038,
+        "kanton": "AR",
+        "plz": "9055",
+        "ort": "Bühler",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Marcel Dettling",
+          "rolle": "SVP-Präsident"
+        },
+        {
+          "name": "Edgar Bischof",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "Komitee «Nein zum EU-Unterwerfungsvertrag»",
+        "url": "https://unterwerfungsvertrag.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "Kampagne «Nein zum EU-Unterwerfungsvertrag»",
+      "prio": 2,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-ow.ch/termine/nationaler-aktions-und-sammeltag-gegen-den-eu-unterwerfungsvertrag-2/",
+      "slug": "nationaler-aktions-und-sammeltag-gegen-den-eu-unterwerfung-2027-05-22",
+      "status": "aktiv",
+      "titel": "Nationaler Aktions- und Sammeltag gegen den EU-Unterwerfungsvertrag",
+      "start": "2027-05-22",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-ow.ch/termine/nationaler-aktions-und-sammeltag-gegen-den-eu-unterwerfungsvertrag-2/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 176.75,
+        "y": 104.17,
+        "kanton": "OW",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Obwalden",
+        "url": "https://www.svp-ow.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Obwalden",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-nationalrat-franz-grueter/",
+      "slug": "oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-natio",
+      "status": "aktiv",
+      "titel": "Öffentlicher Informationsabend zum EU-Vertragspaket Schweiz mit Nationalrat Franz Grüter",
+      "start": "2027-05-26T19:30:00+02:00",
+      "ende": null,
+      "online": false,
+      "ort": {
+        "name": "Hotel & Gasthaus Die Perle",
+        "strasse": "",
+        "plz": "6035",
+        "stadt": "Perlen"
+      },
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "rednerinnen": [
+        {
+          "name": "Franz Grüter",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "quelle_url": "https://www.svp.ch/aktuell/termine/oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-nationalrat-franz-grueter/",
+      "gefunden_am": "2026-12-02",
+      "stichworte": [
+        "EU",
+        "Vertragspaket",
+        "Informationsabend"
+      ],
+      "kategorie": "eu",
+      "geo": {
+        "x": 184.77,
+        "y": 78.22,
+        "lat": 47.10739,
+        "lon": 8.35783,
+        "kanton": "LU",
+        "plz": "6035",
+        "ort": "Perlen",
+        "genau": true
+      },
+      "weitere_quellen": [
+        "https://unterwerfungsvertrag.ch/veranstaltung/oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-nationalrat-franz-grueter/",
+        "https://www.svp-lu.ch/termine/eu-anlass-in-root/",
+        "https://www.svp-lu.ch/termine/eu-anlass-in-perlen/",
+        "https://www.svp-wahlkreisentlebuch.ch/termine/eu-anlass-in-perlen/",
+        "https://www.svp-wahlkreishochdorf.ch/termine/eu-anlass-in-perlen/",
+        "https://www.svp-wahlkreisluzernland.ch/termine/eu-anlass-in-perlen/",
+        "https://www.svp-wahlkreissursee.ch/termine/eu-anlass-in-perlen/",
+        "https://www.svp-wahlkreiswillisau.ch/aktuell/termine/eu-anlass-in-perlen/"
+      ],
+      "prio": 2
+    },
+    {
+      "id": "svp:svp-ow.ch/termine/nationaler-aktions-und-sammeltag-gegen-den-eu-unterwerfungsvertrag-3/",
+      "slug": "nationaler-aktions-und-sammeltag-gegen-den-eu-unterwerfung-2027-06-19",
+      "status": "aktiv",
+      "titel": "Nationaler Aktions- und Sammeltag gegen den EU-Unterwerfungsvertrag",
+      "start": "2027-06-19",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-ow.ch/termine/nationaler-aktions-und-sammeltag-gegen-den-eu-unterwerfungsvertrag-3/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 176.75,
+        "y": 104.17,
+        "kanton": "OW",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Obwalden",
+        "url": "https://www.svp-ow.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Obwalden",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/wahlauftaktfest-der-svp-schweiz-vom-26-juni-2027/",
+      "slug": "delegiertenversammlung-der-svp-schweiz-vom-26-juni-2027-2027-06-26",
+      "status": "aus",
+      "titel": "Delegiertenversammlung der SVP Schweiz vom 26. juni 2027",
+      "start": "2027-06-26",
+      "ende": null,
+      "online": false,
+      "ort": null,
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "rednerinnen": [],
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "quelle_url": "https://www.svp.ch/aktuell/termine/wahlauftaktfest-der-svp-schweiz-vom-26-juni-2027/",
+      "gefunden_am": "2026-12-02",
+      "stichworte": [
+        "Delegiertenversammlung"
+      ],
+      "kategorie": "weitere",
+      "geo": null
+    },
+    {
+      "id": "svp:svp-sg.ch/aktuell/termine/wahlauftakt-svp-kanton-st-gallen-2/",
+      "slug": "wahlauftakt-svp-kanton-st-gallen-2027-08-18",
+      "status": "aktiv",
+      "titel": "Wahlauftakt SVP Kanton St.Gallen",
+      "start": "2027-08-18T20:00:00+02:00",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-sg.ch/aktuell/termine/wahlauftakt-svp-kanton-st-gallen-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 253.5,
+        "y": 56.09,
+        "kanton": "SG",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Kanton St. Gallen",
+        "url": "https://www.svp-sg.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Kanton St. Gallen",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-rorschach.ch/termine/wahlauftakt-svp-kanton-st-gallen/",
+        "https://www.svp-stgallen.ch/termine/wahlauftakt-svp-kanton-st-gallen-2/"
+      ]
+    },
+    {
+      "id": "svp:svp-kriens.ch/termine/sommerevent-svp-kriens/",
+      "slug": "sommerevent-svp-kriens-2027-08-21",
+      "status": "aus",
+      "titel": "Sommerevent SVP Kriens",
+      "start": "2027-08-21T10:30:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Infos folgen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-kriens.ch/termine/sommerevent-svp-kriens/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-kriens.ch",
+        "url": "https://svp-kriens.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "svp-kriens.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 179.1,
+        "y": 86.62,
+        "lat": 47.03235,
+        "lon": 8.28188,
+        "kanton": "LU",
+        "plz": "6010",
+        "ort": "Kriens",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-3/",
+      "slug": "anlass-zum-eu-unterwerfungsvertrag-2027-08-26",
+      "status": "aktiv",
+      "titel": "Anlass zum EU-Unterwerfungsvertrag",
+      "start": "2027-08-26",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-3/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 176.75,
+        "y": 104.17,
+        "kanton": "OW",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Obwalden",
+        "url": "https://www.svp-ow.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Obwalden",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-ar.ch/aktuell/termine/wahlauftakt-svp-ch/",
+      "slug": "nationaler-wahlauftakt-der-svp-schweiz-2027-08-28",
+      "status": "aktiv",
+      "titel": "Nationaler Wahlauftakt der SVP Schweiz",
+      "start": "2027-08-28",
+      "ende": null,
+      "ort": {
+        "name": "Pilatus Arena Kriens"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-ar.ch/aktuell/termine/wahlauftakt-svp-ch/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Appenzell Ausserrhoden",
+        "url": "https://www.svp-ar.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Appenzell Ausserrhoden",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-gr.ch/aktuell/termine/wahlauftakt-svp-ch/",
+        "https://www.svp-ow.ch/termine/nationaler-wahlauftakt-der-svp-schweiz/"
+      ],
+      "geo": {
+        "x": 179.1,
+        "y": 86.62,
+        "lat": 47.03235,
+        "lon": 8.28188,
+        "kanton": "LU",
+        "plz": "6010",
+        "ort": "Kriens",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-12/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-paolo-pamini-2027-08-28",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Paolo Pamini",
+      "start": "2027-08-28T09:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Palazzo die Congressi",
+        "strasse": "",
+        "plz": "6900",
+        "stadt": "Lugano"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-12/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 232.25,
+        "y": 199.65,
+        "lat": 46.00854,
+        "lon": 8.95234,
+        "kanton": "TI",
+        "plz": "6900",
+        "ort": "Lugano",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Paolo Pamini",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.udc.ch/actualites/agenda/udc-proche-de-vous-avec-le-conseiller-national-paolo-pamini-13/"
+      ]
+    },
+    {
+      "id": "svp:svp-dietlikon.ch/termine/sternmarsch-svp-sektionen-hardwaldgemeinden-2/",
+      "slug": "svp-anlass-hardwaldgemeinden-sternmarsch-2027-09-03",
+      "status": "aus",
+      "titel": "SVP-Anlass Hardwaldgemeinden - Sternmarsch",
+      "start": "2027-09-03T18:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Hardwaldturm"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-dietlikon.ch/termine/sternmarsch-svp-sektionen-hardwaldgemeinden-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Dietlikon",
+        "url": "https://svp-dietlikon.ch/"
+      },
+      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: &#x6b;&#x6f;&#x6e;&#x74;&#x61;&#x6b;&#x74;@svp-diet&#x6c;&#x69;&#x6b;&#x6f;&#x6e;&#x2e;&#x63;&#x68;",
+      "quelle": "SVP Dietlikon",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-lu.ch/termine/sempachertag-traditioneller-parteianlass/",
+      "slug": "sempachertag-traditioneller-parteianlass-2027-09-17",
+      "status": "aktiv",
+      "titel": "Sempachertag (Traditioneller Parteianlass)",
+      "start": "2027-09-17T18:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Sempach"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-lu.ch/termine/sempachertag-traditioneller-parteianlass/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Ebikon",
+        "url": "https://svp-ebikon.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Ebikon",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "geo": {
+        "x": 172.34,
+        "y": 75.49,
+        "lat": 47.13313,
+        "lon": 8.19439,
+        "kanton": "LU",
+        "plz": "6204",
+        "ort": "Sempach",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-gr.ch/aktuell/termine/wahlanlass-svp-graubuenden/",
+      "slug": "wahlanlass-svp-graubuenden-2027-09-18",
+      "status": "aktiv",
+      "titel": "Wahlanlass SVP Graubünden",
+      "start": "2027-09-18T14:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "noch offen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-gr.ch/aktuell/termine/wahlanlass-svp-graubuenden/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 275.85,
+        "y": 123.69,
+        "kanton": "GR",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Mittelprättigau",
+        "url": "https://svp-mittelpraettigau.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Mittelprättigau",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-thurgau.ch/aktuell/termine/wega-die-thurgauer-messe-2/",
+      "slug": "wega-die-thurgauer-messe-2027-09-30",
+      "status": "aktiv",
+      "titel": "WEGA - Die Thurgauer Messe",
+      "start": "2027-09-30",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-thurgau.ch/aktuell/termine/wega-die-thurgauer-messe-2/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Thurgau",
+        "url": "https://www.svp-thurgau.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Thurgau",
+      "prio": 4,
+      "gefunden_am": "2026-12-02",
+      "geo": {
+        "x": 240.78,
+        "y": 26.25,
+        "lat": 47.56638,
+        "lon": 9.11022,
+        "kanton": "TG",
+        "plz": "8570",
+        "ort": "Weinfelden",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp-duernten.ch/termine/svp-duernten-serviert-2/",
+      "slug": "svp-duernten-serviert-2027-09-30",
+      "status": "aus",
+      "titel": "SVP Dürnten Serviert",
+      "start": "2027-09-30T19:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Hessenhügel-Hütte",
+        "strasse": "",
+        "plz": "8632",
+        "stadt": "Dürnten"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-duernten.ch/termine/svp-duernten-serviert-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 221.79,
+        "y": 59.92,
+        "lat": 47.26699,
+        "lon": 8.84981,
+        "kanton": "ZH",
+        "plz": "8632",
+        "ort": "Tann",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-duernten.ch",
+        "url": "https://svp-duernten.ch/"
+      },
+      "beschreibung": "🔥🇨🇭 SVP Dürnten serviert – zuhören, austauschen, gemeinsam anpacken!\nAm 30. September 2027 laden wir zu unserem zweiten «SVP Dürnten serviert» im Jahr 2027 ein.\nWir lassen das Jahr Revue passieren – vor allem aber wollen wir euch zuhören . Was beschäftigt die Menschen in Dürnten? Wo drückt der Schuh? Was läuft gut, und wo braucht es Veränderungen?\nDer direkte Austausch mit der Bevölkerung ist uns wichtig. Eure Anliegen nehmen wir mit und bringen sie dort ein, wo Entscheidungen getroffen werden – in der Gemeinde, im Kanton und im Bund .\nUnd natürlich haben wir auch eine Überraschung für euch: Wer uns an diesem Abend besucht, wird noch nicht verraten. 😉 Freut euch auf einen spannenden Gast und einen interessanten Gastredner , der für Gesprächsstoff sorgen wird.\n🔥 Auf dem Grill warten Cervelats und weitere feine Grilladen , dazu schenken wir Getränke aus. Was es von euch braucht? Gute Laune, eure Meinung und Lust auf einen gemütlichen Abend mit interessanten Begegnungen.\nKommt vorbei, setzt euch zu uns und redet mit. Unkompliziert, persönlich und mitten in Dürnten.\nWir freuen uns auf viele interessante Gespräche, bekannte und neue Gesichter – und ganz besonders auf die Dürtnerinn",
+      "quelle": "svp-duernten.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-4/",
+      "slug": "anlass-zum-eu-unterwerfungsvertrag-2027-10-08",
+      "status": "aktiv",
+      "titel": "Anlass zum EU-Unterwerfungsvertrag",
+      "start": "2027-10-08",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-4/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 176.75,
+        "y": 104.17,
+        "kanton": "OW",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Obwalden",
+        "url": "https://www.svp-ow.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Obwalden",
+      "prio": 4,
+      "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-bezirkbuelach.ch/aktuell/termine/bezirksanlass-herbstfest-buelach/",
+      "slug": "bezirksanlass-herbstfest-buelach-2027-11-05",
+      "status": "aus",
+      "titel": "Bezirksanlass Herbstfest Bülach",
+      "start": "2027-11-05",
+      "ende": null,
+      "ort": {
+        "name": "Bezirk Bülach"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirkbuelach.ch/aktuell/termine/bezirksanlass-herbstfest-buelach/",
+      "kategorie": "weitere",
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "svp-bezirkbuelach.ch",
+        "url": "https://svp-bezirkbuelach.ch/"
+      },
+      "beschreibung": "Bezirksanlass Herbstfest Bülach",
+      "quelle": "svp-bezirkbuelach.ch",
+      "prio": 5,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp-eglisau.ch/termine/bezirksanlass-herbstfest-buelach/",
+        "https://www.svp-oberembrach.ch/termine/bezirksanlass-herbstfest-buelach/"
+      ],
+      "ausgeblendet_grund": "Regel: gesellig/intern",
+      "geo": {
+        "x": 198,
+        "y": 32.16,
+        "lat": 47.52003,
+        "lon": 8.54066,
+        "kanton": "ZH",
+        "plz": "8180",
+        "ort": "Bülach",
+        "genau": true
+      }
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-13/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-paolo-pamini-2027-11-20",
+      "status": "aktiv",
+      "titel": "SVP Bi de Lüt mit Nationalrat Paolo Pamini",
+      "start": "2027-11-20T09:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Palazzo die Congressi",
+        "strasse": "",
+        "plz": "6900",
+        "stadt": "Lugano"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-13/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 232.25,
+        "y": 199.65,
+        "lat": 46.00854,
+        "lon": 8.95234,
+        "kanton": "TI",
+        "plz": "6900",
+        "ort": "Lugano",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Paolo Pamini",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.udc.ch/actualites/agenda/udc-proche-de-vous-avec-le-conseiller-national-paolo-pamini-14/"
+      ]
+    }
+  ],
+  "zuletzt_geholt": "2026-12-07T06:41:49.604Z"
+}

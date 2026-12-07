@@ -1,0 +1,24 @@
+# Baut die Website bei jedem Pull Request (ohne Hochladen) und stellt sie als Download «vorschau-website» bereit.
+name: Prüfen
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  bauen:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Website bauen
+        working-directory: quelle
+        run: node build.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vorschau-website
+          path: public
+          include-hidden-files: true
+          retention-days: 14
