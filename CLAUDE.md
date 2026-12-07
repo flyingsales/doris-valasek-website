@@ -6,16 +6,23 @@ Betreuung: FlyingSales.ch – Norman Irion (GitHub: flyingsales).
 ## So laufen Änderungen ab (wichtig)
 
 1. Nie direkt auf `main` arbeiten. Für jede Änderung einen neuen Branch anlegen, z. B. `aenderung/foto-startseite`.
-2. Änderung machen, lokal bauen und prüfen (siehe «Bauen und Vorschau»).
-3. Committen, pushen und einen **Pull Request** auf `main` eröffnen. Im Pull Request kurz auf Deutsch beschreiben, was geändert wurde und warum.
-4. Norman prüft und gibt frei. Erst dann wird zusammengeführt, und GitHub lädt die Seite automatisch hoch (Workflow «Veröffentlichen», ca. 5 Minuten).
-5. Jeder Pull Request wird automatisch gebaut (Workflow «Prüfen»). Schlägt er fehl, Fehler beheben und neu pushen. Die fertige Seite liegt dort als Download «vorschau-website».
+2. Änderung machen, committen, pushen und einen **Pull Request** auf `main` eröffnen. Im Pull Request kurz auf Deutsch beschreiben, was geändert wurde und warum.
+3. GitHub baut und prüft jeden Pull Request automatisch (Workflow «Prüfen», Job «bauen», ca. 1–2 Minuten). Ist er rot: Fehlermeldung im Log lesen, beheben, neu pushen. Die fertige Seite liegt dort als Download «vorschau-website» (ZIP) zum Anschauen.
+4. Zusammenführen («Merge») geht erst, wenn «bauen» grün ist. Dann:
+   - **Reine Inhaltsänderungen darf Doris selbst zusammenführen.** Das sind nur diese vier Bereiche:
+     `quelle/texte.mjs`, `quelle/standpunkte/`, `quelle/assets/bilder/`, `quelle/daten/anlaesse.json`.
+   - **Alles andere wartet auf Normans Freigabe** (GitHub verlangt dann automatisch sein «Approve»). Das gilt, sobald der Pull Request auch nur eine andere Datei berührt, z. B. `style.css`, `build.mjs` oder `.github/`. Am besten Inhalts- und andere Änderungen in getrennten Pull Requests schicken.
+5. Nach dem Zusammenführen lädt GitHub die Seite automatisch hoch (Workflow «Veröffentlichen», ca. 5 Minuten). Danach die geänderte Seite auf https://doris-valasek.ch kurz ansehen.
 
-Nie ändern ohne ausdrücklichen Auftrag von Norman: `.github/` (Abläufe, Freigabe-Regel), `quelle/build.mjs` (Aufbau der Seite), `quelle/anlaesse-holen.mjs`, `quelle/quellen-finden.mjs`.
+Die fertige Seite wird vor dem Hochladen geprüft: Es dürfen nur Website-Dateien entstehen (HTML, CSS, Bilder, JSON, XML, ICS, VCF, TXT, SVG, ICO, Webmanifest), Dateinamen nur mit Buchstaben, Ziffern, Bindestrich und Unterstrich und genau einem Punkt. Sonst wird nichts hochgeladen.
+
+Nie ändern ohne ausdrücklichen Auftrag von Norman: `.github/` (Abläufe, Freigabe-Regel, Prüfung), `quelle/build.mjs` (Aufbau der Seite), `quelle/assets/.htaccess`, `quelle/anlaesse-holen.mjs`, `quelle/quellen-finden.mjs`.
 
 ## Bauen und Vorschau
 
-Voraussetzung: Windows mit Node.js ab Version 20 (der Bau nutzt PowerShell und `quelle/werkzeuge/cwebp.exe`).
+**Auf dem Mac (Doris) nicht lokal bauen.** Der Bau braucht Windows (PowerShell für die Vorschaubilder, `quelle/werkzeuge/cwebp.exe` für WebP). Stattdessen den Pull Request eröffnen und die Vorschau «vorschau-website» aus dem Workflow «Prüfen» verwenden. Vor dem Pushen selbst prüfen: `texte.mjs` muss gültiges JavaScript bleiben (Anführungszeichen, Kommas, Klammern), z. B. mit `node --check quelle/texte.mjs`, falls Node installiert ist.
+
+Auf Windows (Norman):
 
 ```
 cd quelle

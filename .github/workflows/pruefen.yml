@@ -1,4 +1,5 @@
-# Baut die Website bei jedem Pull Request (ohne Hochladen) und stellt sie als Download «vorschau-website» bereit.
+# Baut die Website bei jedem Pull Request (ohne Hochladen), prüft sie und stellt sie als Download «vorschau-website» bereit.
+# Der Job «bauen» muss grün sein, bevor ein Pull Request zusammengeführt werden kann.
 name: Prüfen
 on:
   pull_request:
@@ -10,12 +11,16 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - name: Website bauen
         working-directory: quelle
         run: node build.mjs
+      - name: Sicherheitsprüfung
+        run: node .github/scripts/ausgabe-pruefen.mjs public quelle/assets/.htaccess
       - uses: actions/upload-artifact@v4
         with:
           name: vorschau-website
