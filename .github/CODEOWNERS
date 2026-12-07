@@ -1,2 +1,9 @@
-# Jede Änderung braucht die Freigabe von Norman Irion (FlyingSales.ch)
+# Grundsatz: jede Änderung braucht die Freigabe von Norman Irion
 * @flyingsales
+# Inhalte: Doris darf selbst freigeben (Zeilen ohne Owner = kein Code-Owner-Review nötig)
+/quelle/texte.mjs
+/quelle/standpunkte/
+/quelle/assets/bilder/
+/quelle/daten/anlaesse.json
+# Abläufe und Regeln immer nur mit Norman
+/.github/ @flyingsales

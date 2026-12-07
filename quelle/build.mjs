@@ -846,9 +846,11 @@ ${feedItems.sort((x, y) => y.datum.localeCompare(x.datum)).map((i) => `  <item>
   await cp(path.join(HIER, 'daten', 'plz-suche.json'), path.join(OUT, 'anlaesse', 'plz.json'));
   // Ausgeblendete Anlässe (doppelt, gesellig …): Seiten nie löschen, sondern 301 auf den behaltenen Eintrag bzw. die Übersicht
   const sichtbareSlugs = new Set(aktiv.map((a) => a.slug));
-  const umleitungen = daten.anlaesse.filter((a) => a.status === 'aus' && a.slug && !sichtbareSlugs.has(a.slug)).map((a) => {
+  // Nur einfache Namen (Buchstaben, Ziffern, Bindestrich) – schützt die .htaccess vor eingeschmuggelten Befehlen
+  const SICHER = /^[A-Za-z0-9-]+$/;
+  const umleitungen = daten.anlaesse.filter((a) => a.status === 'aus' && a.slug && SICHER.test(a.slug) && !sichtbareSlugs.has(a.slug)).map((a) => {
     const ziel = (a.ausgeblendet_grund || '').match(/doppelt: (\S+)/)?.[1];
-    const z = ziel && sichtbareSlugs.has(ziel) ? ziel : '';
+    const z = ziel && SICHER.test(ziel) && sichtbareSlugs.has(ziel) ? ziel : '';
     const esc2 = a.slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     return `RewriteRule ^anlaesse/${esc2}/?$ https://doris-valasek.ch/anlaesse/${z ? z + '/' : ''} [R=301,L]\nRewriteRule ^anlaesse/${esc2}\\.ics$ https://doris-valasek.ch/anlaesse/${z ? z + '.ics' : 'kalender.ics'} [R=301,L]`;
   });

@@ -1,7 +1,12 @@
-# Baut die Website und lädt sie auf cyon (public_html/doris-valasek.ch).
-# - bei jedem freigegebenen Pull Request (Push auf main)
-# - jeden Montag 07:00 (Winterzeit): Anlässe holen, Daten zurückspeichern, bauen, hochladen
-# - von Hand: Actions → Veröffentlichen → Run workflow (holt ebenfalls Anlässe)
+# Veröffentlicht doris-valasek.ch auf cyon (public_html/doris-valasek.ch).
+# - bei jedem Push auf main (freigegebener / zusammengeführter Pull Request)
+# - jeden Montag 07:00 (Winterzeit) und von Hand (Actions → Veröffentlichen → Run workflow): zuerst Anlässe holen
+#
+# Sicherheit: Drei getrennte Schritte.
+#   daten      – holt Anlässe, speichert sie (Schlüssel fürs Repo). Führt keinen Website-Code aus.
+#   bauen      – baut die Website OHNE jeden Schlüssel (hier läuft Code, den Doris ändern darf).
+#   hochladen  – prüft die fertige Seite (nur erlaubte Dateitypen, .htaccess unverändert) und lädt sie hoch.
+#                Führt keinen Website-Code aus. Der cyon-Schlüssel kann nur in public_html/doris-valasek.ch auspacken.
 # Hochladen überschreibt nur, löscht nie etwas auf dem Server.
 name: Veröffentlichen
 on:
@@ -16,13 +21,12 @@ concurrency:
 permissions:
   contents: read
 jobs:
-  veroeffentlichen:
-    if: github.ref == 'refs/heads/main'
-    runs-on: windows-latest
+  daten:
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
     environment: production
-    defaults:
-      run:
-        shell: bash
+    outputs:
+      sha: ${{ steps.speichern.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,9 +34,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-
       - name: Anlässe holen
-        if: github.event_name != 'push'
         working-directory: quelle
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date +%-d)" -le 7 ]; then
@@ -40,22 +42,69 @@ jobs:
             node quellen-finden.mjs || echo "::warning::Quellensuche fehlgeschlagen, weiter mit bekannten Quellen"
           fi
           node anlaesse-holen.mjs
-
-      - name: Website bauen
-        working-directory: quelle
-        run: node build.mjs
-
       - name: Daten zurückspeichern
-        if: github.event_name != 'push'
+        id: speichern
         run: |
           git config user.name "Wochen-Update"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add quelle/daten quelle/assets/bilder/og
+          git add quelle/daten/anlaesse.json quelle/daten/quellen-gefunden.json
           if git diff --cached --quiet; then echo "Keine neuen Daten"; else
             git commit -m "Anlässe aktualisiert $(date +%d.%m.%Y) [skip ci]"
             git push origin HEAD:main
           fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+  bauen:
+    needs: daten
+    if: always() && github.ref == 'refs/heads/main' && (needs.daten.result == 'success' || needs.daten.result == 'skipped')
+    runs-on: windows-latest
+    outputs:
+      sha: ${{ steps.stand.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.daten.outputs.sha || github.sha }}
+          persist-credentials: false
+      - id: stand
+        shell: bash
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Website bauen
+        working-directory: quelle
+        run: node build.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website
+          path: public
+          include-hidden-files: true
+          retention-days: 3
+
+  hochladen:
+    needs: bauen
+    if: always() && needs.bauen.result == 'success'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Prüfregeln holen (ohne Website-Code)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.bauen.outputs.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            quelle/assets/.htaccess
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: website
+          path: ausgabe
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Sicherheitsprüfung
+        run: node .github/scripts/ausgabe-pruefen.mjs ausgabe quelle/assets/.htaccess
       - name: Hochladen nach cyon
         env:
           CYON_SCHLUESSEL: ${{ secrets.CYON_DEPLOY_SCHLUESSEL }}
@@ -64,17 +113,15 @@ jobs:
           printf '%s\n' "$CYON_SCHLUESSEL" > ~/.ssh/cyon_deploy
           chmod 600 ~/.ssh/cyon_deploy
           echo "s058.cyon.net ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPUCSPEMeWqNuQlQ0wqy+NG0YqEj8whLuDbKlKELY3NF" > ~/.ssh/known_hosts_cyon
-          # Der Schlüssel darf auf dem Server nur eines: ein tar-Archiv in public_html/doris-valasek.ch auspacken
-          tar -cf - -C public . | ssh -i ~/.ssh/cyon_deploy -o IdentitiesOnly=yes -o BatchMode=yes \
+          tar -cf - -C ausgabe . | ssh -i ~/.ssh/cyon_deploy -o IdentitiesOnly=yes -o BatchMode=yes \
             -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts_cyon \
             flyingsa@s058.cyon.net | tee upload.log
           rm -f ~/.ssh/cyon_deploy
           grep -q UPLOAD-OK upload.log
-
       - name: Live prüfen
         run: |
           fehler=0
-          for p in / /ueber-mich/ /standpunkte/ /anlaesse/ /medien/ /fr/ /it/ /sitemap.xml /feed.xml /anlaesse/kalender.ics; do
+          for p in / /ueber-mich/ /standpunkte/ /anlaesse/ /medien/ /fr/ /it/ /sitemap.xml /feed.xml /anlaesse/kalender.ics /style.css; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "https://doris-valasek.ch$p")
             echo "$code $p"; [ "$code" = "200" ] || fehler=1
           done
