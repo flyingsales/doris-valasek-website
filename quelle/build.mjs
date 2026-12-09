@@ -31,6 +31,7 @@ const MIT_ENTWUERFEN = process.argv.includes('--entwuerfe');
 // beschreibung: Ein Satz für Google und die Vorschau (max. 155 Zeichen)
 // status: entwurf | aktiv
 // bild: doris-valasek-lachend.jpg   (optional, aus assets/bilder)
+// bildtext: Doris Valasek lachend …  (optional, Bildbeschreibung für Blinde und Google; ohne Angabe: «Doris Valasek» bzw. Titel)
 // ogfoto: og-foto-erklaert.jpg      (optional, Foto im Vorschaubild, 2:3, aus assets/bilder)
 // ---
 // Markdown in einer Zeile -> HTML (gleiche Regeln wie im Editor, siehe inhalte/laden.mjs)
@@ -682,7 +683,7 @@ async function bauen() {
         <p class="hinweis">${t.quelle}: <a href="${a.quelle_url}" target="_blank" rel="noopener">${esc(a.quelle)}</a>. ${t.angaben_ohne_gewaehr}</p>
       </div>
       <aside class="share">
-        <img src="${og}" width="1200" height="630" alt="" loading="lazy">
+        <img src="${og}" width="1200" height="630" alt="${esc(a.titel)}" loading="lazy">
         <p class="share-h">${t.teilen}</p>
         <p class="share-links">
           <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(abs(p))}" target="_blank" rel="noopener">LinkedIn</a>
@@ -736,7 +737,7 @@ async function bauen() {
         ${s.status === 'entwurf' ? '<p class="badge">Entwurf – noch nicht freigegeben</p>' : ''}
       </div></header>
       <div class="wrap narrow article-body">
-        ${bild ? `<img class="article-img" src="${bild}" alt="" loading="lazy">` : ''}
+        ${bild ? `<img class="article-img" src="${bild}" alt="${esc(s.bildtext || (/^doris-valasek/.test(s.bild || '') ? 'Doris Valasek' : s.titel))}" loading="lazy">` : ''}
         ${s.html}
         <aside class="article-cta">
           <p><strong>${t.artikel_cta_h}</strong> ${t.artikel_cta_text}</p>
@@ -850,6 +851,45 @@ ${feedItems.sort((x, y) => y.datum.localeCompare(x.datum)).map((i) => `  <item>
   const heute = new Date().toISOString().slice(0, 10);
   await schreiben('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((p) => `  <url><loc>${abs(p)}</loc><lastmod>${heute}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   await schreiben('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  // llms.txt: Steckbrief für KI-Systeme (ChatGPT, Perplexity …), nur aus vorhandenen Inhalten erzeugt
+  const klar = (s = '') => String(s).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  await schreiben('llms.txt', `# Doris Valasek
+
+> ${klar(t0.person_beschreibung)}
+
+${klar(t0.kurzbios[0][1])}
+
+Offizielle Website: ${SITE}/ (Deutsch), ${SITE}/fr/ (Französisch), ${SITE}/it/ (Italienisch).
+Vollständiger Name: Doris Elisabeth Valasek Dobsa, Zürich.
+
+## Seiten
+
+- [Über mich – Werdegang](${SITE}/ueber-mich/): ${klar(t0.ueber_lead)}
+- [Standpunkte](${SITE}/standpunkte/): ${klar(t0.standpunkte_lead)}
+- [Anlässe gegen das EU-Vertragspaket](${SITE}/anlaesse/): ${klar(t0.anlaesse_lead)}
+- [Medien: Pressefotos und Kurzbiografie](${SITE}/medien/): ${klar(t0.medien_lead)}
+- [Kontakt und Links](${SITE}/links/)
+
+## Werdegang
+
+${t0.lebenslauf.map(([z, h, p]) => `- ${klar(z)}: ${klar(h)} – ${klar(p)}`).join('\n')}
+
+## Standpunkte
+
+${standpunkte.map((s) => `- [${klar(s.titel)}](${SITE}/standpunkte/${s.slug}/): ${klar(s.beschreibung)}`).join('\n') || '- (noch keine)'}
+
+## Nächste Anlässe
+
+${kommend.slice(0, 10).map((a) => `- ${a.start.slice(0, 10)}: [${klar(a.titel)}](${SITE}/anlaesse/${a.slug}/)${a.geo?.ort ? `, ${a.geo.ort}` : ''}`).join('\n') || '- (zurzeit keine)'}
+
+Alle Termine als Kalender: ${SITE}/anlaesse/kalender.ics
+
+## Kontakt
+
+- E-Mail: mail@doris-valasek.ch
+- LinkedIn: https://www.linkedin.com/in/doris-elisabeth-valasek-dobsa-29544b74/
+- Pro Schweiz: ${t0.ps_url}
+`);
   // Editor für Doris (Decap CMS), nicht indexiert
   await schreiben(path.join('admin', 'index.html'), editorSeite());
   // Kontakt fürs Adressbuch (vCard 3.0) – ohne Privatadresse
