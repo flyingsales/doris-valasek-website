@@ -538,6 +538,8 @@ async function bauen() {
         <ul class="chips">${t.sprachen.map((s) => `<li>${s}</li>`).join('')}</ul>
         <h2>${t.engagement_h2}</h2>
         <p>${t.engagement_text}</p>
+        <h2>${t.mitgliedschaften_h2}</h2>
+        <ul class="chips">${t.mitgliedschaften.map((m) => `<li>${m}</li>`).join('')}</ul>
       </div>
     </div></section>`,
     }));
