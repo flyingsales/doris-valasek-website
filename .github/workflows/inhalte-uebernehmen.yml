@@ -4,9 +4,10 @@
 #   - er aus diesem Repo stammt (kein Fork) und kein Entwurf («Draft») ist,
 #   - «Prüfen» für genau diesen Stand erfolgreich war,
 #   - er AUSSCHLIESSLICH diese Inhalts-Dateien berührt:
-#       quelle/texte.mjs, quelle/standpunkte/…, quelle/assets/bilder/…, quelle/daten/anlaesse.json
+#       quelle/texte.mjs, quelle/inhalte/*.json, quelle/standpunkte/…, quelle/assets/bilder/…, quelle/daten/anlaesse.json
 # Alles andere (build.mjs, style.css, .github/ …) bleibt liegen und wartet auf Normans Freigabe.
 # Wer zuerst die Vorschau ansehen will: Pull Request als Entwurf («Draft») eröffnen.
+# Änderungen aus dem Editor (Zweige cms/…) übernimmt der Editor selbst mit «Veröffentlichen».
 #
 # Sicherheit: Dieser Ablauf führt keinen Code aus dem Pull Request aus (kein Checkout),
 # er liest nur die Dateiliste über die GitHub-Schnittstelle.
@@ -27,7 +28,8 @@ jobs:
     if: >-
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'pull_request' &&
-      github.event.workflow_run.head_repository.full_name == github.repository
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      !startsWith(github.event.workflow_run.head_branch, 'cms/')
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
@@ -44,7 +46,7 @@ jobs:
           echo "Pull Request #$nr"
           gh api --paginate "repos/$REPO/pulls/$nr/files" --jq '.[] | .filename, (.previous_filename // empty)' > dateien.txt
           cat dateien.txt
-          erlaubt='^(quelle/texte\.mjs|quelle/daten/anlaesse\.json|quelle/standpunkte/[^/].*|quelle/assets/bilder/[^/].*)$'
+          erlaubt='^(quelle/texte\.mjs|quelle/inhalte/[^/]+\.json|quelle/daten/anlaesse\.json|quelle/standpunkte/[^/].*|quelle/assets/bilder/[^/].*)$'
           if [ ! -s dateien.txt ] || grep -Evq "$erlaubt" dateien.txt; then
             echo "::notice::#$nr berührt nicht nur Inhalte – wartet auf Normans Freigabe."
             exit 0

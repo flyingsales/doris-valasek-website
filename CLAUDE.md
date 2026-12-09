@@ -3,17 +3,23 @@
 Persönliche Website von Doris Elisabeth Valasek Dobsa, Senior Advisor bei Pro Schweiz (Zürich).
 Betreuung: FlyingSales.ch – Norman Irion (GitHub: flyingsales).
 
+## Editor für Doris (ohne Claude)
+
+Kleine Textänderungen macht Doris am einfachsten im Editor: **https://doris-valasek.ch/admin/** (Anmeldung mit ihrem GitHub-Konto). Dort sind die Seitentexte (Startseite, Über mich, Standpunkte-, Anlässe-, Medien- und Linkseite) und die Standpunkte-Beiträge in allen drei Sprachen bearbeitbar, mit Fett, Kursiv und Links.
+- «Speichern» legt einen Entwurf an (Pull Request auf einem Zweig `cms/…`), «Veröffentlichen» übernimmt ihn, danach lädt GitHub die Seite hoch (ca. 5 Minuten).
+- Welche Felder im Editor erscheinen, steht in `quelle/inhalte/felder.mjs` (nur mit Auftrag von Norman ändern). Der Editor selbst wird aus `quelle/inhalte/editor.mjs` gebaut, die Anmeldung läuft über `server/cms-auth.php` (liegt auf flyingsales.ch/api/).
+
 ## So laufen Änderungen ab (wichtig)
 
 1. Nie direkt auf `main` arbeiten. Für jede Änderung einen neuen Branch anlegen, z. B. `aenderung/foto-startseite`.
 2. Änderung machen, committen, pushen und einen **Pull Request** auf `main` eröffnen. Im Pull Request kurz auf Deutsch beschreiben, was geändert wurde und warum.
 3. GitHub baut und prüft jeden Pull Request automatisch (Workflow «Prüfen», Job «bauen», ca. 1–2 Minuten). Ist er rot: Fehlermeldung im Log lesen, beheben, neu pushen. Die fertige Seite liegt dort als Download «vorschau-website» (ZIP) zum Anschauen.
 4. Zusammenführen («Merge»):
-   - **Reine Inhaltsänderungen werden automatisch übernommen und veröffentlicht**, sobald «bauen» grün ist (Workflow «Inhalte übernehmen»). Doris muss nichts klicken. Das gilt nur, wenn der Pull Request ausschliesslich diese vier Bereiche berührt:
-     `quelle/texte.mjs`, `quelle/standpunkte/`, `quelle/assets/bilder/`, `quelle/daten/anlaesse.json`.
+   - **Reine Inhaltsänderungen werden automatisch übernommen und veröffentlicht**, sobald «bauen» grün ist (Workflow «Inhalte übernehmen»). Doris muss nichts klicken. Das gilt nur, wenn der Pull Request ausschliesslich diese Bereiche berührt:
+     `quelle/texte.mjs`, `quelle/inhalte/*.json`, `quelle/standpunkte/`, `quelle/assets/bilder/`, `quelle/daten/anlaesse.json`.
    - Wer vorher die Vorschau ansehen will: Pull Request als **Entwurf** («Draft», `gh pr create --draft`) eröffnen. Entwürfe werden nie automatisch übernommen. Wenn alles stimmt: `gh pr ready` – dann läuft die Prüfung neu und der Pull Request wird übernommen.
    - **Alles andere wartet auf Normans Freigabe** (GitHub verlangt dann automatisch sein «Approve»). Das gilt, sobald der Pull Request auch nur eine andere Datei berührt, z. B. `style.css`, `build.mjs` oder `.github/`. Inhalts- und andere Änderungen immer in getrennten Pull Requests schicken.
-   - **Neue Rubrik auf «Über mich»** (z. B. «Auszeichnungen»): kein `build.mjs` nötig. In `texte.mjs` bei `ueber_rubriken` einen Eintrag anfügen, in DE, FR und IT (Format steht dort im Kommentar).
+   - **Neue Rubrik auf «Über mich»** (z. B. «Auszeichnungen»): kein `build.mjs` nötig. In `quelle/inhalte/ueber-mich.json` bei `ueber_rubriken` einen Eintrag anfügen, in `de`, `fr` und `it` (Arten: `kaestchen`, `text`, `absaetze`, `liste`, jeweils mit `type` und `titel`) – oder im Editor «Rubrik hinzufügen».
 5. Nach dem Zusammenführen lädt GitHub die Seite automatisch hoch (Workflow «Veröffentlichen», ca. 5 Minuten). Danach die geänderte Seite auf https://doris-valasek.ch kurz ansehen.
 
 Die fertige Seite wird vor dem Hochladen geprüft: Es dürfen nur Website-Dateien entstehen (HTML, CSS, Bilder, JSON, XML, ICS, VCF, TXT, SVG, ICO, Webmanifest), Dateinamen nur mit Buchstaben, Ziffern, Bindestrich und Unterstrich und genau einem Punkt. Sonst wird nichts hochgeladen.
@@ -22,7 +28,7 @@ Nie ändern ohne ausdrücklichen Auftrag von Norman: `.github/` (Abläufe, Freig
 
 ## Bauen und Vorschau
 
-**Auf dem Mac (Doris) nicht lokal bauen.** Der Bau braucht Windows (PowerShell für die Vorschaubilder, `quelle/werkzeuge/cwebp.exe` für WebP). Stattdessen den Pull Request eröffnen und die Vorschau «vorschau-website» aus dem Workflow «Prüfen» verwenden. Vor dem Pushen selbst prüfen: `texte.mjs` muss gültiges JavaScript bleiben (Anführungszeichen, Kommas, Klammern), z. B. mit `node --check quelle/texte.mjs`, falls Node installiert ist.
+**Auf dem Mac (Doris) nicht lokal bauen.** Der Bau braucht Windows (PowerShell für die Vorschaubilder, `quelle/werkzeuge/cwebp.exe` für WebP). Stattdessen den Pull Request eröffnen und die Vorschau «vorschau-website» aus dem Workflow «Prüfen» verwenden. Vor dem Pushen selbst prüfen: `texte.mjs` muss gültiges JavaScript bleiben, die Dateien in `quelle/inhalte/` gültiges JSON (Anführungszeichen, Kommas, Klammern), z. B. mit `node --check quelle/texte.mjs` und `node -e "JSON.parse(require('fs').readFileSync('quelle/inhalte/startseite.json','utf8'))"`, falls Node installiert ist.
 
 Auf Windows (Norman):
 
@@ -38,8 +44,9 @@ Vorschau: Ordner `public/` mit einem lokalen Webserver öffnen, z. B. `npx serve
 
 | Was | Wo |
 |---|---|
-| Alle Seitentexte (Startseite, Über mich, Medien, Kontakt, Impressum, Datenschutz, Menü …) | `quelle/texte.mjs`, Blöcke `de`, `fr`, `it` |
-| Standpunkte (Beiträge) | `quelle/standpunkte/NAME.md` (Deutsch), `NAME.fr.md`, `NAME.it.md` |
+| Seitentexte (Startseite, Über mich, Standpunkte-, Anlässe-, Medien-, Linkseite) | `quelle/inhalte/<seite>.json`, je mit `de`, `fr`, `it` (auch im Editor). Formatierung als Markdown: `**fett**`, `*kursiv*`, `[Link](https://…)` |
+| Feste Texte (Menü, Knöpfe, Karte, Impressum, Datenschutz …) | `quelle/texte.mjs`, Blöcke `de`, `fr`, `it` |
+| Standpunkte (Beiträge) | `quelle/standpunkte/NAME.de.md`, `NAME.fr.md`, `NAME.it.md` (auch im Editor) |
 | Anlässe | `quelle/daten/anlaesse.json` (wird jeden Montag automatisch ergänzt) |
 | Fotos und Bilder | `quelle/assets/bilder/` |
 | Gestaltung (Farben, Schrift, Abstände) | `quelle/assets/style.css` |
@@ -49,11 +56,11 @@ Seitenadressen: Deutsch unter `/`, Französisch unter `/fr/`, Italienisch unter 
 
 ### Drei Sprachen
 
-Deutsch ist die Hauptversion. **Jede Textänderung immer in allen drei Sprachen machen** (in `texte.mjs` in den Blöcken `de`, `fr` und `it`, bei Standpunkten in allen drei Dateien). Pro Schweiz heisst auf Französisch «Pro Suisse» (prosuisse.info), auf Italienisch «Pro Svizzera» (prosvizzera.ch).
+Deutsch ist die Hauptversion. **Jede Textänderung immer in allen drei Sprachen machen** (in `quelle/inhalte/*.json` bzw. `texte.mjs` jeweils bei `de`, `fr` und `it`, bei Standpunkten in allen drei Dateien). Pro Schweiz heisst auf Französisch «Pro Suisse» (prosuisse.info), auf Italienisch «Pro Svizzera» (prosvizzera.ch).
 
 ### Standpunkt (Beitrag) schreiben
 
-Neue Datei `quelle/standpunkte/kurzer-name-mit-bindestrichen.md` plus `.fr.md` und `.it.md` mit gleichem Namen. Kopf:
+Neue Datei `quelle/standpunkte/kurzer-name-mit-bindestrichen.de.md` plus `.fr.md` und `.it.md` mit gleichem Namen (oder im Editor unter «Standpunkte»). Kopf:
 
 ```
 ---

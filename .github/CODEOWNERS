@@ -2,6 +2,7 @@
 * @flyingsales
 # Inhalte: Doris darf selbst freigeben (Zeilen ohne Owner = kein Code-Owner-Review nötig)
 /quelle/texte.mjs
+/quelle/inhalte/*.json
 /quelle/standpunkte/
 /quelle/assets/bilder/
 /quelle/daten/anlaesse.json
