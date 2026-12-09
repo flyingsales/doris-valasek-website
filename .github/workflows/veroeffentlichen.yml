@@ -32,10 +32,10 @@ jobs:
     outputs:
       sha: ${{ steps.speichern.outputs.sha }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ssh-key: ${{ secrets.REPO_SCHREIBSCHLUESSEL }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Anlässe holen
@@ -65,20 +65,20 @@ jobs:
     outputs:
       sha: ${{ steps.stand.outputs.sha }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ needs.daten.outputs.sha || github.sha }}
           persist-credentials: false
       - id: stand
         shell: bash
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Website bauen
         working-directory: quelle
         run: node build.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: website
           path: public
@@ -92,7 +92,7 @@ jobs:
     environment: production
     steps:
       - name: Prüfregeln holen (ohne Website-Code)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ needs.bauen.outputs.sha }}
           persist-credentials: false
@@ -100,11 +100,11 @@ jobs:
             .github/scripts
             quelle/assets/.htaccess
           sparse-checkout-cone-mode: false
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: website
           path: ausgabe
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Sicherheitsprüfung
