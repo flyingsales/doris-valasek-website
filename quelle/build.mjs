@@ -256,6 +256,7 @@ function seite(lang, { pfad, titel, beschreibung, og, ogTyp = 'website', schema 
   <style>${CSS_INLINE}</style>
   <link rel="alternate" type="application/rss+xml" title="${esc(t.feed_titel)}" href="/feed.xml">
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+  <script>var _paq=window._paq=window._paq||[];_paq.push(['disableCookies']);_paq.push(['trackPageView']);_paq.push(['enableLinkTracking']);(function(){var u='https://statistik.flyingsales.ch/';_paq.push(['setTrackerUrl',u+'matomo.php']);_paq.push(['setSiteId','8']);var d=document,g=d.createElement('script'),s=d.getElementsByTagName('script')[0];g.async=true;g.src=u+'matomo.js';s.parentNode.insertBefore(g,s);})();</script>
 </head>
 <body${koerper ? ` class="${koerper}"` : ''}>
   <a class="skip" href="#inhalt">${t.skip}</a>
