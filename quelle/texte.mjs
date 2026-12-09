@@ -1,3 +1,4 @@
+// Texte der Website doris-valasek.ch (DE = Hauptversion, FR und IT folgen).
 // Alle Texte der Website. Deutsch ist die Hauptversion.
 // Übersetzung: Block "de" kopieren als "fr" bzw. "it", Texte übersetzen,
 // dann in build.mjs bei SPRACHEN eintragen.
