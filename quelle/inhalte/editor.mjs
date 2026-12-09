@@ -93,7 +93,26 @@ export function editorKonfiguration() {
 
 const esc = (s) => s.replace(/</g, '\\u003c');
 
+// Seit 09.12.2026 läuft der Editor ohne GitHub-Login auf https://flyingsales.ch/doris-editor/
+// (Passwort, Speichern über den Server, siehe server/doris-editor/). /admin/ leitet nur noch dorthin.
 export function editorSeite() {
+  return `<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url=https://flyingsales.ch/doris-editor/">
+<title>Editor – doris-valasek.ch</title>
+</head>
+<body>
+<p><a href="https://flyingsales.ch/doris-editor/">Zum Editor</a></p>
+</body>
+</html>
+`;
+}
+
+// Frühere Fassung mit GitHub-Login (nicht mehr verwendet)
+export function editorSeiteGithub() {
   return `<!doctype html>
 <html lang="de">
 <head>

@@ -1,0 +1,14 @@
+# Editor doris-valasek.ch – nur mit Passwort (Benutzer in ~/private/doris-editor.htpasswd)
+AuthType Basic
+AuthName "Editor doris-valasek.ch"
+AuthUserFile /home/flyingsa/private/doris-editor.htpasswd
+Require valid-user
+Options -Indexes
+<IfModule mod_headers.c>
+Header always set X-Robots-Tag "noindex, nofollow"
+Header always set Cache-Control "no-store"
+</IfModule>
+DirectoryIndex index.html
+
+# Regeln der Hauptseite (Schrägstrich entfernen, .html weglassen) hier nicht anwenden
+RewriteEngine On

@@ -5,9 +5,9 @@ Betreuung: FlyingSales.ch – Norman Irion (GitHub: flyingsales).
 
 ## Editor für Doris (ohne Claude)
 
-Kleine Textänderungen macht Doris am einfachsten im Editor: **https://doris-valasek.ch/admin/** (Anmeldung mit ihrem GitHub-Konto). Dort sind die Seitentexte (Startseite, Über mich, Standpunkte-, Anlässe-, Medien- und Linkseite) und die Standpunkte-Beiträge in allen drei Sprachen bearbeitbar, mit Fett, Kursiv und Links.
-- «Speichern» legt einen Entwurf an (Pull Request auf einem Zweig `cms/…`), «Veröffentlichen» übernimmt ihn, danach lädt GitHub die Seite hoch (ca. 5 Minuten).
-- Welche Felder im Editor erscheinen, steht in `quelle/inhalte/felder.mjs` (nur mit Auftrag von Norman ändern). Der Editor selbst wird aus `quelle/inhalte/editor.mjs` gebaut, die Anmeldung läuft über `server/cms-auth.php` (liegt auf flyingsales.ch/api/).
+Kleine Textänderungen macht Doris am einfachsten im Editor: **https://flyingsales.ch/doris-editor/** (Benutzer `doris`, eigenes Passwort; ändern unter /doris-editor/passwort.php). doris-valasek.ch/admin/ leitet dorthin weiter. Bearbeitbar sind die Seitentexte (Startseite, Über mich, Standpunkte-, Anlässe-, Medien- und Linkseite) und die Standpunkte-Beiträge in allen drei Sprachen, mit Fett, Kursiv und Links.
+- «Veröffentlichen» im Editor speichert direkt auf `main` (Server-Kopie `~/private/doris-cms-repo`, eigener Deploy-Key), danach lädt «Veröffentlichen» die Seite hoch (ca. 5 Minuten). Der Server schreibt nur in `quelle/inhalte/*.json`, `quelle/standpunkte/*.md` und `quelle/assets/bilder/`; Löschen ist abgeschaltet.
+- Dateien des Editors: `server/doris-editor/` (index.html wird mit `node server/doris-editor/baue-index.mjs` aus `quelle/inhalte/editor.mjs` erzeugt und von Hand nach flyingsales.ch/doris-editor/ hochgeladen). Welche Felder erscheinen, steht in `quelle/inhalte/felder.mjs` (nur mit Auftrag von Norman ändern).
 
 ## So laufen Änderungen ab (wichtig)
 
