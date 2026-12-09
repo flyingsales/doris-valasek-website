@@ -67,6 +67,8 @@ const de = {
   anlass_standardtext: 'Weitere Informationen finden Sie beim Veranstalter.',
   anlass_meta_cta: 'Alle Details, Anmeldung beim Veranstalter und Eintrag in Ihren Kalender.',
   details_anmeldung: 'Details und Anmeldung', in_kalender: 'In meinen Kalender',
+  einladung_pdf: 'Einladung und Anmeldung (PDF)',
+  kosten: 'Kosten', ablauf: 'Ablauf des Abends', gut_zu_wissen: 'Gut zu wissen',
   quelle: 'Quelle', angaben_ohne_gewaehr: 'Angaben ohne Gewähr.', teilen: 'Anlass teilen',
 
   // Anlässe: Zusatzwissen (Übersicht)
@@ -214,6 +216,8 @@ const fr = {
   anlass_standardtext: 'Vous trouverez plus d’informations auprès de l’organisateur.',
   anlass_meta_cta: 'Tous les détails, l’inscription auprès de l’organisateur et l’ajout à votre calendrier.',
   details_anmeldung: 'Détails et inscription', in_kalender: 'Ajouter à mon calendrier',
+  einladung_pdf: 'Invitation et inscription (PDF)',
+  kosten: 'Coût', ablauf: 'Déroulement de la soirée', gut_zu_wissen: 'Bon à savoir',
   quelle: 'Source', angaben_ohne_gewaehr: 'Informations sans garantie.', teilen: 'Partager l’événement',
   kalender_schritte: [
     ['iPhone et Mac', 'Touchez « S’abonner au calendrier » et confirmez avec « S’abonner ».'],
@@ -350,6 +354,8 @@ const it = {
   anlass_standardtext: 'Ulteriori informazioni presso l’organizzatore.',
   anlass_meta_cta: 'Tutti i dettagli, l’iscrizione presso l’organizzatore e l’aggiunta al suo calendario.',
   details_anmeldung: 'Dettagli e iscrizione', in_kalender: 'Aggiungere al calendario',
+  einladung_pdf: 'Invito e iscrizione (PDF)',
+  kosten: 'Costo', ablauf: 'Programma della serata', gut_zu_wissen: 'Buono a sapersi',
   quelle: 'Fonte', angaben_ohne_gewaehr: 'Informazioni senza garanzia.', teilen: 'Condividere l’evento',
   kalender_schritte: [
     ['iPhone e Mac', 'Tocchi «Abbonarsi al calendario» e confermi con «Abbonati».'],

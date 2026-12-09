@@ -101,6 +101,14 @@ Text in Markdown. Zwischentitel mit ## …
 - Eigene Korrekturen mit `"manuell": true` markieren, damit sie nicht überschrieben werden.
 - Nur öffentliche Anlässe. Nie Delegierten-, Mitglieder- oder Parteiversammlungen.
 
+Zusatzangaben für wichtige Anlässe (alle freiwillig, erscheinen nur, wenn sie ausgefüllt sind):
+- `"preis"`: `{ "betrag": 95, "waehrung": "CHF", "text": "CHF 95.– pro Gast", "hinweis": "Was inbegriffen ist." }` – eigene Kachel «Kosten» und Preis in den Google-Strukturdaten.
+- `"programm"`: Liste aus `{ "zeit": "19:00", "was": "..." }` – ergibt den Abschnitt «Ablauf des Abends».
+- `"details"`: Liste aus `{ "titel": "Anmeldung", "text": "..." }` – ergibt den Abschnitt «Gut zu wissen» (Anmeldung, Anreise, Parkplätze …).
+- `"teilnehmen"`: Liste von Sätzen, die die allgemeinen Schritte unter «So nehmen Sie teil» für diesen Anlass ersetzen.
+- `"anmeldung_url"` und `"anmeldung_pdf": true` – der rote Knopf führt dann zur Einladung des Veranstalters und heisst «Einladung und Anmeldung (PDF)».
+- Fremde Flyer und Broschüren immer nur verlinken, nie ins Repo kopieren (Urheberrecht; PDF ist beim Hochladen auch nicht erlaubt). Angaben in eigenen Worten wiedergeben und die Quelle nennen.
+
 ## Regeln für Inhalte
 
 - Doris' Privatadresse nie veröffentlichen.

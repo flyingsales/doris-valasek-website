@@ -666,11 +666,11 @@
       "manuell": true,
       "titel": "Albisgüetli-Tagung 2027",
       "start": "2027-01-15T16:45:00+01:00",
-      "ende": null,
+      "ende": "2027-01-16T00:00:00+01:00",
       "online": false,
       "ort": {
         "name": "Festsaal Schützenhaus Albisgüetli",
-        "strasse": "Üetlibergstrasse 341",
+        "strasse": "Uetlibergstrasse 341",
         "plz": "8045",
         "stadt": "Zürich"
       },
@@ -678,13 +678,28 @@
         "name": "SVP Kanton Zürich",
         "url": "https://www.svp-zuerich.ch/"
       },
-      "rednerinnen": [],
-      "beschreibung": "Die traditionelle Albisgüetli-Tagung der SVP des Kantons Zürich – einer der grössten politischen Anlässe der Schweiz zum Jahresauftakt.",
-      "quelle": "SVP Uitikon (Terminkalender)",
-      "quelle_url": "https://www.svp-uitikon.ch/termine/albisgueetli-tagung/",
+      "rednerinnen": [
+        {
+          "name": "Domenik Ledergerber",
+          "rolle": "Kantonsrat, Präsident SVP Kanton Zürich (Begrüssungsansprache)"
+        },
+        {
+          "name": "Roger Köppel",
+          "rolle": "alt Nationalrat (Hauptrede)"
+        },
+        {
+          "name": "Ignazio Cassis",
+          "rolle": "Bundespräsident, Vorsteher EDA (Gastrede)"
+        }
+      ],
+      "beschreibung": "Die 39. Albisgüetli-Tagung der SVP des Kantons Zürich ist der traditionelle Parteitag der Zürcher SVP und einer der grössten politischen Anlässe der Schweiz zum Jahresauftakt. Der Abend verbindet Reden zur politischen Lage mit Abendessen, Musik und Geselligkeit.\n\nDie Begrüssungsansprache hält Kantonsrat Domenik Ledergerber, Präsident der SVP Kanton Zürich. Im Mittelpunkt steht die Rede von alt Nationalrat Roger Köppel. Die Gastrede hält Bundespräsident Ignazio Cassis (FDP), Vorsteher des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA). Nach der Tradition des Anlasses hat der Gastredner volle Redefreiheit und das letzte Wort.",
+      "quelle": "SVP Kanton Zürich, offizielle Einladung (PDF)",
+      "quelle_url": "https://www.svp-zuerich.ch/wp-content/uploads/sites/23/Einladung-AGT_Broschuere-2027.pdf",
       "gefunden_am": "2026-12-02",
       "stichworte": [
-        "Albisgüetli"
+        "Albisgüetli",
+        "Albisgüetli-Tagung",
+        "SVP Kanton Zürich"
       ],
       "kategorie": "weitere",
       "geo": {
@@ -703,7 +718,90 @@
         "https://www.svp-oberembrach.ch/termine/albisgueetli-tagung-2/",
         "https://www.svp-bauma.ch/termine/albisgueetli-tagung/",
         "https://www.svp-bezirk-dietikon.ch/termine/albisgueetlitagung/"
-      ]
+      ],
+      "anmeldung_url": "https://www.svp-zuerich.ch/wp-content/uploads/sites/23/Einladung-AGT_Broschuere-2027.pdf",
+      "preis": {
+        "betrag": 95,
+        "waehrung": "CHF",
+        "text": "CHF 95.– pro Gast",
+        "hinweis": "Für Tagung, Apéro und Nachtessen – ohne Getränke und ohne Mitternachtsimbiss."
+      },
+      "programm": [
+        {
+          "zeit": "16:45",
+          "was": "Türöffnung, Apéro, Einlass in den Saal"
+        },
+        {
+          "zeit": "18:15",
+          "was": "Musikalische Einstimmung der Grenadiermusik Zürich"
+        },
+        {
+          "zeit": "19:00",
+          "was": "Eröffnung mit dem Schweizerpsalm und Begrüssungsansprache von Kantonsrat Domenik Ledergerber, Präsident SVP Kanton Zürich"
+        },
+        {
+          "zeit": "19:40",
+          "was": "Ansprache von alt Nationalrat Roger Köppel, danach Beitrag der Grenadiermusik Zürich"
+        },
+        {
+          "zeit": "20:15",
+          "was": "Gemeinsames Abendessen"
+        },
+        {
+          "zeit": "21:15",
+          "was": "Ansprache von Bundespräsident Ignazio Cassis"
+        },
+        {
+          "zeit": "21:50",
+          "was": "Ziehung der Tombola-Hauptpreise"
+        },
+        {
+          "zeit": "22:45",
+          "was": "Après-Bar mit der JSVP im Restaurant"
+        },
+        {
+          "zeit": "24:00",
+          "was": "Mitternachtsimbiss"
+        }
+      ],
+      "details": [
+        {
+          "titel": "Anmeldung",
+          "text": "Als Anmeldung gilt allein die Einzahlung des Beitrags an die SVP Kanton Zürich. Die Zahlungsangaben stehen in der offiziellen Einladung (PDF). Wer zusammensitzen möchte, zahlt gemeinsam mit einer einzigen Einzahlung ein."
+        },
+        {
+          "titel": "Plätze und Eintrittsausweise",
+          "text": "Die Platzzahl ist beschränkt; die Plätze werden nach Einzahlung zugeteilt, über die Zuteilung wird keine Korrespondenz geführt. Die Eintrittsausweise kommen vor Weihnachten per Post und werden nicht zurückgenommen. Überzählige Personen werden vor Weihnachten benachrichtigt und erhalten den Betrag auf Wunsch zurück."
+        },
+        {
+          "titel": "Verhinderung",
+          "text": "Wer nicht kommen kann, gibt den Eintrittsausweis an Freunde weiter. Nicht benutzte Ausweise werden nicht zurückerstattet."
+        },
+        {
+          "titel": "Anreise mit dem Tram",
+          "text": "Tram 13 ab Zürich Hauptbahnhof bis zur Endstation Albisgüetli."
+        },
+        {
+          "titel": "Anreise mit dem Auto",
+          "text": "Beim Schützenhaus Albisgüetli stehen bewachte Parkplätze bereit, die Einweisung übernimmt der Parkdienst des Veranstalters. Fahrgemeinschaften sind erwünscht."
+        },
+        {
+          "titel": "Eingang",
+          "text": "Der Einlass erfolgt über den Seiteneingang zum Restaurant Albisgüetli an der Uetlibergstrasse 341."
+        },
+        {
+          "titel": "Tombola",
+          "text": "Neben 1400 Soforttreffern werden Hauptpreise ausgelost. Die Soforttreffer stehen bis zum Ende des Anlasses bereit."
+        }
+      ],
+      "teilnehmen": [
+        "Offizielle Einladung öffnen: Der Knopf «Einladung und Anmeldung (PDF)» führt zur Broschüre der SVP Kanton Zürich mit allen Angaben zur Einzahlung.",
+        "Rechtzeitig einzahlen: CHF 95.– pro Gast. Erst die Einzahlung gilt als Anmeldung, und die Platzzahl ist beschränkt. Wer zusammensitzen will, zahlt gemeinsam ein.",
+        "Eintrittsausweis abwarten: Er kommt vor Weihnachten per Post. Danach den Termin mit «In meinen Kalender» speichern.",
+        "Anreise planen: Tram 13 ab Hauptbahnhof bis Endstation Albisgüetli, oder mit dem Auto auf die bewachten Parkplätze beim Schützenhaus – Einlass über den Seiteneingang zum Restaurant.",
+        "Früh genug da sein: Türöffnung ist um 16:45 Uhr mit Apéro, die Tagung beginnt um 19:00 Uhr."
+      ],
+      "anmeldung_pdf": true
     },
     {
       "id": "bezirk-svp-andelfingen-ch:2027-01-20:neujahrsessen",
