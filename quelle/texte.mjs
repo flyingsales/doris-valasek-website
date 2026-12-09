@@ -200,7 +200,7 @@ const de = {
   datenschutz_titel: 'Datenschutzerklärung doris-valasek.ch (DSG)',
   datenschutz_h1: 'Datenschutzerklärung doris-valasek.ch',
   impressum_beschreibung: 'Impressum von doris-valasek.ch: verantwortlich für den Inhalt, Kontakt per E-Mail, Hinweise zu Anlässen, Links und zum Logo von Pro Schweiz.',
-  datenschutz_beschreibung: 'Datenschutz auf doris-valasek.ch: keine Cookies, kein Tracking, keine Inhalte von Drittanbietern. Was beim Besuch gespeichert wird und Ihre Rechte.',
+  datenschutz_beschreibung: 'Datenschutz auf doris-valasek.ch: keine Cookies, keine Inhalte von Drittanbietern, cookielose Besucherstatistik. Was beim Besuch gespeichert wird und Ihre Rechte.',
 
   // Medien
   medien_titel: 'Doris Valasek: Pressefotos und Kurzbiografie',
@@ -234,8 +234,9 @@ const de = {
     <p>Doris Elisabeth Valasek Dobsa, Zürich, <a href="mailto:mail@doris-valasek.ch">mail@doris-valasek.ch</a></p>
     <h2>Besuch dieser Website</h2>
     <p>Beim Aufruf speichert der Webhoster technisch notwendige Daten in Server-Logdateien (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser). Diese Daten dienen dem sicheren Betrieb der Website und werden nach kurzer Zeit gelöscht.</p>
-    <h2>Keine Cookies, kein Tracking</h2>
-    <p>Diese Website setzt keine Cookies, verwendet keine Analyse-Werkzeuge und lädt keine Inhalte von Drittanbietern (z. B. Schriften oder Videos).</p>
+    <h2>Keine Cookies, Besucherstatistik ohne Tracking</h2>
+    <p>Diese Website setzt keine Cookies und lädt keine Inhalte von Drittanbietern (z. B. Schriften oder Videos).</p>
+    <p>Um zu sehen, welche Inhalte gelesen werden und wie Besucherinnen und Besucher hierher finden, nutze ich die Statistik-Software Matomo. Sie wird in meinem Auftrag von FlyingSales.ch – Norman Irion, Marktgasse 1, 8600 Dübendorf, auf einem Server bei cyon in der Schweiz betrieben (statistik.flyingsales.ch). Matomo setzt keine Cookies; Ihre IP-Adresse wird vor dem Speichern gekürzt, sodass sie Ihnen nicht zugeordnet werden kann. Erfasst werden aufgerufene Seiten, Datum und Uhrzeit, die verweisende Website, Browser, Betriebssystem, Gerätetyp, Bildschirmgrösse, Sprache und das ungefähre Land. Die Angaben werden nur zusammengefasst ausgewertet und nicht weitergegeben. Wenn Sie in Ihrem Browser «Do Not Track» aktivieren, werden Ihre Besuche nicht erfasst.</p>
     <h2>Kontakt per E-Mail</h2>
     <p>Wenn Sie mir schreiben, verwende ich Ihre Angaben nur zur Beantwortung Ihrer Anfrage und gebe sie nicht weiter.</p>
     <h2>Teilen und Links auf andere Websites</h2>
@@ -427,7 +428,7 @@ const fr = {
   datenschutz_titel: 'Protection des données doris-valasek.ch (LPD)',
   datenschutz_h1: 'Déclaration de protection des données',
   impressum_beschreibung: 'Mentions légales de doris-valasek.ch : responsable du contenu, contact par e-mail, indications sur les événements, les liens et le logo de Pro Suisse.',
-  datenschutz_beschreibung: 'Protection des données sur doris-valasek.ch : pas de cookies, pas de suivi, aucun contenu de tiers. Ce qui est enregistré lors de la visite et vos droits.',
+  datenschutz_beschreibung: 'Protection des données sur doris-valasek.ch : pas de cookies, aucun contenu de tiers, statistiques sans cookies. Ce qui est enregistré lors de la visite et vos droits.',
 
   medien_titel: 'Doris Valasek : photos de presse et biographie',
   medien_beschreibung: 'Photos de presse en haute résolution et biographie de Doris Valasek, Senior Advisor chez Pro Suisse – libres d’utilisation pour les médias et les organisateurs.',
@@ -459,8 +460,9 @@ const fr = {
     <p>Doris Elisabeth Valasek Dobsa, Zurich, <a href="mailto:mail@doris-valasek.ch">mail@doris-valasek.ch</a></p>
     <h2>Visite de ce site</h2>
     <p>Lors de la consultation, l’hébergeur enregistre des données techniquement nécessaires dans des fichiers journaux (p. ex. adresse IP, date et heure, page consultée, navigateur). Ces données servent à l’exploitation sûre du site et sont effacées après peu de temps.</p>
-    <h2>Pas de cookies, pas de suivi</h2>
-    <p>Ce site n’utilise pas de cookies, pas d’outils d’analyse et ne charge aucun contenu de tiers (p. ex. polices ou vidéos).</p>
+    <h2>Pas de cookies, statistiques sans suivi</h2>
+    <p>Ce site n’utilise pas de cookies et ne charge aucun contenu de tiers (p. ex. polices ou vidéos).</p>
+    <p>Pour savoir quels contenus sont lus et comment les visiteurs arrivent ici, j’utilise le logiciel de statistiques Matomo. Il est exploité sur mandat par FlyingSales.ch – Norman Irion, Marktgasse 1, 8600 Dübendorf, sur un serveur de cyon en Suisse (statistik.flyingsales.ch). Matomo n’utilise pas de cookies ; votre adresse IP est raccourcie avant l’enregistrement, de sorte qu’elle ne peut pas vous être attribuée. Sont enregistrés : pages consultées, date et heure, site de provenance, navigateur, système d’exploitation, type d’appareil, taille d’écran, langue et pays approximatif. Ces données sont évaluées uniquement sous forme agrégée et ne sont pas transmises. Si vous activez « Do Not Track » dans votre navigateur, vos visites ne sont pas enregistrées.</p>
     <h2>Contact par e-mail</h2>
     <p>Si vous m’écrivez, j’utilise vos données uniquement pour répondre à votre demande et ne les transmets pas.</p>
     <h2>Partage et liens vers d’autres sites</h2>
@@ -663,7 +665,7 @@ const it = {
   datenschutz_titel: 'Protezione dei dati doris-valasek.ch (LPD)',
   datenschutz_h1: 'Dichiarazione sulla protezione dei dati',
   impressum_beschreibung: 'Colophon di doris-valasek.ch: responsabile dei contenuti, contatto via e-mail, indicazioni su eventi, link e logo di Pro Svizzera.',
-  datenschutz_beschreibung: 'Protezione dei dati su doris-valasek.ch: nessun cookie, nessun tracciamento, nessun contenuto di terzi. Che cosa viene registrato e i suoi diritti.',
+  datenschutz_beschreibung: 'Protezione dei dati su doris-valasek.ch: nessun cookie, nessun contenuto di terzi, statistiche senza cookie. Che cosa viene registrato e i suoi diritti.',
 
   medien_titel: 'Doris Valasek: foto stampa e biografia',
   medien_beschreibung: 'Foto stampa ad alta risoluzione e biografia di Doris Valasek, Senior Advisor di Pro Svizzera – liberamente utilizzabili per media e organizzatori.',
@@ -695,8 +697,9 @@ const it = {
     <p>Doris Elisabeth Valasek Dobsa, Zurigo, <a href="mailto:mail@doris-valasek.ch">mail@doris-valasek.ch</a></p>
     <h2>Visita di questo sito</h2>
     <p>Durante la consultazione, il provider registra dati tecnicamente necessari nei file di log del server (p. es. indirizzo IP, data e ora, pagina consultata, browser). Questi dati servono al funzionamento sicuro del sito e vengono cancellati dopo breve tempo.</p>
-    <h2>Nessun cookie, nessun tracciamento</h2>
-    <p>Questo sito non utilizza cookie né strumenti di analisi e non carica contenuti di terzi (p. es. caratteri o video).</p>
+    <h2>Nessun cookie, statistiche senza tracciamento</h2>
+    <p>Questo sito non utilizza cookie e non carica contenuti di terzi (p. es. caratteri o video).</p>
+    <p>Per sapere quali contenuti vengono letti e come i visitatori arrivano qui, utilizzo il software di statistica Matomo. È gestito su mio incarico da FlyingSales.ch – Norman Irion, Marktgasse 1, 8600 Dübendorf, su un server di cyon in Svizzera (statistik.flyingsales.ch). Matomo non utilizza cookie; il suo indirizzo IP viene abbreviato prima del salvataggio, in modo che non possa esserle attribuito. Vengono registrati: pagine visitate, data e ora, sito di provenienza, browser, sistema operativo, tipo di dispositivo, dimensione dello schermo, lingua e paese approssimativo. I dati vengono valutati solo in forma aggregata e non vengono trasmessi a terzi. Se attiva «Do Not Track» nel suo browser, le sue visite non vengono registrate.</p>
     <h2>Contatto via e-mail</h2>
     <p>Se mi scrive, utilizzo i suoi dati solo per rispondere alla sua richiesta e non li trasmetto a terzi.</p>
     <h2>Condivisione e link ad altri siti</h2>
