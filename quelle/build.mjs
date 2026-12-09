@@ -12,6 +12,8 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TEXTE } from './texte.mjs';
+import { inlineHtml } from './inhalte/laden.mjs';
+import { editorSeite } from './inhalte/editor.mjs';
 
 const HIER = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(HIER, '..', 'public');
@@ -31,11 +33,8 @@ const MIT_ENTWUERFEN = process.argv.includes('--entwuerfe');
 // bild: doris-valasek-lachend.jpg   (optional, aus assets/bilder)
 // ogfoto: og-foto-erklaert.jpg      (optional, Foto im Vorschaubild, 2:3, aus assets/bilder)
 // ---
-function mdInline(s) {
-  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>')
-    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => `<a href="${u}"${/^https?:/.test(u) && !u.startsWith(SITE) ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`);
-}
+// Markdown in einer Zeile -> HTML (gleiche Regeln wie im Editor, siehe inhalte/laden.mjs)
+const mdInline = inlineHtml;
 function md(text) {
   const out = [];
   for (const block of text.trim().split(/\n\s*\n/)) {
@@ -43,25 +42,47 @@ function md(text) {
     if (/^## /.test(b)) out.push(`<h2>${mdInline(b.slice(3))}</h2>`);
     else if (/^### /.test(b)) out.push(`<h3>${mdInline(b.slice(4))}</h3>`);
     else if (/^> /.test(b)) out.push(`<blockquote><p>${mdInline(b.replace(/^> ?/gm, '').replace(/\n/g, ' '))}</p></blockquote>`);
-    else if (/^- /.test(b)) out.push(`<ul>${b.split(/\n(?=- )/).map((l) => `<li>${mdInline(l.slice(2).replace(/\n\s*/g, ' '))}</li>`).join('')}</ul>`);
+    else if (/^[-*] /.test(b)) out.push(`<ul>${b.split(/\n(?=[-*] )/).map((l) => `<li>${mdInline(l.slice(2).replace(/\n\s*/g, ' '))}</li>`).join('')}</ul>`);
     else if (/^\d+\. /.test(b)) out.push(`<ol>${b.split(/\n(?=\d+\. )/).map((l) => `<li>${mdInline(l.replace(/^\d+\. /, '').replace(/\n\s*/g, ' '))}</li>`).join('')}</ol>`);
     else out.push(`<p>${mdInline(b.replace(/\n/g, ' '))}</p>`);
   }
   return out.join('\n');
 }
-// Sprachfassungen: name.md = Deutsch, name.fr.md = Französisch, name.it.md = Italienisch (gleiche Adresse je Sprache)
+// Kopf (YAML-Frontmatter) lesen: «name: wert», auch mit Anführungszeichen und mehrzeilig (so schreibt es der Editor)
+function kopfLesen(text) {
+  const kopf = {};
+  const zeilen = text.split('\n');
+  for (let i = 0; i < zeilen.length; i++) {
+    const m = zeilen[i].match(/^(\w+):\s*(.*)$/);
+    if (!m) continue;
+    let [, k, v] = m;
+    v = v.trim();
+    const block = v.match(/^([>|])[-+]?$/);
+    const weitere = [];
+    while (i + 1 < zeilen.length && /^\s+\S/.test(zeilen[i + 1])) weitere.push(zeilen[++i].trim());
+    if (block) v = weitere.join(block[1] === '>' ? ' ' : '\n');
+    else if (weitere.length) v = [v, ...weitere].join(' ');
+    if (/^'.*'$/s.test(v)) v = v.slice(1, -1).replace(/''/g, "'");
+    else if (/^".*"$/s.test(v)) v = JSON.parse(v.replace(/\n/g, ' '));
+    kopf[k] = v;
+  }
+  return kopf;
+}
+// Sprachfassungen: name.de.md (oder name.md) = Deutsch, name.fr.md = Französisch, name.it.md = Italienisch (gleiche Adresse je Sprache)
 async function standpunkteLaden(lang = 'de') {
   const ordner = path.join(HIER, 'standpunkte');
   if (!existsSync(ordner)) return [];
   const liste = [];
-  const passt = (n) => (lang === 'de' ? /^[^.]+\.md$/.test(n) : n.endsWith(`.${lang}.md`));
+  const passt = (n) => n.endsWith(`.${lang}.md`) || (lang === 'de' && /^[^.]+\.md$/.test(n)); // Deutsch: name.de.md (Editor) oder name.md
   for (const f of (await readdir(ordner)).filter(passt)) {
     const roh = (await readFile(path.join(ordner, f), 'utf8')).replace(/\r\n/g, '\n');
     const m = roh.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     if (!m) { console.warn(`Standpunkt ohne Kopf übersprungen: ${f}`); continue; }
-    const kopf = Object.fromEntries(m[1].split('\n').map((z) => z.match(/^(\w+):\s*(.*)$/)).filter(Boolean).map(([, k, v]) => [k, v.trim()]));
+    const kopf = kopfLesen(m[1]);
+    for (const k of ['bild', 'ogfoto']) if (kopf[k]) kopf[k] = path.basename(kopf[k]); // Editor schreibt evtl. «/bilder/name.jpg»
+    if (kopf.datum) kopf.datum = String(kopf.datum).slice(0, 10);
     const woerter = m[2].split(/\s+/).filter(Boolean).length;
-    liste.push({ slug: f.replace(/(\.(fr|it))?\.md$/, ''), ...kopf, text: m[2], html: md(m[2]), minuten: Math.max(1, Math.ceil(woerter / 200)) });
+    liste.push({ slug: f.replace(/(\.(de|fr|it))?\.md$/, ''), ...kopf, text: m[2], html: md(m[2]), minuten: Math.max(1, Math.ceil(woerter / 200)) });
   }
   return liste.filter((s) => s.status === 'aktiv' || (MIT_ENTWUERFEN && s.status === 'entwurf')).sort((a, b) => b.datum.localeCompare(a.datum));
 }
@@ -828,6 +849,8 @@ ${feedItems.sort((x, y) => y.datum.localeCompare(x.datum)).map((i) => `  <item>
   const heute = new Date().toISOString().slice(0, 10);
   await schreiben('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((p) => `  <url><loc>${abs(p)}</loc><lastmod>${heute}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   await schreiben('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  // Editor für Doris (Decap CMS), nicht indexiert
+  await schreiben(path.join('admin', 'index.html'), editorSeite());
   // Kontakt fürs Adressbuch (vCard 3.0) – ohne Privatadresse
   await schreiben('doris-valasek.vcf', ['BEGIN:VCARD', 'VERSION:3.0', 'N:Valasek Dobsa;Doris Elisabeth;;;', 'FN:Doris Valasek',
     'ORG:Pro Schweiz', 'TITLE:Senior Advisor', 'EMAIL;TYPE=INTERNET,PREF:mail@doris-valasek.ch', `URL:${SITE}/`,

@@ -1,0 +1,65 @@
+{
+  "de": {
+    "medien_titel": "Doris Valasek: Pressefotos und Kurzbiografie",
+    "medien_beschreibung": "Pressefotos in hoher Auflösung und Kurzbiografie von Doris Valasek, Senior Advisor bei Pro Schweiz – frei verwendbar für Medien und Veranstalter.",
+    "medien_h1": "Doris Valasek: Pressefotos und Kurzbiografie",
+    "medien_lead": "Kurzbiografie und Pressefotos zur freien Verwendung im Zusammenhang mit meiner Person.",
+    "kurzbio_h2": "Kurzbiografie",
+    "kurzbios": [
+      {
+        "titel": "Kurz (ca. 40 Wörter)",
+        "text": "Doris Valasek ist Senior Advisor bei Pro Schweiz. Sie arbeitete 18 Jahre für die FIFA, zuletzt als Leiterin des Büros des Generalsekretärs, und 15 Jahre für BMW (Schweiz) AG als Assistentin von CEO und CFO. Sie lebt in Zürich."
+      },
+      {
+        "titel": "Ausführlich (ca. 90 Wörter)",
+        "text": "Doris Valasek ist Senior Advisor bei Pro Schweiz und setzt sich für eine freie, unabhängige und neutrale Schweiz ein. Während 18 Jahren bei der FIFA organisierte sie fünf Fussball-Weltmeisterschaften mit und leitete zuletzt das Büro des Generalsekretärs. Danach war sie 15 Jahre Assistentin von CEO und CFO bei BMW (Schweiz) AG. Als vereidigte Gerichtsdolmetscherin am Obergericht Zürich und mit sechs Sprachen, darunter Französisch und Italienisch, schlägt sie Brücken über die Sprachgrenzen. Sie lebt in Zürich."
+      }
+    ],
+    "pressefotos_h2": "Pressefotos",
+    "pressefotos_text": "Hochauflösend, zur freien Verwendung mit Nennung «Foto: zVg».",
+    "medienkontakt_h2": "Medienkontakt",
+    "medienkontakt_text": "Für Anfragen, Interviews und Auftritte:"
+  },
+  "fr": {
+    "medien_titel": "Doris Valasek : photos de presse et biographie",
+    "medien_beschreibung": "Photos de presse en haute résolution et biographie de Doris Valasek, Senior Advisor chez Pro Suisse – libres d’utilisation pour les médias et les organisateurs.",
+    "medien_h1": "Doris Valasek : photos de presse et biographie",
+    "medien_lead": "Biographie et photos de presse libres d’utilisation en lien avec ma personne.",
+    "kurzbio_h2": "Biographie",
+    "kurzbios": [
+      {
+        "titel": "Courte (env. 40 mots)",
+        "text": "Doris Valasek est Senior Advisor chez Pro Suisse. Elle a travaillé 18 ans pour la FIFA, en dernier lieu comme cheffe du bureau du secrétaire général, et 15 ans pour BMW (Suisse) SA comme assistante du CEO et du CFO. Elle vit à Zurich."
+      },
+      {
+        "titel": "Détaillée (env. 90 mots)",
+        "text": "Doris Valasek est Senior Advisor chez Pro Suisse et s’engage pour une Suisse libre, indépendante et neutre. Pendant 18 ans à la FIFA, elle a co-organisé cinq Coupes du monde de football et dirigé en dernier lieu le bureau du secrétaire général. Elle a ensuite été pendant 15 ans l’assistante du CEO et du CFO de BMW (Suisse) SA. Interprète judiciaire assermentée auprès du Tribunal cantonal supérieur de Zurich et parlant six langues, dont le français et l’italien, elle jette des ponts entre les régions linguistiques. Elle vit à Zurich."
+      }
+    ],
+    "pressefotos_h2": "Photos de presse",
+    "pressefotos_text": "Haute résolution, libres d’utilisation avec la mention « Photo : màd ».",
+    "medienkontakt_h2": "Contact médias",
+    "medienkontakt_text": "Pour vos demandes, interviews et interventions :"
+  },
+  "it": {
+    "medien_titel": "Doris Valasek: foto stampa e biografia",
+    "medien_beschreibung": "Foto stampa ad alta risoluzione e biografia di Doris Valasek, Senior Advisor di Pro Svizzera – liberamente utilizzabili per media e organizzatori.",
+    "medien_h1": "Doris Valasek: foto stampa e biografia",
+    "medien_lead": "Biografia e foto stampa liberamente utilizzabili in relazione alla mia persona.",
+    "kurzbio_h2": "Biografia",
+    "kurzbios": [
+      {
+        "titel": "Breve (ca. 40 parole)",
+        "text": "Doris Valasek è Senior Advisor di Pro Svizzera. Ha lavorato 18 anni per la FIFA, da ultimo come responsabile dell’ufficio del segretario generale, e 15 anni per BMW (Svizzera) SA come assistente del CEO e del CFO. Vive a Zurigo."
+      },
+      {
+        "titel": "Dettagliata (ca. 90 parole)",
+        "text": "Doris Valasek è Senior Advisor di Pro Svizzera e si impegna per una Svizzera libera, indipendente e neutrale. In 18 anni alla FIFA ha co-organizzato cinque Coppe del mondo di calcio e da ultimo ha diretto l’ufficio del segretario generale. In seguito è stata per 15 anni assistente del CEO e del CFO di BMW (Svizzera) SA. Interprete giudiziaria giurata presso il Tribunale d’appello di Zurigo e con sei lingue, tra cui il francese e l’italiano, getta ponti tra le regioni linguistiche. Vive a Zurigo."
+      }
+    ],
+    "pressefotos_h2": "Foto stampa",
+    "pressefotos_text": "Alta risoluzione, liberamente utilizzabili con la menzione «Foto: mad».",
+    "medienkontakt_h2": "Contatto media",
+    "medienkontakt_text": "Per richieste, interviste e interventi:"
+  }
+}

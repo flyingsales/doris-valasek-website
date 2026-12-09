@@ -1,0 +1,77 @@
+{
+  "de": {
+    "anlaesse_titel": "Anlässe EU-Vertragspaket: Karte & Termine | Doris Valasek",
+    "anlaesse_beschreibung": "Infoabende, Podien und Treffen von Pro Schweiz zum EU-Vertragspaket – alle Termine an einem Ort. Kalender abonnieren und keinen Anlass verpassen.",
+    "anlaesse_h1": "Alle Anlässe gegen das EU-Vertragspaket",
+    "anlaesse_lead": "Das Verzeichnis der öffentlichen Anlässe gegen das EU-Vertragspaket in der ganzen Schweiz: Infoabende, Podien, Aktionstage. Suchen Sie nach PLZ oder Ort – oder wählen Sie Ihren Kanton auf der Karte.",
+    "anlaesse_info": [
+      {
+        "titel": "Worum es geht",
+        "absaetze": [
+          "Mit dem EU-Vertragspaket will der Bundesrat die bilateralen Verträge mit der EU erneuern. Kern ist die dynamische Übernahme von EU-Recht: Die Schweiz müsste neues EU-Recht in den betroffenen Bereichen laufend übernehmen. Das Parlament berät das Paket voraussichtlich bis im Frühling 2027, eine Volksabstimmung ist frühestens 2028 zu erwarten.",
+          "Pro Schweiz bereitet das Referendum vor. An den Anlässen auf dieser Seite erfahren Sie aus erster Hand, was das Paket bedeutet, und lernen Menschen kennen, die sich für eine freie und unabhängige Schweiz einsetzen."
+        ]
+      },
+      {
+        "titel": "So verpassen Sie keinen Anlass",
+        "absaetze": [
+          "Abonnieren Sie den Kalender: Neue Anlässe erscheinen dann automatisch in Ihrem Kalender, auf dem Smartphone wie am Computer."
+        ]
+      }
+    ],
+    "auswahl_h": "Welche Anlässe hier stehen",
+    "auswahl_text": "Aufgeführt sind öffentliche Anlässe gegen das EU-Vertragspaket: von Pro Schweiz, vom Kampagnenkomitee «Nein zum EU-Unterwerfungsvertrag», von der SVP Schweiz und ihren Kantonal-, Bezirks- und Ortsparteien sowie weiteren Organisationen. Unter «Weitere Anlässe» finden Sie zusätzliche öffentliche politische Anlässe wie Podien, Standaktionen oder Auftritte von Nationalrätinnen und Nationalräten. Interne Versammlungen, Abstimmungs- und Wahltermine erscheinen nicht. Die Angaben werden wöchentlich bei den Veranstaltern abgeholt; massgebend sind deren Websites.",
+    "anlass_eu_h": "Hintergrund: das EU-Vertragspaket",
+    "anlass_eu_text": "Mit dem EU-Vertragspaket müsste die Schweiz in den betroffenen Bereichen neues EU-Recht laufend übernehmen. Das Parlament berät das Paket voraussichtlich bis im Frühling 2027, eine Volksabstimmung ist frühestens 2028 zu erwarten. Informationsabende wie dieser bieten die Gelegenheit, Fragen direkt zu stellen und sich eine eigene Meinung zu bilden."
+  },
+  "fr": {
+    "anlaesse_titel": "Événements contre le paquet UE : carte et dates | D. Valasek",
+    "anlaesse_beschreibung": "Soirées d’information, débats et rencontres contre le paquet d’accords avec l’UE – toutes les dates en un seul endroit. Abonnez-vous au calendrier.",
+    "anlaesse_h1": "Tous les événements contre le paquet d’accords avec l’UE",
+    "anlaesse_lead": "Le répertoire des événements publics contre le paquet d’accords avec l’UE dans toute la Suisse : soirées d’information, débats, journées d’action. Cherchez par NPA ou localité – ou choisissez votre canton sur la carte.",
+    "anlaesse_info": [
+      {
+        "titel": "De quoi s’agit-il ?",
+        "absaetze": [
+          "Avec le paquet d’accords avec l’UE, le Conseil fédéral veut renouveler les accords bilatéraux. Au cœur du paquet : la reprise dynamique du droit de l’UE. La Suisse devrait reprendre en continu le nouveau droit européen dans les domaines concernés. Le Parlement devrait examiner le paquet jusqu’au printemps 2027 ; une votation populaire n’est pas attendue avant 2028.",
+          "Pro Suisse prépare le référendum. Lors des événements de cette page, vous apprenez de première main ce que signifie ce paquet et rencontrez des personnes qui s’engagent pour une Suisse libre et indépendante."
+        ]
+      },
+      {
+        "titel": "Ne manquez aucun événement",
+        "absaetze": [
+          "Abonnez-vous au calendrier : les nouveaux événements apparaîtront automatiquement dans votre agenda, sur smartphone comme sur ordinateur."
+        ]
+      }
+    ],
+    "auswahl_h": "Quels événements figurent ici",
+    "auswahl_text": "Sont répertoriés les événements publics contre le paquet d’accords avec l’UE : de Pro Suisse, du comité de campagne « Non au traité de soumission à l’UE », de l’UDC Suisse et de ses sections cantonales, de district et locales, ainsi que d’autres organisations. Sous « Autres événements », vous trouvez d’autres événements politiques publics comme des débats, des stands ou des interventions de conseillères et conseillers nationaux. Les assemblées internes ainsi que les dates de votation et d’élection n’y figurent pas. Les informations sont reprises chaque semaine auprès des organisateurs ; leurs sites font foi.",
+    "anlass_eu_h": "Contexte : le paquet d’accords avec l’UE",
+    "anlass_eu_text": "Avec le paquet d’accords avec l’UE, la Suisse devrait reprendre en continu le nouveau droit européen dans les domaines concernés. Le Parlement devrait examiner le paquet jusqu’au printemps 2027 ; une votation populaire n’est pas attendue avant 2028. Les soirées d’information comme celle-ci permettent de poser ses questions directement et de se forger sa propre opinion."
+  },
+  "it": {
+    "anlaesse_titel": "Eventi contro il pacchetto UE: mappa e date | D. Valasek",
+    "anlaesse_beschreibung": "Serate informative, dibattiti e incontri contro il pacchetto di accordi con l’UE – tutte le date in un unico luogo. Si abboni al calendario.",
+    "anlaesse_h1": "Tutti gli eventi contro il pacchetto di accordi con l’UE",
+    "anlaesse_lead": "L’elenco degli eventi pubblici contro il pacchetto di accordi con l’UE in tutta la Svizzera: serate informative, dibattiti, giornate d’azione. Cerchi per NPA o località – oppure scelga il suo Cantone sulla mappa.",
+    "anlaesse_info": [
+      {
+        "titel": "Di che cosa si tratta",
+        "absaetze": [
+          "Con il pacchetto di accordi con l’UE il Consiglio federale vuole rinnovare gli accordi bilaterali. Il nocciolo è la ripresa dinamica del diritto dell’UE: la Svizzera dovrebbe riprendere continuamente il nuovo diritto europeo nei settori interessati. Il Parlamento dovrebbe esaminare il pacchetto fino alla primavera 2027; una votazione popolare non è attesa prima del 2028.",
+          "Pro Svizzera prepara il referendum. Agli eventi di questa pagina scoprirà di prima mano che cosa significa il pacchetto e conoscerà persone che si impegnano per una Svizzera libera e indipendente."
+        ]
+      },
+      {
+        "titel": "Per non perdere nessun evento",
+        "absaetze": [
+          "Si abboni al calendario: i nuovi eventi appariranno automaticamente nella sua agenda, sullo smartphone come sul computer."
+        ]
+      }
+    ],
+    "auswahl_h": "Quali eventi figurano qui",
+    "auswahl_text": "Sono elencati gli eventi pubblici contro il pacchetto di accordi con l’UE: di Pro Svizzera, del comitato «No al trattato di sottomissione all’UE», dell’UDC Svizzera e delle sue sezioni cantonali, distrettuali e locali, nonché di altre organizzazioni. Sotto «Altri eventi» trova ulteriori eventi politici pubblici come dibattiti, bancarelle o interventi di consigliere e consiglieri nazionali. Le assemblee interne e le date di votazioni ed elezioni non figurano. Le informazioni sono riprese ogni settimana dagli organizzatori; fanno stato i loro siti.",
+    "anlass_eu_h": "Contesto: il pacchetto di accordi con l’UE",
+    "anlass_eu_text": "Con il pacchetto di accordi con l’UE la Svizzera dovrebbe riprendere continuamente il nuovo diritto europeo nei settori interessati. Il Parlamento dovrebbe esaminare il pacchetto fino alla primavera 2027; una votazione popolare non è attesa prima del 2028. Le serate informative come questa permettono di porre domande direttamente e di farsi una propria opinione."
+  }
+}

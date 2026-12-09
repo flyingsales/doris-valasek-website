@@ -1,0 +1,59 @@
+{
+  "de": {
+    "standpunkte_titel": "Standpunkte von Doris Valasek: EU, Neutralität, Demokratie",
+    "standpunkte_beschreibung": "Standpunkte von Doris Valasek, Senior Advisor bei Pro Schweiz: zum EU-Vertragspaket, zur Neutralität und zur direkten Demokratie.",
+    "standpunkte_h1": "Standpunkte von Doris Valasek zum EU-Vertragspaket",
+    "standpunkte_lead": "Was ich denke – und warum. Zum EU-Vertragspaket, zur Neutralität und zur direkten Demokratie, aus 40 Jahren internationaler Erfahrung.",
+    "standpunkte_h2": "Was ich denke",
+    "standpunkte_intro": [
+      {
+        "titel": "Worüber ich schreibe",
+        "text": "Hier erkläre ich, wie ich das EU-Vertragspaket sehe und warum. Ich schreibe über die dynamische Rechtsübernahme, die Rolle des Europäischen Gerichtshofs, die Neutralität und die direkte Demokratie – verständlich und ohne Fachjargon."
+      },
+      {
+        "titel": "Warum meine Erfahrung zählt",
+        "text": "Ich habe 18 Jahre bei der FIFA und 15 Jahre bei BMW (Schweiz) AG gearbeitet und kenne internationale Organisationen von innen. Ich weiss, wie Regeln entstehen und wer am Schluss entscheidet. Diese Erfahrung bringe ich als Senior Advisor bei Pro Schweiz in die Debatte ein."
+      }
+    ],
+    "artikel_cta_h": "Sie sehen es ähnlich?",
+    "artikel_cta_text": "Unterstützen Sie Pro Schweiz oder treffen Sie Gleichgesinnte an einem der nächsten Anlässe."
+  },
+  "fr": {
+    "standpunkte_titel": "Positions de Doris Valasek : UE, neutralité, démocratie",
+    "standpunkte_beschreibung": "Les positions de Doris Valasek, Senior Advisor chez Pro Suisse : sur le paquet d’accords avec l’UE, la neutralité et la démocratie directe.",
+    "standpunkte_h1": "Positions de Doris Valasek sur le paquet d’accords UE",
+    "standpunkte_lead": "Ce que je pense – et pourquoi. Sur le paquet d’accords avec l’UE, la neutralité et la démocratie directe, fort de 40 ans d’expérience internationale.",
+    "standpunkte_h2": "Ce que je pense",
+    "standpunkte_intro": [
+      {
+        "titel": "Sur quoi j’écris",
+        "text": "J’explique ici comment je vois le paquet d’accords avec l’UE et pourquoi. J’écris sur la reprise dynamique du droit, le rôle de la Cour de justice de l’UE, la neutralité et la démocratie directe – de manière compréhensible et sans jargon."
+      },
+      {
+        "titel": "Pourquoi mon expérience compte",
+        "text": "J’ai travaillé 18 ans à la FIFA et 15 ans chez BMW (Suisse) SA et je connais les organisations internationales de l’intérieur. Je sais comment naissent les règles et qui décide à la fin. J’apporte cette expérience au débat comme Senior Advisor chez Pro Suisse."
+      }
+    ],
+    "artikel_cta_h": "Vous partagez cet avis ?",
+    "artikel_cta_text": "Soutenez Pro Suisse ou rencontrez des personnes qui partagent nos idées lors d’un prochain événement."
+  },
+  "it": {
+    "standpunkte_titel": "Posizioni di Doris Valasek: UE, neutralità, democrazia",
+    "standpunkte_beschreibung": "Le posizioni di Doris Valasek, Senior Advisor di Pro Svizzera: sul pacchetto di accordi con l’UE, sulla neutralità e sulla democrazia diretta.",
+    "standpunkte_h1": "Posizioni di Doris Valasek sul pacchetto di accordi UE",
+    "standpunkte_lead": "Che cosa penso – e perché. Sul pacchetto di accordi con l’UE, sulla neutralità e sulla democrazia diretta, con 40 anni di esperienza internazionale.",
+    "standpunkte_h2": "Che cosa penso",
+    "standpunkte_intro": [
+      {
+        "titel": "Di che cosa scrivo",
+        "text": "Qui spiego come vedo il pacchetto di accordi con l’UE e perché. Scrivo della ripresa dinamica del diritto, del ruolo della Corte di giustizia dell’UE, della neutralità e della democrazia diretta – in modo comprensibile e senza gergo tecnico."
+      },
+      {
+        "titel": "Perché la mia esperienza conta",
+        "text": "Ho lavorato 18 anni alla FIFA e 15 anni presso BMW (Svizzera) SA e conosco le organizzazioni internazionali dall’interno. So come nascono le regole e chi decide alla fine. Porto questa esperienza nel dibattito come Senior Advisor di Pro Svizzera."
+      }
+    ],
+    "artikel_cta_h": "La pensa allo stesso modo?",
+    "artikel_cta_text": "Sostenga Pro Svizzera o incontri persone che la pensano come noi a uno dei prossimi eventi."
+  }
+}
