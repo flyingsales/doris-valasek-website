@@ -77,6 +77,5 @@ header('Location: https://github.com/login/oauth/authorize?' . http_build_query(
     'redirect_uri' => $selbst,
     'scope' => SCOPE,
     'state' => $_SESSION['state'],
-    'allow_signup' => 'false',
 ]));
 exit;
