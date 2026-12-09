@@ -236,6 +236,14 @@ blockquote p { margin:0; font:italic 700 clamp(1.3rem,2.8vw,1.75rem)/1.35 var(--
 .steps dd { margin:0; color:var(--muted); overflow-wrap:anywhere; }
 .steps-list { padding-left:1.25rem; }
 .steps-list li { margin:.4rem 0; }
+.steps dd p { margin:0 0 .4rem; }
+.steps dd p:last-child { margin-bottom:0; }
+/* Ablauf eines Anlasses: Zeit links, Programmpunkt rechts */
+.programm { list-style:none; padding:0; margin:1rem 0 1.5rem; }
+.programm li { display:grid; grid-template-columns:4.5rem 1fr; gap:.75rem; padding:.6rem .1rem; border-top:1px solid var(--line); }
+.programm li:last-child { border-bottom:1px solid var(--line); }
+.programm-zeit { font-weight:700; font-variant-numeric:tabular-nums; color:var(--red-dark); }
+.facts .fact-note { display:inline-block; margin-top:.2rem; font-weight:400; font-size:.9rem; line-height:1.4; color:var(--muted); }
 /* Kontrast: Kicker auf grauem Kopfbereich dunkler (WCAG AA) */
 .page-head .kicker { color:var(--red-dark); }
 

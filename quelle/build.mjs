@@ -132,6 +132,7 @@ const ICON = {
   uhr: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 10.4 3.3 3.3-1.4 1.4L11 13.2V6h2z"/></svg>',
   kalender: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3v18H4V4h3zm11 8H6v10h12z"/></svg>',
   download: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.2l3.3-3.3 1.4 1.4-5.7 5.7-5.7-5.7 1.4-1.4 3.3 3.3zM4 19h16v2H4z"/></svg>',
+  ticket: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v3.5a2.5 2.5 0 0 0 0 5V19H2v-3.5a2.5 2.5 0 0 0 0-5zm6 2v6h2V9zm4 0v6h2V9z"/></svg>',
 };
 
 // Pressefotos auf /medien/ (assets/bilder/presse-doris-valasek-N.jpg + -N-klein.jpg; alle aus fotos-zuschneiden.ps1, retuschiert seit 05.12.2026)
@@ -193,7 +194,7 @@ function eventSchema(a, lang, t, seiteUrl, bild) {
   else if (a.geo?.kanton) ev.location = { '@type': 'Place', name: `Kanton ${KANTON_NAMEN[a.geo.kanton] || a.geo.kanton}`, address: { '@type': 'PostalAddress', addressRegion: a.geo.kanton, addressCountry: 'CH' } };
   if (a.veranstalter) ev.organizer = { '@type': 'Organization', name: a.veranstalter.name, url: a.veranstalter.url };
   // Anmeldung/Tickets beim Veranstalter
-  ev.offers = { '@type': 'Offer', url: a.anmeldung_url || a.quelle_url, availability: 'https://schema.org/InStock', validFrom: a.gefunden_am || undefined, ...(a.kostenlos ? { price: 0, priceCurrency: 'CHF' } : {}) };
+  ev.offers = { '@type': 'Offer', url: a.anmeldung_url || a.quelle_url, availability: 'https://schema.org/InStock', validFrom: a.gefunden_am || undefined, ...(a.kostenlos ? { price: 0, priceCurrency: 'CHF' } : a.preis?.betrag != null ? { price: a.preis.betrag, priceCurrency: a.preis.waehrung || 'CHF' } : {}) };
   if (a.rednerinnen?.length) ev.performer = a.rednerinnen.map((r) => ({ '@type': 'Person', name: r.name, jobTitle: r.rolle || undefined }));
   if (a.doris_dabei) ev.attendee = { '@id': PERSON_ID };
   return ev;
@@ -666,18 +667,21 @@ async function bauen() {
           <div><dt>${ICON.ort} ${t.wo}</dt><dd>${ortAnzeige(a, t) ? esc(ortAnzeige(a, t)) + (karte ? `<br><a href="${karte}" target="_blank" rel="noopener">${t.karte}</a>` : '') : t.ort_folgt}</dd></div>
           <div><dt>${ICON.netz} ${t.veranstalter}</dt><dd>${a.veranstalter ? `<a href="${a.veranstalter.url}" target="_blank" rel="noopener">${esc(a.veranstalter.name)}</a>` : '–'}</dd></div>
           ${a.rednerinnen?.length ? `<div><dt>${ICON.schild} ${t.mit}</dt><dd>${a.rednerinnen.map((r) => esc(r.name + (r.rolle ? ', ' + r.rolle : ''))).join('<br>')}</dd></div>` : ''}
+          ${a.preis?.text ? `<div><dt>${ICON.ticket} ${t.kosten}</dt><dd>${esc(a.preis.text)}${a.preis.hinweis ? `<br><span class="fact-note">${esc(a.preis.hinweis)}</span>` : ''}</dd></div>` : ''}
         </dl>
         <div class="event-text">
           <p>${esc(t.anlass_satz(a.titel, `${datumLang(a.start, lang)}${z ? `, ${z}` : ''}`, a.online ? t.online : a.ort ? ortKurz(a.ort) : '', a.veranstalter?.name))}</p>
           ${a.beschreibung ? absatz(a.beschreibung) : ''}
         </div>
         <div class="actions">
-          <a class="btn btn-red" href="${a.anmeldung_url || a.quelle_url}" target="_blank" rel="noopener">${t.details_anmeldung} ${ICON.pfeil}</a>
+          <a class="btn btn-red" href="${a.anmeldung_url || a.quelle_url}" target="_blank" rel="noopener"${a.anmeldung_pdf ? ' type="application/pdf"' : ''}>${a.anmeldung_pdf ? t.einladung_pdf : t.details_anmeldung} ${ICON.pfeil}</a>
           <a class="btn btn-ghost" href="/anlaesse/${a.slug}.ics" download>${ICON.download} ${t.in_kalender}</a>
         </div>
         <div class="info-text">
+          ${a.programm?.length ? `<h2 class="mt">${t.ablauf}</h2><ol class="programm"${langAttr(a, lang)}>${a.programm.map((x) => `<li><span class="programm-zeit">${esc(x.zeit)}</span><span>${esc(x.was)}</span></li>`).join('')}</ol>` : ''}
+          ${a.details?.length ? `<h2 class="mt">${t.gut_zu_wissen}</h2><dl class="steps"${langAttr(a, lang)}>${a.details.map((x) => `<div><dt>${esc(x.titel)}</dt><dd>${absatz(x.text)}</dd></div>`).join('')}</dl>` : ''}
           <h2 class="mt">${t.teilnehmen_h}</h2>
-          <ol class="steps-list">${t.teilnehmen_schritte.map((s) => `<li>${s}</li>`).join('')}</ol>
+          <ol class="steps-list">${(a.teilnehmen?.length && anlassSprache(a) === LOCALE[lang] ? a.teilnehmen.map((x) => esc(x)) : t.teilnehmen_schritte).map((x) => `<li>${x}</li>`).join('')}</ol>
           ${a.kategorie === 'eu' ? `<h2 class="mt">${t.anlass_eu_h}</h2><p>${t.anlass_eu_text}</p>` : ''}
         </div>
         <p class="hinweis">${t.quelle}: <a href="${a.quelle_url}" target="_blank" rel="noopener">${esc(a.quelle)}</a>. ${t.angaben_ohne_gewaehr}</p>
