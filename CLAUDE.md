@@ -8,10 +8,12 @@ Betreuung: FlyingSales.ch – Norman Irion (GitHub: flyingsales).
 1. Nie direkt auf `main` arbeiten. Für jede Änderung einen neuen Branch anlegen, z. B. `aenderung/foto-startseite`.
 2. Änderung machen, committen, pushen und einen **Pull Request** auf `main` eröffnen. Im Pull Request kurz auf Deutsch beschreiben, was geändert wurde und warum.
 3. GitHub baut und prüft jeden Pull Request automatisch (Workflow «Prüfen», Job «bauen», ca. 1–2 Minuten). Ist er rot: Fehlermeldung im Log lesen, beheben, neu pushen. Die fertige Seite liegt dort als Download «vorschau-website» (ZIP) zum Anschauen.
-4. Zusammenführen («Merge») geht erst, wenn «bauen» grün ist. Dann:
-   - **Reine Inhaltsänderungen darf Doris selbst zusammenführen.** Das sind nur diese vier Bereiche:
+4. Zusammenführen («Merge»):
+   - **Reine Inhaltsänderungen werden automatisch übernommen und veröffentlicht**, sobald «bauen» grün ist (Workflow «Inhalte übernehmen»). Doris muss nichts klicken. Das gilt nur, wenn der Pull Request ausschliesslich diese vier Bereiche berührt:
      `quelle/texte.mjs`, `quelle/standpunkte/`, `quelle/assets/bilder/`, `quelle/daten/anlaesse.json`.
-   - **Alles andere wartet auf Normans Freigabe** (GitHub verlangt dann automatisch sein «Approve»). Das gilt, sobald der Pull Request auch nur eine andere Datei berührt, z. B. `style.css`, `build.mjs` oder `.github/`. Am besten Inhalts- und andere Änderungen in getrennten Pull Requests schicken.
+   - Wer vorher die Vorschau ansehen will: Pull Request als **Entwurf** («Draft», `gh pr create --draft`) eröffnen. Entwürfe werden nie automatisch übernommen. Wenn alles stimmt: `gh pr ready` – dann läuft die Prüfung neu und der Pull Request wird übernommen.
+   - **Alles andere wartet auf Normans Freigabe** (GitHub verlangt dann automatisch sein «Approve»). Das gilt, sobald der Pull Request auch nur eine andere Datei berührt, z. B. `style.css`, `build.mjs` oder `.github/`. Inhalts- und andere Änderungen immer in getrennten Pull Requests schicken.
+   - **Neue Rubrik auf «Über mich»** (z. B. «Auszeichnungen»): kein `build.mjs` nötig. In `texte.mjs` bei `ueber_rubriken` einen Eintrag anfügen, in DE, FR und IT (Format steht dort im Kommentar).
 5. Nach dem Zusammenführen lädt GitHub die Seite automatisch hoch (Workflow «Veröffentlichen», ca. 5 Minuten). Danach die geänderte Seite auf https://doris-valasek.ch kurz ansehen.
 
 Die fertige Seite wird vor dem Hochladen geprüft: Es dürfen nur Website-Dateien entstehen (HTML, CSS, Bilder, JSON, XML, ICS, VCF, TXT, SVG, ICO, Webmanifest), Dateinamen nur mit Buchstaben, Ziffern, Bindestrich und Unterstrich und genau einem Punkt. Sonst wird nichts hochgeladen.

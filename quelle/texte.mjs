@@ -95,12 +95,18 @@ const de = {
     ['1978 – 1984', 'Citibank Genf, Biochimica AG, Jacobs Suchard Zürich', 'Direktionssekretärin und Sachbearbeiterin.'],
     ['Ausbildung', 'Institut Minerva, Zürich', 'Handelsdiplom.'],
   ],
-  sprachen_h2: 'Sprachen',
-  sprachen: ['Deutsch (Muttersprache)', 'Englisch', 'Französisch', 'Kroatisch', 'Italienisch', 'Spanisch', 'Russisch (Grundkenntnisse)'],
-  engagement_h2: 'Engagement',
-  engagement_text: 'Seit vielen Jahren organisiere ich Benefizanlässe, u. a. für das <a href="https://www.swsieber.ch/" target="_blank" rel="noopener">Sozialwerk Pfarrer Sieber</a>, die <a href="https://www.caritas.ch/" target="_blank" rel="noopener">Caritas</a>, «<a href="https://www.einherzfuermitmenschen.com/" target="_blank" rel="noopener">Kaffee und Fashion mit Herz</a>» in Dielsdorf, «Kaffee mit Herz» und <a href="https://sangira.ch/" target="_blank" rel="noopener">Sangira – Friends of Rwanda</a>.',
-  mitgliedschaften_h2: 'Mitgliedschaften',
-  mitgliedschaften: ['Mitglied der SVP', 'Mitglied von Pro Schweiz', 'Mitglied von Women in Business'],
+  // Rubriken unter dem Werdegang auf «Über mich», in dieser Reihenfolge.
+  // Jede Rubrik hat einen titel und genau eines davon:
+  //   kaestchen: ['…', '…']   → runde Kästchen nebeneinander
+  //   text: '…'               → ein Absatz (Links mit <a href="…" target="_blank" rel="noopener">…</a>)
+  //   absaetze: ['…', '…']    → mehrere Absätze
+  //   liste: ['…', '…']       → Aufzählung mit Punkten
+  // Neue Rubrik = einfach einen weiteren Eintrag anfügen (in DE, FR und IT).
+  ueber_rubriken: [
+    { titel: 'Sprachen', kaestchen: ['Deutsch (Muttersprache)', 'Englisch', 'Französisch', 'Kroatisch', 'Italienisch', 'Spanisch', 'Russisch (Grundkenntnisse)'] },
+    { titel: 'Engagement', text: 'Seit vielen Jahren organisiere ich Benefizanlässe, u. a. für das <a href="https://www.swsieber.ch/" target="_blank" rel="noopener">Sozialwerk Pfarrer Sieber</a>, die <a href="https://www.caritas.ch/" target="_blank" rel="noopener">Caritas</a>, «<a href="https://www.einherzfuermitmenschen.com/" target="_blank" rel="noopener">Kaffee und Fashion mit Herz</a>» in Dielsdorf, «Kaffee mit Herz» und <a href="https://sangira.ch/" target="_blank" rel="noopener">Sangira – Friends of Rwanda</a>.' },
+    { titel: 'Mitgliedschaften', kaestchen: ['Mitglied der SVP', 'Mitglied von Pro Schweiz', 'Mitglied von Women in Business'] },
+  ],
 
   // Anlässe
   anlaesse_titel: 'Anlässe EU-Vertragspaket: Karte & Termine | Doris Valasek',
@@ -334,12 +340,18 @@ const fr = {
     ['1978 – 1984', 'Citibank Genève, Biochimica AG, Jacobs Suchard Zurich', 'Secrétaire de direction et collaboratrice administrative.'],
     ['Formation', 'Institut Minerva, Zurich', 'Diplôme de commerce.'],
   ],
-  sprachen_h2: 'Langues',
-  sprachen: ['Allemand (langue maternelle)', 'Anglais', 'Français', 'Croate', 'Italien', 'Espagnol', 'Russe (notions de base)'],
-  engagement_h2: 'Engagement',
-  engagement_text: 'Depuis de nombreuses années, j’organise des événements caritatifs, notamment pour le <a href="https://www.swsieber.ch/" target="_blank" rel="noopener">Sozialwerk Pfarrer Sieber</a>, <a href="https://www.caritas.ch/" target="_blank" rel="noopener">Caritas</a>, « <a href="https://www.einherzfuermitmenschen.com/" target="_blank" rel="noopener">Kaffee und Fashion mit Herz</a> » à Dielsdorf, « Kaffee mit Herz » et <a href="https://sangira.ch/" target="_blank" rel="noopener">Sangira – Friends of Rwanda</a>.',
-  mitgliedschaften_h2: 'Affiliations',
-  mitgliedschaften: ['Membre de l’UDC', 'Membre de Pro Suisse', 'Membre de Women in Business'],
+  // Rubriken unter dem Werdegang auf «Über mich», in dieser Reihenfolge.
+  // Jede Rubrik hat einen titel und genau eines davon:
+  //   kaestchen: ['…', '…']   → runde Kästchen nebeneinander
+  //   text: '…'               → ein Absatz (Links mit <a href="…" target="_blank" rel="noopener">…</a>)
+  //   absaetze: ['…', '…']    → mehrere Absätze
+  //   liste: ['…', '…']       → Aufzählung mit Punkten
+  // Neue Rubrik = einfach einen weiteren Eintrag anfügen (in DE, FR und IT).
+  ueber_rubriken: [
+    { titel: 'Langues', kaestchen: ['Allemand (langue maternelle)', 'Anglais', 'Français', 'Croate', 'Italien', 'Espagnol', 'Russe (notions de base)'] },
+    { titel: 'Engagement', text: 'Depuis de nombreuses années, j’organise des événements caritatifs, notamment pour le <a href="https://www.swsieber.ch/" target="_blank" rel="noopener">Sozialwerk Pfarrer Sieber</a>, <a href="https://www.caritas.ch/" target="_blank" rel="noopener">Caritas</a>, « <a href="https://www.einherzfuermitmenschen.com/" target="_blank" rel="noopener">Kaffee und Fashion mit Herz</a> » à Dielsdorf, « Kaffee mit Herz » et <a href="https://sangira.ch/" target="_blank" rel="noopener">Sangira – Friends of Rwanda</a>.' },
+    { titel: 'Affiliations', kaestchen: ['Membre de l’UDC', 'Membre de Pro Suisse', 'Membre de Women in Business'] },
+  ],
 
   anlaesse_titel: 'Événements contre le paquet UE : carte et dates | D. Valasek',
   anlaesse_beschreibung: 'Soirées d’information, débats et rencontres contre le paquet d’accords avec l’UE – toutes les dates en un seul endroit. Abonnez-vous au calendrier.',
@@ -572,12 +584,18 @@ const it = {
     ['1978 – 1984', 'Citibank Ginevra, Biochimica AG, Jacobs Suchard Zurigo', 'Segretaria di direzione e collaboratrice amministrativa.'],
     ['Formazione', 'Institut Minerva, Zurigo', 'Diploma di commercio.'],
   ],
-  sprachen_h2: 'Lingue',
-  sprachen: ['Tedesco (lingua madre)', 'Inglese', 'Francese', 'Croato', 'Italiano', 'Spagnolo', 'Russo (conoscenze di base)'],
-  engagement_h2: 'Impegno',
-  engagement_text: 'Da molti anni organizzo eventi di beneficenza, tra l’altro per il <a href="https://www.swsieber.ch/" target="_blank" rel="noopener">Sozialwerk Pfarrer Sieber</a>, la <a href="https://www.caritas.ch/" target="_blank" rel="noopener">Caritas</a>, «<a href="https://www.einherzfuermitmenschen.com/" target="_blank" rel="noopener">Kaffee und Fashion mit Herz</a>» a Dielsdorf, «Kaffee mit Herz» e <a href="https://sangira.ch/" target="_blank" rel="noopener">Sangira – Friends of Rwanda</a>.',
-  mitgliedschaften_h2: 'Affiliazioni',
-  mitgliedschaften: ['Membro dell’UDC', 'Membro di Pro Svizzera', 'Membro di Women in Business'],
+  // Rubriken unter dem Werdegang auf «Über mich», in dieser Reihenfolge.
+  // Jede Rubrik hat einen titel und genau eines davon:
+  //   kaestchen: ['…', '…']   → runde Kästchen nebeneinander
+  //   text: '…'               → ein Absatz (Links mit <a href="…" target="_blank" rel="noopener">…</a>)
+  //   absaetze: ['…', '…']    → mehrere Absätze
+  //   liste: ['…', '…']       → Aufzählung mit Punkten
+  // Neue Rubrik = einfach einen weiteren Eintrag anfügen (in DE, FR und IT).
+  ueber_rubriken: [
+    { titel: 'Lingue', kaestchen: ['Tedesco (lingua madre)', 'Inglese', 'Francese', 'Croato', 'Italiano', 'Spagnolo', 'Russo (conoscenze di base)'] },
+    { titel: 'Impegno', text: 'Da molti anni organizzo eventi di beneficenza, tra l’altro per il <a href="https://www.swsieber.ch/" target="_blank" rel="noopener">Sozialwerk Pfarrer Sieber</a>, la <a href="https://www.caritas.ch/" target="_blank" rel="noopener">Caritas</a>, «<a href="https://www.einherzfuermitmenschen.com/" target="_blank" rel="noopener">Kaffee und Fashion mit Herz</a>» a Dielsdorf, «Kaffee mit Herz» e <a href="https://sangira.ch/" target="_blank" rel="noopener">Sangira – Friends of Rwanda</a>.' },
+    { titel: 'Affiliazioni', kaestchen: ['Membro dell’UDC', 'Membro di Pro Svizzera', 'Membro di Women in Business'] },
+  ],
 
   anlaesse_titel: 'Eventi contro il pacchetto UE: mappa e date | D. Valasek',
   anlaesse_beschreibung: 'Serate informative, dibattiti e incontri contro il pacchetto di accordi con l’UE – tutte le date in un unico luogo. Si abboni al calendario.',

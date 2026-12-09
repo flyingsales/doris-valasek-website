@@ -312,6 +312,21 @@ const KARTE = JSON.parse(await readFile(path.join(HIER, 'daten', 'karte.json'), 
 const KANTON_NAMEN = Object.fromEntries(KARTE.kantone.map((k) => [k.k, k.name]));
 const kn = (k, lang) => TEXTE[lang].kanton_name(k, KANTON_NAMEN[k] || k); // Kantonsname in der Seitensprache
 const kantonSlug = (k) => (KANTON_NAMEN[k] || k).toLowerCase().replace(/ü/g, 'ue').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+// Eine Rubrik auf «Über mich» (ueber_rubriken in texte.mjs): titel + kaestchen | text | absaetze | liste
+function rubrik(r, wo) {
+  const arten = ['kaestchen', 'text', 'absaetze', 'liste'].filter((k) => r && r[k] !== undefined);
+  if (!r?.titel || arten.length !== 1) throw new Error(`${wo}: braucht «titel» und genau eines von kaestchen, text, absaetze, liste`);
+  const art = arten[0], inhalt = r[art];
+  if (art === 'text' ? typeof inhalt !== 'string' : !Array.isArray(inhalt)) throw new Error(`${wo}: «${art}» hat das falsche Format`);
+  const koerper = {
+    kaestchen: () => `<ul class="chips">${inhalt.map((s) => `<li>${s}</li>`).join('')}</ul>`,
+    text: () => `<p>${inhalt}</p>`,
+    absaetze: () => inhalt.map((p) => `<p>${p}</p>`).join(''),
+    liste: () => `<ul>${inhalt.map((s) => `<li>${s}</li>`).join('')}</ul>`,
+  }[art]();
+  return `<h2>${r.titel}</h2>\n        ${koerper}`;
+}
+
 // Punkte, die auf denselben Fleck fallen (z. B. nur Kanton bekannt), leicht spiralförmig verteilen
 function punkte(liste) {
   const belegt = new Map();
@@ -534,12 +549,7 @@ async function bauen() {
         ${t.ueber_text.map((p) => `<p>${p}</p>`).join('')}
         <h2>${t.werdegang}</h2>
         <ol class="timeline">${t.lebenslauf.map(([z, h, p]) => `<li><span class="tl-zeit">${z}</span><div><h3>${h}</h3><p>${p}</p></div></li>`).join('')}</ol>
-        <h2>${t.sprachen_h2}</h2>
-        <ul class="chips">${t.sprachen.map((s) => `<li>${s}</li>`).join('')}</ul>
-        <h2>${t.engagement_h2}</h2>
-        <p>${t.engagement_text}</p>
-        <h2>${t.mitgliedschaften_h2}</h2>
-        <ul class="chips">${t.mitgliedschaften.map((m) => `<li>${m}</li>`).join('')}</ul>
+        ${t.ueber_rubriken.map((r, i) => rubrik(r, `${lang}: ueber_rubriken[${i}]`)).join('\n        ')}
       </div>
     </div></section>`,
     }));

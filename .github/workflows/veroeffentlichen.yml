@@ -15,6 +15,10 @@ on:
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
+    inputs:
+      anlaesse_holen:
+        description: 'Zuerst Anlässe holen? (ja/nein)'
+        default: 'ja'
 concurrency:
   group: veroeffentlichen
   cancel-in-progress: false
@@ -22,7 +26,7 @@ permissions:
   contents: read
 jobs:
   daten:
-    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'push' && inputs.anlaesse_holen != 'nein' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment: production
     outputs:
