@@ -83,6 +83,7 @@ export function editorKonfiguration() {
           { name: 'beschreibung', label: 'Beschreibung bei Google (max. 155 Zeichen)', widget: 'text', i18n: true },
           { name: 'status', label: 'Status', widget: 'select', default: 'entwurf', options: [{ label: 'Entwurf (nicht sichtbar)', value: 'entwurf' }, { label: 'Online', value: 'aktiv' }], i18n: 'duplicate' },
           { name: 'bild', label: 'Bild', widget: 'image', required: false, choose_url: false, i18n: 'duplicate' },
+          { name: 'bildtext', label: 'Bildbeschreibung (was ist auf dem Bild zu sehen?)', widget: 'string', required: false, i18n: true },
           { name: 'ogfoto', label: 'Foto für Vorschaubild (Hochformat 2:3)', widget: 'image', required: false, choose_url: false, i18n: 'duplicate' },
           { name: 'body', label: 'Text', widget: 'markdown', modes: ['rich_text'], buttons: ['bold', 'italic', 'link', 'heading-two', 'heading-three', 'quote', 'bulleted-list', 'numbered-list'], editor_components: [], i18n: true },
         ],

@@ -114,7 +114,7 @@ const de = {
   datenschutz_titel: 'Datenschutzerklärung doris-valasek.ch (DSG)',
   datenschutz_h1: 'Datenschutzerklärung doris-valasek.ch',
   impressum_beschreibung: 'Impressum von doris-valasek.ch: verantwortlich für den Inhalt, Kontakt per E-Mail, Hinweise zu Anlässen, Links und zum Logo von Pro Schweiz.',
-  datenschutz_beschreibung: 'Datenschutz auf doris-valasek.ch: keine Cookies, keine Inhalte von Drittanbietern, cookielose Besucherstatistik. Was beim Besuch gespeichert wird und Ihre Rechte.',
+  datenschutz_beschreibung: 'Datenschutz auf doris-valasek.ch: keine Cookies, keine Inhalte Dritter, Besucherstatistik ohne Cookies. Was gespeichert wird und Ihre Rechte.',
 
   // Medien
   alt_pressefoto: 'Pressefoto Doris Valasek', herunterladen: 'Herunterladen',
@@ -252,7 +252,7 @@ const fr = {
   datenschutz_titel: 'Protection des données doris-valasek.ch (LPD)',
   datenschutz_h1: 'Déclaration de protection des données',
   impressum_beschreibung: 'Mentions légales de doris-valasek.ch : responsable du contenu, contact par e-mail, indications sur les événements, les liens et le logo de Pro Suisse.',
-  datenschutz_beschreibung: 'Protection des données sur doris-valasek.ch : pas de cookies, aucun contenu de tiers, statistiques sans cookies. Ce qui est enregistré lors de la visite et vos droits.',
+  datenschutz_beschreibung: 'Protection des données sur doris-valasek.ch : pas de cookies, aucun contenu de tiers, statistiques sans cookies. Données enregistrées et vos droits.',
 
   alt_pressefoto: 'Photo de presse Doris Valasek', herunterladen: 'Télécharger',
 
