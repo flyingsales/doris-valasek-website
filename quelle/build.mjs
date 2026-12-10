@@ -112,6 +112,8 @@ function metaText(text, max = 155) {
   return satz && satz[0].length > max * 0.6 ? satz[0] : kuerzen(text, max);
 }
 const ortKurz = (o) => (o ? [o.name, o.stadt].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ') : '');
+// Fliesstext nennt den Ort nur, wenn wirklich einer bekannt ist; sonst steht im Kasten «Ort noch offen»
+const ortSicher = (a) => (a.ort?.plz || a.ort?.stadt || a.geo?.genau ? ortKurz(a.ort) : '');
 const ortText = (o) => (o ? [o.name, o.strasse, [o.plz, o.stadt].filter(Boolean).join(' ')].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ') : '');
 const absatz = (t = '') => t.split(/\n{2,}/).map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
 async function schreiben(rel, inhalt) {
@@ -182,7 +184,7 @@ function eventSchema(a, lang, t, seiteUrl, bild) {
     '@type': 'Event', '@id': abs(seiteUrl) + '#event', name: a.titel, startDate: a.start, url: abs(seiteUrl),
     eventStatus: a.abgesagt ? 'https://schema.org/EventCancelled' : 'https://schema.org/EventScheduled',
     eventAttendanceMode: a.online ? 'https://schema.org/OnlineEventAttendanceMode' : 'https://schema.org/OfflineEventAttendanceMode',
-    image: [abs(bild)], description: (a.beschreibung || t.anlass_satz(a.titel, datumLang(a.start, lang), ortKurz(a.ort) || a.geo?.ort || '', a.veranstalter?.name)).slice(0, 500), inLanguage: anlassSprache(a),
+    image: [abs(bild)], description: (a.beschreibung || t.anlass_satz(a.titel, datumLang(a.start, lang), ortSicher(a) || a.geo?.ort || '', a.veranstalter?.name)).slice(0, 500), inLanguage: anlassSprache(a),
     isAccessibleForFree: a.kostenlos ? true : undefined,
   };
   if (a.ende) ev.endDate = a.ende;
@@ -632,7 +634,7 @@ async function bauen() {
       const z = zeit(a.start, lang);
       // Vorschaubild je Sprache: Datum/Zeit und Ortsangabe übersetzt, Anlass-Titel im Original
       const og = ogBild(`anlass-${a.slug}${sfx}`, `${datumLang(a.start, lang)}${z ? ' · ' + z : ''}`, a.titel, a.online ? t.online : ortAnzeige(a, t), !!a.doris_dabei);
-      let beschr = metaText(`${datumLang(a.start, lang)}${z ? ', ' + z : ''}${a.online ? ', ' + t.online : a.ort ? ', ' + ortKurz(a.ort) : a.geo?.ort ? ', ' + a.geo.ort : ''}. ${a.beschreibung && anlassSprache(a) === LOCALE[lang] ? a.beschreibung : t.anlass_meta_cta}`); // Originaltext nur in seiner eigenen Sprache, sonst übersetzter Nutzen-Satz
+      let beschr = metaText(`${datumLang(a.start, lang)}${z ? ', ' + z : ''}${a.online ? ', ' + t.online : ortSicher(a) ? ', ' + ortSicher(a) : a.geo?.ort ? ', ' + a.geo.ort : ''}. ${a.beschreibung && anlassSprache(a) === LOCALE[lang] ? a.beschreibung : t.anlass_meta_cta}`); // Originaltext nur in seiner eigenen Sprache, sonst übersetzter Nutzen-Satz
       if (beschr.length < 110) beschr = metaText(`${beschr.replace(/[.\s]*$/, '.')} ${t.anlass_meta_cta}`); // zu kurz → Nutzen ergänzen
       const datumTitel = ` – ${datumZahl(a.start, lang)}`;
       // Für Google kürzen (max. 60 Zeichen): erst Klammern, dann «mit …», dann «Öffentlicher» weglassen, zuletzt am Wortende schneiden
@@ -670,7 +672,7 @@ async function bauen() {
           ${a.preis?.text ? `<div><dt>${ICON.ticket} ${t.kosten}</dt><dd>${esc(a.preis.text)}${a.preis.hinweis ? `<br><span class="fact-note">${esc(a.preis.hinweis)}</span>` : ''}</dd></div>` : ''}
         </dl>
         <div class="event-text">
-          <p>${esc(t.anlass_satz(a.titel, `${datumLang(a.start, lang)}${z ? `, ${z}` : ''}`, a.online ? t.online : a.ort ? ortKurz(a.ort) : '', a.veranstalter?.name))}</p>
+          <p>${esc(t.anlass_satz(a.titel, `${datumLang(a.start, lang)}${z ? `, ${z}` : ''}`, a.online ? t.online : ortSicher(a), a.veranstalter?.name))}</p>
           ${a.beschreibung ? absatz(a.beschreibung) : ''}
         </div>
         <div class="actions">
