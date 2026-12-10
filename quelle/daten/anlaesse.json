@@ -2,6 +2,80 @@
   "hinweis": "status: aktiv = auf der Website sichtbar, neu = Entwurf (noch prüfen), aus = ausgeblendet. manuell: true = wird vom Skript nie überschrieben. doris_dabei: true = Doris nimmt teil (wird hervorgehoben).",
   "anlaesse": [
     {
+      "id": "kampagne-termin:207",
+      "slug": "oeffentlicher-informationsanlass-zum-eu-unterwerfungsvertr-2026-11-13",
+      "status": "aus",
+      "titel": "Öffentlicher Informationsanlass zum EU-Unterwerfungsvertrag mit Magdalena Martullo-Blocher",
+      "start": "2026-11-13T18:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Keller+Hess AG",
+        "strasse": "Allmendstrasse 5",
+        "plz": "8105",
+        "stadt": "Regensdorf ZH"
+      },
+      "online": false,
+      "quelle_url": "https://unterwerfungsvertrag.ch/aktuelles/veranstaltung/oeffentlicher-informationsanlass-zum-eu-unterwerfungsvertrag-mit-magdalena-martullo-blocher/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 192.61,
+        "y": 41.97,
+        "lat": 47.43248,
+        "lon": 8.46739,
+        "kanton": "ZH",
+        "plz": "8105",
+        "ort": "Regensdorf",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "Komitee «Nein zum EU-Unterwerfungsvertrag»",
+        "url": "https://unterwerfungsvertrag.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "Kampagne «Nein zum EU-Unterwerfungsvertrag»",
+      "prio": 2,
+      "gefunden_am": "2026-12-10",
+      "ausgeblendet_grund": "vergangen, nachträglich gefunden"
+    },
+    {
+      "id": "kampagne-termin:1490",
+      "slug": "veranstaltung-gegen-den-eu-unterwerfungsvertrag-2026-11-25",
+      "status": "aus",
+      "titel": "Veranstaltung gegen den EU-Unterwerfungsvertrag",
+      "start": "2026-11-25T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Gemeindehaussaal",
+        "strasse": "Dorfstrasse 9",
+        "plz": "8424",
+        "stadt": "Embrach ZH"
+      },
+      "online": false,
+      "quelle_url": "https://unterwerfungsvertrag.ch/aktuelles/veranstaltung/veranstaltung-gegen-den-eu-unterwerfungsvertrag/",
+      "kategorie": "eu",
+      "geo": {
+        "x": 202.09,
+        "y": 33.56,
+        "lat": 47.50693,
+        "lon": 8.5946,
+        "kanton": "ZH",
+        "plz": "8424",
+        "ort": "Embrach",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "Komitee «Nein zum EU-Unterwerfungsvertrag»",
+        "url": "https://unterwerfungsvertrag.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "Kampagne «Nein zum EU-Unterwerfungsvertrag»",
+      "prio": 2,
+      "gefunden_am": "2026-12-10",
+      "ausgeblendet_grund": "vergangen, nachträglich gefunden"
+    },
+    {
       "id": "svp:svp-hinwil.ch/termine/stammtisch-8/",
       "slug": "stammtisch-2026-12-03",
       "status": "aus",
@@ -163,6 +237,29 @@
       }
     },
     {
+      "id": "martullo-blocher:2026-12-09:talktaeglich-zum-eu-vertragspaket",
+      "slug": "talktaeglich-zum-eu-vertragspaket-2026-12-09",
+      "status": "aus",
+      "titel": "· TalkTäglich zum EU-Vertragspaket",
+      "start": "2026-12-09",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.martullo-blocher.ch/veranstaltungen",
+      "kategorie": "eu",
+      "geo": null,
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "Martullo Blocher",
+        "url": "https://martullo-blocher.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "Martullo Blocher",
+      "prio": 5,
+      "gefunden_am": "2026-12-09",
+      "ausgeblendet_grund": "Fernsehauftritt, kein öffentlicher Anlass"
+    },
+    {
       "id": "svp:svp-zuerich.ch/aktuell/termine/delegiertenversammlung-der-svp-des-kantons-zuerich-18/",
       "slug": "delegiertenversammlung-der-svp-des-kantons-zuerich-2026-12-15",
       "status": "aus",
@@ -191,10 +288,13 @@
       "slug": "svp-bi-de-luet-port-2026-12-16",
       "status": "aktiv",
       "titel": "SVP bi de Lüt (Port)",
-      "start": "2026-12-16T19:00:00+01:00",
+      "start": "2026-12-16T19:30:00+01:00",
       "ende": null,
       "ort": {
-        "name": "Feuerwehrmagazin Port"
+        "name": "Feuerwehrmagazin",
+        "strasse": "Spärsstrasse 8",
+        "plz": "2562",
+        "stadt": "Port"
       },
       "online": false,
       "quelle_url": "https://www.svp-seeland.ch/aktuell/termine/svp-bi-de-luet-port/",
@@ -226,7 +326,7 @@
       "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
       "slug": "svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalrae-2026-12-22",
       "status": "aktiv",
-      "titel": "SVP bi de Lüt mit Nationalrat Alois Huber und Nationalrätin Stefanie Heimgartner und Nationalrat Thomas Burgherr und Nationalrat Andreas Glarner und Benjamin Giezendanner und Nationalrat Christoph Riner und Nationalrat Christian Glur",
+      "titel": "SVP bi de Lüt in Aarau",
       "start": "2026-12-22T19:30:00+01:00",
       "ende": null,
       "ort": {
@@ -278,7 +378,7 @@
         "name": "SVP Schweiz",
         "url": "https://www.svp.ch/"
       },
-      "beschreibung": "Politapéro mit Sessionsrückblick",
+      "beschreibung": "Politapéro der SVP Schweiz mit Rückblick auf die Wintersession. Die Aargauer SVP-Mitglieder des Nationalrats berichten aus Bern und stehen für Fragen und Diskussionen zur Verfügung.",
       "quelle": "SVP Schweiz",
       "prio": 3,
       "gefunden_am": "2026-12-02",
@@ -291,7 +391,9 @@
         "https://www.svp-bezirkbremgarten.ch/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
         "https://www.svp-bezirk-lenzburg.ch/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
         "https://www.svp-bezirk-rheinfelden.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/"
-      ]
+      ],
+      "titel_eigen": true,
+      "beschreibung_eigen": true
     },
     {
       "id": "svp:svp-hitzkirch.ch/termine/neujahrsgruss-2027-svp-hitzkirch/",
@@ -503,12 +605,25 @@
       "online": false,
       "quelle_url": "https://www.svp-sz.ch/aktuell/termine/oeffentlicher-informationsabend-zum-vertragspaket-eu-schweiz/",
       "kategorie": "eu",
-      "rednerinnen": [],
+      "rednerinnen": [
+        {
+          "name": "Benjamin Giezendanner",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Franz Grüter",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Gregor Rutz",
+          "rolle": "Nationalrat"
+        }
+      ],
       "veranstalter": {
         "name": "SVP Kanton Schwyz",
         "url": "https://www.svp-sz.ch/"
       },
-      "beschreibung": "Referenten:\nNationalrat Benjamin Giezendanner\nNationalrat Franz Grüter\nNationalrat Gregor Rutz",
+      "beschreibung": "",
       "quelle": "SVP Kanton Schwyz",
       "prio": 4,
       "gefunden_am": "2026-12-02",
@@ -608,7 +723,12 @@
         "kanton": "SG",
         "genau": false
       },
-      "rednerinnen": [],
+      "rednerinnen": [
+        {
+          "name": "Christof Hartmann",
+          "rolle": "Regierungsrat"
+        }
+      ],
       "veranstalter": {
         "name": "svp-eschenbach-sg.ch",
         "url": "https://svp-eschenbach-sg.ch/"
@@ -883,13 +1003,26 @@
       "online": false,
       "quelle_url": "https://www.svp-lu.ch/termine/wahlveranstaltung-mit-podium/",
       "kategorie": "weitere",
-      "rednerinnen": [],
+      "rednerinnen": [
+        {
+          "name": "Patrick Hafner",
+          "rolle": "Einführungsreferat und Podium"
+        },
+        {
+          "name": "Markus Kretz",
+          "rolle": "Podium"
+        },
+        {
+          "name": "Fritz Gerber",
+          "rolle": "Moderation"
+        }
+      ],
       "veranstalter": {
-        "name": "SVP Ebikon",
-        "url": "https://svp-ebikon.ch/"
+        "name": "SVP Kanton Luzern",
+        "url": "https://www.svp-lu.ch/"
       },
-      "beschreibung": "Programm:\n– 19.30 – 19.35 Begrüssung\n– 19.35 bis maximum 20.15 Vorstellung der 7 SVP-Kantonsratskandidaten\nkurze Pause\n– 20.30 Einführungsreferat von Patrick Hafner 10 bis 15 Minuten (Herausforderung Bauen ausserhalb BZ, RPG2, Gestaltungsvorgaben, Digitalisierung)\n– 20.45 Podium: Bauen Ausserhalb der Bauzone\nMit Patrick Hafner, Markus Kretz  (Moderation Fritz Gerber)\n-Anschliessend Beantwortung von Fragen aus dem Publikum\n22.00 Schluss",
-      "quelle": "SVP Ebikon",
+      "beschreibung": "Wahlveranstaltung der SVP im Wahlkreis Entlebuch. Die sieben SVP-Kantonsratskandidaten stellen sich vor. Danach folgen ein Einführungsreferat und ein Podium zum Bauen ausserhalb der Bauzone, zum Schluss werden Fragen aus dem Publikum beantwortet.",
+      "quelle": "SVP Kanton Luzern",
       "prio": 4,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
@@ -904,7 +1037,36 @@
         "y": 76.54,
         "kanton": "LU",
         "genau": false
-      }
+      },
+      "programm": [
+        {
+          "zeit": "19:30",
+          "was": "Begrüssung"
+        },
+        {
+          "zeit": "19:35",
+          "was": "Vorstellung der sieben SVP-Kantonsratskandidaten"
+        },
+        {
+          "zeit": "20:15",
+          "was": "Kurze Pause"
+        },
+        {
+          "zeit": "20:30",
+          "was": "Einführungsreferat von Patrick Hafner: Bauen ausserhalb der Bauzone, RPG2, Gestaltungsvorgaben, Digitalisierung"
+        },
+        {
+          "zeit": "20:45",
+          "was": "Podium zum Bauen ausserhalb der Bauzone, anschliessend Fragen aus dem Publikum"
+        },
+        {
+          "zeit": "22:00",
+          "was": "Schluss"
+        }
+      ],
+      "rednerinnen_eigen": true,
+      "beschreibung_eigen": true,
+      "programm_eigen": true
     },
     {
       "id": "svp:svp-lu.ch/termine/eu-anlass/",
@@ -912,20 +1074,29 @@
       "status": "aktiv",
       "titel": "EU-Anlass",
       "start": "2027-01-27T19:30:00+01:00",
-      "ende": null,
+      "ende": "2027-01-28T00:00:00+01:00",
       "ort": {
         "name": "Sursee"
       },
       "online": false,
       "quelle_url": "https://www.svp-lu.ch/termine/eu-anlass/",
       "kategorie": "eu",
-      "rednerinnen": [],
+      "rednerinnen": [
+        {
+          "name": "Magdalena Martullo-Blocher",
+          "rolle": "Nationalrätin"
+        },
+        {
+          "name": "Franz Grüter",
+          "rolle": "Nationalrat"
+        }
+      ],
       "veranstalter": {
-        "name": "SVP Ebikon",
-        "url": "https://svp-ebikon.ch/"
+        "name": "SVP Kanton Luzern",
+        "url": "https://www.svp-lu.ch/"
       },
-      "beschreibung": "NR Martullo, NR Grüter",
-      "quelle": "SVP Ebikon",
+      "beschreibung": "Öffentlicher Anlass der SVP Kanton Luzern zum Vertragspaket zwischen der Schweiz und der EU, mit Nationalrätin Magdalena Martullo-Blocher und Nationalrat Franz Grüter.",
+      "quelle": "SVP Kanton Luzern",
       "prio": 4,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
@@ -940,7 +1111,9 @@
         "plz": "6210",
         "ort": "Sursee",
         "genau": true
-      }
+      },
+      "rednerinnen_eigen": true,
+      "beschreibung_eigen": true
     },
     {
       "id": "svp:svp-bezirk-dietikon.ch/termine/svp-bi-de-lueuet/",
@@ -1006,20 +1179,29 @@
       "status": "aktiv",
       "titel": "Aschermittwochsanlass",
       "start": "2027-02-10T18:30:00+01:00",
-      "ende": null,
+      "ende": "2027-02-10T21:30:00+01:00",
       "ort": {
         "name": "Dagmersellen"
       },
       "online": false,
       "quelle_url": "https://www.svp-lu.ch/termine/aschermittwoch2027/",
       "kategorie": "weitere",
-      "rednerinnen": [],
+      "rednerinnen": [
+        {
+          "name": "Ueli Maurer",
+          "rolle": "alt Bundesrat"
+        },
+        {
+          "name": "Marcel Dettling",
+          "rolle": "Nationalrat, Präsident SVP Schweiz"
+        }
+      ],
       "veranstalter": {
-        "name": "SVP Ebikon",
-        "url": "https://svp-ebikon.ch/"
+        "name": "SVP Kanton Luzern",
+        "url": "https://www.svp-lu.ch/"
       },
-      "beschreibung": "a BR Ueli Maurer, Marcel Dettling",
-      "quelle": "SVP Ebikon",
+      "beschreibung": "Traditioneller Aschermittwochsanlass der SVP Kanton Luzern mit alt Bundesrat Ueli Maurer und Marcel Dettling, Präsident der SVP Schweiz.",
+      "quelle": "SVP Kanton Luzern",
       "prio": 4,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
@@ -1034,7 +1216,9 @@
         "plz": "6252",
         "ort": "Dagmersellen",
         "genau": true
-      }
+      },
+      "rednerinnen_eigen": true,
+      "beschreibung_eigen": true
     },
     {
       "id": "svp:svp-bezirk-winterthur.ch/termine/podium-in-neftenbach/",
@@ -1405,7 +1589,7 @@
       "status": "aktiv",
       "titel": "HIGA Chur mit Kandidaten",
       "start": "2027-04-01T12:00:00+02:00",
-      "ende": null,
+      "ende": "2027-04-01T17:00:00+02:00",
       "ort": {
         "name": "Chur"
       },
@@ -1414,11 +1598,11 @@
       "kategorie": "weitere",
       "rednerinnen": [],
       "veranstalter": {
-        "name": "SVP Mittelprättigau",
-        "url": "https://svp-mittelpraettigau.ch/"
+        "name": "SVP Graubünden",
+        "url": "https://www.svp-gr.ch/"
       },
       "beschreibung": "",
-      "quelle": "SVP Mittelprättigau",
+      "quelle": "SVP Graubünden",
       "prio": 4,
       "gefunden_am": "2026-12-02",
       "geo": {
@@ -1460,12 +1644,42 @@
       "gefunden_am": "2026-12-02"
     },
     {
+      "id": "svp:svp-kriens.ch/termine/besuch-bundeshaus/",
+      "slug": "besuch-bundeshaus-bern-2027-04-22",
+      "status": "aus",
+      "titel": "Besuch BUNDESHAUS Bern",
+      "start": "2027-04-22",
+      "ende": null,
+      "ort": {
+        "name": "Infos folgen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-kriens.ch/termine/besuch-bundeshaus/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 168.37,
+        "y": 76.54,
+        "kanton": "LU",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Kriens",
+        "url": "https://svp-kriens.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Kriens",
+      "prio": 5,
+      "gefunden_am": "2026-12-09",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
       "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-paolo-pamini-11/",
       "slug": "svp-bi-de-luet-mit-nationalrat-paolo-pamini-2027-04-24",
       "status": "aktiv",
       "titel": "SVP bi de Lüt mit Nationalrat Paolo Pamini",
       "start": "2027-04-24T09:00:00+02:00",
-      "ende": null,
+      "ende": "2027-04-24T12:00:00+02:00",
       "ort": {
         "name": "Palazzo die Congressi",
         "strasse": "",
@@ -1561,11 +1775,11 @@
       "kategorie": "weitere",
       "rednerinnen": [],
       "veranstalter": {
-        "name": "SVP Ebikon",
-        "url": "https://svp-ebikon.ch/"
+        "name": "SVP Kanton Luzern",
+        "url": "https://www.svp-lu.ch/"
       },
       "beschreibung": "",
-      "quelle": "SVP Ebikon",
+      "quelle": "SVP Kanton Luzern",
       "prio": 4,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
@@ -1588,7 +1802,7 @@
       "status": "aktiv",
       "titel": "SVP bi de Lüt mit Nationalrat Paolo Pamini",
       "start": "2027-05-13T09:00:00+02:00",
-      "ende": null,
+      "ende": "2027-05-13T12:00:00+02:00",
       "ort": {
         "name": "Palazzo die Congressi",
         "strasse": "",
@@ -1669,7 +1883,10 @@
       "beschreibung": "",
       "quelle": "Kampagne «Nein zum EU-Unterwerfungsvertrag»",
       "prio": 2,
-      "gefunden_am": "2026-12-02"
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://unterwerfungsvertrag.ch/aktuelles/veranstaltung/podium-nein-zum-unterwerfungsvertrag-mit-svp-praesident-marcel-dettling-und-nationalrat-edgar-bischof/"
+      ]
     },
     {
       "id": "svp:svp-ow.ch/termine/nationaler-aktions-und-sammeltag-gegen-den-eu-unterwerfungsvertrag-2/",
@@ -1750,7 +1967,8 @@
         "https://www.svp-wahlkreishochdorf.ch/termine/eu-anlass-in-perlen/",
         "https://www.svp-wahlkreisluzernland.ch/termine/eu-anlass-in-perlen/",
         "https://www.svp-wahlkreissursee.ch/termine/eu-anlass-in-perlen/",
-        "https://www.svp-wahlkreiswillisau.ch/aktuell/termine/eu-anlass-in-perlen/"
+        "https://www.svp-wahlkreiswillisau.ch/aktuell/termine/eu-anlass-in-perlen/",
+        "https://unterwerfungsvertrag.ch/aktuelles/veranstaltung/oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-nationalrat-franz-grueter/"
       ],
       "prio": 2
     },
@@ -1940,7 +2158,7 @@
       "status": "aktiv",
       "titel": "SVP bi de Lüt mit Nationalrat Paolo Pamini",
       "start": "2027-08-28T09:00:00+02:00",
-      "ende": null,
+      "ende": "2027-08-28T12:00:00+02:00",
       "ort": {
         "name": "Palazzo die Congressi",
         "strasse": "",
@@ -2002,7 +2220,7 @@
         "name": "SVP Dietlikon",
         "url": "https://svp-dietlikon.ch/"
       },
-      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: &#x6b;o&#x6e;&#x74;a&#x6b;t@&#x73;vp&#x2d;d&#x69;&#x65;t&#x6c;ik&#x6f;n.&#x63;h",
+      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: &#x6b;on&#x74;ak&#x74;@s&#x76;&#x70;-&#x64;&#x69;et&#x6c;ik&#x6f;n.&#x63;&#x68;",
       "quelle": "SVP Dietlikon",
       "prio": 5,
       "gefunden_am": "2026-12-02",
@@ -2014,7 +2232,7 @@
       "status": "aktiv",
       "titel": "Sempachertag (Traditioneller Parteianlass)",
       "start": "2027-09-17T18:00:00+02:00",
-      "ende": null,
+      "ende": "2027-09-17T22:00:00+02:00",
       "ort": {
         "name": "Sempach"
       },
@@ -2023,11 +2241,11 @@
       "kategorie": "weitere",
       "rednerinnen": [],
       "veranstalter": {
-        "name": "SVP Ebikon",
-        "url": "https://svp-ebikon.ch/"
+        "name": "SVP Kanton Luzern",
+        "url": "https://www.svp-lu.ch/"
       },
       "beschreibung": "",
-      "quelle": "SVP Ebikon",
+      "quelle": "SVP Kanton Luzern",
       "prio": 4,
       "gefunden_am": "2026-12-02",
       "geo": {
@@ -2047,7 +2265,7 @@
       "status": "aktiv",
       "titel": "Wahlanlass SVP Graubünden",
       "start": "2027-09-18T14:00:00+02:00",
-      "ende": null,
+      "ende": "2027-09-18T19:00:00+02:00",
       "ort": {
         "name": "noch offen"
       },
@@ -2062,11 +2280,11 @@
       },
       "rednerinnen": [],
       "veranstalter": {
-        "name": "SVP Mittelprättigau",
-        "url": "https://svp-mittelpraettigau.ch/"
+        "name": "SVP Graubünden",
+        "url": "https://www.svp-gr.ch/"
       },
       "beschreibung": "",
-      "quelle": "SVP Mittelprättigau",
+      "quelle": "SVP Graubünden",
       "prio": 4,
       "gefunden_am": "2026-12-02"
     },
@@ -2209,7 +2427,7 @@
       "status": "aktiv",
       "titel": "SVP Bi de Lüt mit Nationalrat Paolo Pamini",
       "start": "2027-11-20T09:00:00+01:00",
-      "ende": null,
+      "ende": "2027-11-20T12:00:00+01:00",
       "ort": {
         "name": "Palazzo die Congressi",
         "strasse": "",
@@ -2248,5 +2466,5 @@
       ]
     }
   ],
-  "zuletzt_geholt": "2026-12-07T17:10:48.798Z"
+  "zuletzt_geholt": "2026-12-10T00:17:35.484Z"
 }
