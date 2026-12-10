@@ -112,6 +112,8 @@ function metaText(text, max = 155) {
   return satz && satz[0].length > max * 0.6 ? satz[0] : kuerzen(text, max);
 }
 const ortKurz = (o) => (o ? [o.name, o.stadt].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ') : '');
+// Steht ein Ort wirklich fest? Platzhalter aus den Quellen («noch offen», «WK Entlebuch») zählen nicht
+const ortKonkret = (a) => !!(a.ort?.plz || a.ort?.stadt || a.ort?.strasse || a.geo?.genau || a.geo?.ort);
 // Fliesstext nennt den Ort nur, wenn wirklich einer bekannt ist; sonst steht im Kasten «Ort noch offen»
 const ortSicher = (a) => (a.ort?.plz || a.ort?.stadt || a.geo?.genau ? ortKurz(a.ort) : '');
 const ortText = (o) => (o ? [o.name, o.strasse, [o.plz, o.stadt].filter(Boolean).join(' ')].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(', ') : '');
@@ -191,7 +193,7 @@ function eventSchema(a, lang, t, seiteUrl, bild) {
   // Ort: Adresse aus der Quelle, sonst Ortschaft aus dem PLZ-Verzeichnis; Koordinaten wenn bekannt
   const geoPunkt = a.geo?.genau && a.geo.lat ? { '@type': 'GeoCoordinates', latitude: a.geo.lat, longitude: a.geo.lon } : undefined;
   if (a.online) ev.location = { '@type': 'VirtualLocation', url: a.quelle_url };
-  else if (a.ort || a.geo?.ort) ev.location = { '@type': 'Place', name: a.ort?.name || a.geo.ort, geo: geoPunkt,
+  else if (ortKonkret(a)) ev.location = { '@type': 'Place', name: a.ort?.name || a.geo.ort, geo: geoPunkt,
     address: { '@type': 'PostalAddress', streetAddress: a.ort?.strasse || undefined, postalCode: a.ort?.plz || a.geo?.plz || undefined, addressLocality: a.ort?.stadt || a.geo?.ort || a.ort?.name, addressRegion: a.geo?.kanton || undefined, addressCountry: 'CH' } };
   else if (a.geo?.kanton) ev.location = { '@type': 'Place', name: `Kanton ${KANTON_NAMEN[a.geo.kanton] || a.geo.kanton}`, address: { '@type': 'PostalAddress', addressRegion: a.geo.kanton, addressCountry: 'CH' } };
   if (a.veranstalter) ev.organizer = { '@type': 'Organization', name: a.veranstalter.name, url: a.veranstalter.url };
@@ -206,10 +208,11 @@ function eventSchema(a, lang, t, seiteUrl, bild) {
 const icsEsc = (s = '') => s.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
 const icsFalten = (z) => { const out = []; let s = z; while (Buffer.byteLength(s) > 74) { let n = 74; while (Buffer.byteLength(s.slice(0, n)) > 74) n--; out.push(s.slice(0, n)); s = ' ' + s.slice(n); } out.push(s); return out.join('\r\n'); };
 const icsZeit = (iso) => (iso.length === 10 ? `;VALUE=DATE:${iso.replace(/-/g, '')}` : `:${new Date(iso).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')}`);
+const ortIcs = (a) => (ortKonkret(a) ? ortText(a.ort) || [a.geo?.plz, a.geo?.ort].filter(Boolean).join(' ') : a.geo?.kanton ? `Kanton ${KANTON_NAMEN[a.geo.kanton] || a.geo.kanton}` : '');
 function icsEvent(a, seite) {
   const ende = a.ende || (a.start.length === 10 ? new Date(new Date(a.start).getTime() + 864e5).toISOString().slice(0, 10) : new Date(new Date(a.start).getTime() + 2 * 3600e3).toISOString());
   return ['BEGIN:VEVENT', `UID:${a.slug}@doris-valasek.ch`, `DTSTAMP${icsZeit(new Date().toISOString())}`, `DTSTART${icsZeit(a.start)}`, `DTEND${icsZeit(ende)}`,
-    `SUMMARY:${icsEsc(a.titel)}`, a.ort ? `LOCATION:${icsEsc(ortText(a.ort))}` : '', `DESCRIPTION:${icsEsc((a.beschreibung || '').slice(0, 600) + '\n\n' + abs(seite))}`, `URL:${abs(seite)}`, 'END:VEVENT']
+    `SUMMARY:${icsEsc(a.titel)}`, ortIcs(a) ? `LOCATION:${icsEsc(ortIcs(a))}` : '', `DESCRIPTION:${icsEsc((a.beschreibung || '').slice(0, 600) + '\n\n' + abs(seite))}`, `URL:${abs(seite)}`, 'END:VEVENT']
     .filter(Boolean).map(icsFalten).join('\r\n');
 }
 const icsHuelle = (inhalt, name) => ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//doris-valasek.ch//Anlaesse//DE', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', `X-WR-CALNAME:${name}`, 'X-WR-TIMEZONE:Europe/Zurich', inhalt, 'END:VCALENDAR'].join('\r\n') + '\r\n';
