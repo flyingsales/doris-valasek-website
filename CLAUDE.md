@@ -108,6 +108,7 @@ Zusatzangaben für wichtige Anlässe (alle freiwillig, erscheinen nur, wenn sie 
 - `"teilnehmen"`: Liste von Sätzen, die die allgemeinen Schritte unter «So nehmen Sie teil» für diesen Anlass ersetzen.
 - `"anmeldung_url"` und `"anmeldung_pdf": true` – der rote Knopf führt dann zur Einladung des Veranstalters und heisst «Einladung und Anmeldung (PDF)».
 - Fremde Flyer und Broschüren immer nur verlinken, nie ins Repo kopieren (Urheberrecht; PDF ist beim Hochladen auch nicht erlaubt). Angaben in eigenen Worten wiedergeben und die Quelle nennen.
+- Das Abholskript liest Ort, Zeit, Endzeit, Referenten, Ablauf und Eintrittspreis selbst aus den SVP-Terminseiten. Von Hand Ergänztes schützt man mit `"<feld>_eigen": true` (z. B. `"rednerinnen_eigen": true`); es gilt für `beschreibung`, `rednerinnen`, `programm`, `details`, `preis` und `teilnehmen` und überlebt den Montagslauf. `"manuell": true` schützt den ganzen Eintrag, blockiert dann aber auch Korrekturen des Veranstalters an Datum und Ort.
 
 ## Regeln für Inhalte
 

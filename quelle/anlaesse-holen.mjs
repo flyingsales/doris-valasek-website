@@ -37,15 +37,40 @@ export function einordnen(text) {
   if (WEITERE.test(text)) return 'weitere';
   return null;
 }
-// Redner aus dem Titel: «mit Nationalrat Franz Grüter und Nationalrätin Stefanie Heimgartner»
+// Redner aus Titel oder Infotext: «mit Nationalrat Franz Grüter und Nationalrätin Stefanie Heimgartner»
 const ROLLE = '(?:alt-?)?(?:Nationalr(?:at|ätin|äte)|Ständer(?:at|ätin)|Bundesr(?:at|ätin)|Regierungsr(?:at|ätin)|Kantonsr(?:at|ätin)|SVP-Präsident(?:in)?|Parteipräsident(?:in)?|Conseill(?:er|ère) national[e]?|Consigliere nazionale)';
-function redner(titel) {
+const NAME = `(?!${ROLLE}\\b)[A-ZÄÖÜ][\\p{L}'’-]+`;
+function redner(...texte) {
   const out = [];
-  for (const m of titel.matchAll(new RegExp(`${ROLLE}\\s+((?:[A-ZÄÖÜ][\\p{L}'’-]+\\s?){2,3})`, 'gu'))) {
-    const rolle = m[0].replace(m[1], '').trim();
-    out.push({ name: m[1].trim().replace(/\s+(und|et|e)$/, ''), rolle: rolle.replace(/^Nationalräte$/, 'Nationalrat') });
+  for (const t of texte) {
+    if (!t) continue;
+    // Name: zwei bis drei grossgeschriebene Wörter auf derselben Zeile, keines davon wieder eine Rolle
+    // (sonst verschluckt «Nationalrat A B\nNationalrat C D» den nächsten Namen)
+    for (const m of String(t).matchAll(new RegExp(`${ROLLE}[^\\S\\n]+(${NAME}(?:[^\\S\\n]+${NAME}){1,2})`, 'gu'))) {
+      const rolle = m[0].replace(m[1], '').trim();
+      const name = m[1].trim().replace(/\s+(und|et|e)$/, '');
+      if (!out.some((r) => r.name === name)) out.push({ name, rolle: rolle.replace(/^Nationalräte$/, 'Nationalrat') });
+    }
   }
   return out;
+}
+// Ablauf aus einem Infotext: Zeilen wie «18:30 Türöffnung» (erst ab zwei Punkten ein Programm)
+function programmAusText(t = '') {
+  const out = [];
+  for (const z of t.split('\n')) {
+    // [Aufzählungszeichen] 19.30 [Uhr] [– 20.15 [Uhr]] [–|:] Text
+    const m = z.trim().match(/^[-–—•*]?\s*(?:ab\s+)?([01]?\d|2[0-3])[:.h]([0-5]\d)\s*(?:Uhr)?\s*(?:(?:bis|[-–—])\s*(?:maximum\s*)?(?:[01]?\d|2[0-3])[:.h][0-5]\d\s*(?:Uhr)?)?\s*[-–—:]?\s+(\S.{2,160})$/i);
+    if (m && !/^\d/.test(m[3])) out.push({ zeit: `${m[1].padStart(2, '0')}:${m[2]}`, was: m[3].trim().replace(/[.;,]$/, '') });
+  }
+  return out.length >= 2 ? out : [];
+}
+// Eintrittspreis aus einem Infotext: «Eintritt CHF 20», «Kosten: Fr. 35.–»
+function preisAusText(t = '') {
+  const m = t.match(/(?:Eintritt|Kosten|Preis|Unkostenbeitrag)[^\n]{0,40}?(?:CHF|Fr\.)\s?(\d{1,4})(?:[.,]\-{0,2}|[.,]\d{2})?/i);
+  if (!m) return null;
+  const betrag = +m[1];
+  if (!betrag || betrag > 500) return null;
+  return { betrag, waehrung: 'CHF', text: `CHF ${betrag}.–` };
 }
 // Kennwörter für das Erkennen von Doppelten (allgemeine Wörter zählen nicht)
 const ALLGEMEIN = new Set('anlass anlasses svp udc schweiz suisse svizzera kanton kantonal nationaler nationale informationen information informationsabend öffentlicher öffentliche abend mit und der die das zum zur von vom des eu-vertragspaket vertragspaket stand bi de lüt proche vous nationalrat nationalrätin'.split(' '));
@@ -129,7 +154,7 @@ const SVP_KANTONAL = [
 ];
 const QUELLEN = [
   { name: 'Pro Schweiz', typ: 'ics', url: 'https://proschweiz.ch/events.ics', veranstalter: { name: 'Pro Schweiz', url: 'https://proschweiz.ch/' }, freigegeben: true, alleNehmen: true, prio: 1 },
-  { name: 'Kampagne «Nein zum EU-Unterwerfungsvertrag»', typ: 'wpem', url: 'https://unterwerfungsvertrag.ch/wp-json/wp/v2/event_listing?per_page=100&_fields=id,link,title', veranstalter: { name: 'Komitee «Nein zum EU-Unterwerfungsvertrag»', url: 'https://unterwerfungsvertrag.ch/' }, freigegeben: true, alleNehmen: true, prio: 2 },
+  { name: 'Kampagne «Nein zum EU-Unterwerfungsvertrag»', typ: 'wpem', url: 'https://unterwerfungsvertrag.ch/wp-json/wp/v2/termin_g10?per_page=100&_fields=id,link,title', veranstalter: { name: 'Komitee «Nein zum EU-Unterwerfungsvertrag»', url: 'https://unterwerfungsvertrag.ch/' }, freigegeben: true, alleNehmen: true, prio: 2 },
   // Priorität bei Doppelten: kleiner gewinnt (Titel, Veranstalter). UDC Suisse nach SVP Schweiz, damit deutsche Titel bleiben.
   ...SVP_KANTONAL.map(([name, url, kanton]) => ({ name, typ: 'svp', url, kanton, veranstalter: { name, url: new URL(url).origin + '/' }, freigegeben: true, prio: kanton ? 4 : name.startsWith('UDC') ? 3.5 : 3 })),
 ];
@@ -191,8 +216,9 @@ async function quelleWpem(q) {
     const titel = entities(e.title.rendered);
     const rest = t.slice(Math.max(0, t.indexOf(titel)));
     const start = datumAusText(rest); if (!start) continue;
+    if (start.slice(0, 10) < HEUTE || start.slice(0, 10) > GRENZE) continue; // nur kommende Anlässe, wie bei den übrigen Quellen
     const ortZeile = (rest.match(/\n([^\n]*\b\d{4}\s+[A-ZÄÖÜ][^\n]*)\n/) || [])[1] || '';
-    out.push({ id: `kampagne:${e.id}`, titel, start, ende: null, beschreibung: '', ort: ortZeile ? ortAusText(ortZeile.replace(/^.*?um\s+\d{1,2}:\d{2}\s*/, '')) : null, online: false, quelle_url: e.link });
+    out.push({ id: `kampagne-termin:${e.id}`, titel, start, ende: null, beschreibung: '', ort: ortZeile ? ortAusText(ortZeile.replace(/^.*?um\s+\d{1,2}:\d{2}\s*/, '').replace(/\b[a-z]+_[a-z_]+\b/g, ' ').replace(/\s{2,}/g, ' ').trim()) : null, online: false, quelle_url: e.link });
     await pause(300);
   }
   return out;
@@ -217,11 +243,24 @@ async function quelleSvp(q) {
     const ortRoh = feld('Ort') || feld('Lieu') || feld('Luogo') || e.place || '';
     const zeit = feld('Zeit') || feld('Heure') || feld('Ora');
     const infos = feld('Weitere Infos') || feld('Informations complémentaires') || feld('Ulteriori informazioni');
-    let zm = zeit.match(/(\d{1,2})[:.h](\d{2})/);
+    const zeiten = [...zeit.matchAll(/(\d{1,2})[:.h](\d{2})/g)];
+    let zm = zeiten[0] || null;
     if (zm && +zm[1] === 0 && +zm[2] === 0) zm = null; // «00:00» = ganztägig
     const [j, mo, t] = e.start.split('-').map(Number);
-    out.push({ id: `svp:${e.url.replace(/^https?:\/\/(www\.)?/, '')}`, titel, start: isoZuerich(j, mo, t, zm ? +zm[1] : null, zm ? +zm[2] : 0), ende: null,
-      beschreibung: infos.slice(0, 1200), ort: ortRoh ? ortAusText(ortRoh) : null, online: /online|webinar/i.test(titel), quelle_url: e.url, svp_kategorie: e.className });
+    // Zweite Zeitangabe = Ende. Liegt sie vor dem Beginn (z. B. 00:00), ist der nächste Tag gemeint.
+    let ende = null;
+    if (zm && zeiten[1]) {
+      const [es, em] = [+zeiten[1][1], +zeiten[1][2]];
+      const tagPlus = es * 60 + em <= +zm[1] * 60 + +zm[2] ? 1 : 0;
+      const dEnde = new Date(Date.UTC(j, mo - 1, t + tagPlus));
+      ende = isoZuerich(dEnde.getUTCFullYear(), dEnde.getUTCMonth() + 1, dEnde.getUTCDate(), es, em);
+    }
+    // «Referenten: …» wandert zu den Rednern und wird aus dem Beschreibungstext entfernt
+    const rednerListe = redner(titel, infos);
+    const beschreibung = infos.replace(/^\s*(Referent(?:en|innen)?|Gastredner|Intervenants?|Relatori)\s*:?\s*\n?(?:\s*\S.*\n?)*?(?=\n\s*\n|$)/i, '').trim();
+    out.push({ id: `svp:${e.url.replace(/^https?:\/\/(www\.)?/, '')}`, titel, start: isoZuerich(j, mo, t, zm ? +zm[1] : null, zm ? +zm[2] : 0), ende,
+      beschreibung: beschreibung.slice(0, 1200), rednerinnen: rednerListe, programm: programmAusText(infos), preis: preisAusText(infos),
+      ort: ortRoh ? ortAusText(ortRoh) : null, online: /online|webinar/i.test(titel), quelle_url: e.url, svp_kategorie: e.className });
   }
   return out;
 }
@@ -248,7 +287,7 @@ for (const a of daten.anlaesse) {
   if (/^svp-[a-z-]+:https?:/.test(a.id)) a.id = 'svp:' + a.id.replace(/^svp-[a-z-]+:https?:\/\/(www\.)?/, '');
   if (!a.kategorie) a.kategorie = einordnen(`${a.titel} ${a.beschreibung || ''}`) || 'weitere';
   if (!a.geo || (a.geo.genau && a.geo.lat === undefined)) a.geo = verorten(a.ort, [a.ort ? Object.values(a.ort).join(' ') : '', a.titel], '');
-  if (!a.rednerinnen?.length) a.rednerinnen = redner(a.titel);
+  if (!a.rednerinnen?.length) a.rednerinnen = redner(a.titel, a.beschreibung);
   if (/Delegiertenversammlung/i.test(a.titel)) a.status = 'aus';
   // Ungültiges Datum oder nach heutigen Regeln nicht passend (z. B. gesellig) → ausblenden, nie löschen
   const datumOk = /^\d{4}-\d{2}-\d{2}/.test(a.start) && !isNaN(new Date(a.start.length === 10 ? a.start + 'T12:00:00' : a.start));
@@ -278,13 +317,22 @@ for (const q of QUELLEN) {
     const geo = verorten(a.ort, [a.ort ? Object.values(a.ort).join(' ') : '', a.titel, a.beschreibung], q.kanton || '');
     const felder = {
       titel: a.titel, start: a.start, ende: a.ende, ort: a.ort, online: a.online, quelle_url: a.quelle_url, kategorie, geo,
-      rednerinnen: redner(a.titel), kostenlos: kostenlos(volltext) || undefined,
+      rednerinnen: a.rednerinnen?.length ? a.rednerinnen : redner(a.titel), kostenlos: kostenlos(volltext) || undefined,
     };
+    // Ablauf und Preis nur setzen, wenn die Quelle etwas hergibt (von Hand Eingetragenes bleibt sonst stehen)
+    if (a.programm?.length) felder.programm = a.programm;
+    if (a.preis) felder.preis = a.preis;
     const alt = nachId.get(a.id);
     if (alt) {
       if (alt.manuell) continue;
       const vorher = JSON.stringify([alt.start, alt.ort, alt.titel]);
-      Object.assign(alt, felder, { beschreibung: alt.beschreibung_eigen ? alt.beschreibung : a.beschreibung, veranstalter: q.veranstalter, quelle: q.name });
+      // Von Hand gepflegte Felder bleiben: «<feld>_eigen»: true schützt beschreibung, rednerinnen, programm, details, preis, teilnehmen
+      const eigen = {};
+      for (const f of ['titel', 'beschreibung', 'rednerinnen', 'programm', 'details', 'preis', 'teilnehmen']) if (alt[`${f}_eigen`]) eigen[f] = alt[f];
+      // Veranstalter nur von einer mindestens gleich verlässlichen Quelle übernehmen: Bezirksseiten
+      // verlinken dieselben Detailseiten der Kantonalpartei und würden sich sonst als Veranstalter eintragen.
+      const besser = (q.prio || 9) <= (alt.prio || 9);
+      Object.assign(alt, felder, { beschreibung: a.beschreibung }, besser ? { veranstalter: q.veranstalter, quelle: q.name, prio: q.prio } : {}, eigen);
       if (vorher !== JSON.stringify([alt.start, alt.ort, alt.titel])) bericht.aktualisiert.push(`${a.start.slice(0, 10)} ${a.titel}`);
       continue;
     }
