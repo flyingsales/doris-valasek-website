@@ -495,7 +495,9 @@ async function bauen() {
 
     // Startseite
     // Startseite: zuerst die nächsten Anlässe zum EU-Vertrag, aufgefüllt mit weiteren
-    const naechste = [...kommend.filter((a) => a.kategorie === 'eu'), ...kommend.filter((a) => a.kategorie !== 'eu')].slice(0, 3).sort((x, y) => x.start.localeCompare(y.start));
+    // Anlässe mit "startseite": true stehen immer dabei (z. B. Albisgüetli-Tagung), der Rest wird wie bisher aufgefüllt
+    const angeheftet = kommend.filter((a) => a.startseite);
+    const naechste = [...angeheftet, ...kommend.filter((a) => !a.startseite && a.kategorie === 'eu'), ...kommend.filter((a) => !a.startseite && a.kategorie !== 'eu')].slice(0, 3).sort((x, y) => x.start.localeCompare(y.start));
     await schreiben(path.join(prefix(lang), 'index.html'), seite(lang, {
       pfad: url(lang), titel: t.start_titel, beschreibung: t.start_beschreibung, og: ogStandard, ogTyp: 'profile', nav: '',
       inhalt: `
