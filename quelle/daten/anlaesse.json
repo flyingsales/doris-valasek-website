@@ -1325,8 +1325,141 @@
       "prio": 5,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
-        "https://www.svp-wiesendangen.ch/termine/podium-der-handelskammer-im-casino-theater/"
+        "https://www.svp-wiesendangen.ch/termine/podium-der-handelskammer-im-casino-theater/",
+        "https://www.svp-bezirk-affoltern.ch/termine/podium-bonstetten-mit-prof-frank-urbaniok/"
       ]
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga/",
+      "slug": "svp-an-der-wohga-2027-03-04",
+      "status": "aktiv",
+      "titel": "SVP an der WOHGA",
+      "start": "2027-03-04",
+      "ende": null,
+      "ort": {
+        "name": "Eulachhallen Winterthur"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-wohga/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 215.69,
+        "y": 33.5,
+        "lat": 47.50553,
+        "lon": 8.77514,
+        "kanton": "ZH",
+        "plz": "8409",
+        "ort": "Winterthur",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga-2/",
+      "slug": "svp-an-der-wohga-2027-03-05",
+      "status": "aktiv",
+      "titel": "SVP an der WOHGA",
+      "start": "2027-03-05",
+      "ende": null,
+      "ort": {
+        "name": "Eulachhallen Winterthur"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-wohga-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 215.69,
+        "y": 33.5,
+        "lat": 47.50553,
+        "lon": 8.77514,
+        "kanton": "ZH",
+        "plz": "8409",
+        "ort": "Winterthur",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga-3/",
+      "slug": "svp-an-der-wohga-2027-03-06",
+      "status": "aktiv",
+      "titel": "SVP an der WOHGA",
+      "start": "2027-03-06",
+      "ende": null,
+      "ort": {
+        "name": "Eulachhallen Winterthur"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-wohga-3/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 215.69,
+        "y": 33.5,
+        "lat": 47.50553,
+        "lon": 8.77514,
+        "kanton": "ZH",
+        "plz": "8409",
+        "ort": "Winterthur",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga-4/",
+      "slug": "svp-an-der-wohga-2027-03-07",
+      "status": "aktiv",
+      "titel": "SVP an der WOHGA",
+      "start": "2027-03-07",
+      "ende": null,
+      "ort": {
+        "name": "Eulachhallen Winterthur"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-wohga-4/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 215.69,
+        "y": 33.5,
+        "lat": 47.50553,
+        "lon": 8.77514,
+        "kanton": "ZH",
+        "plz": "8409",
+        "ort": "Winterthur",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
     },
     {
       "id": "svp:svp-bezirk-dietikon.ch/termine/prof-frank-urbaniok/",
@@ -1925,6 +2058,39 @@
       "gefunden_am": "2026-12-02"
     },
     {
+      "id": "svp:svp-bezirk-affoltern.ch/termine/podium-her-voice/",
+      "slug": "podium-bonstetten-mit-her-voice-2027-05-25",
+      "status": "aktiv",
+      "titel": "Podium Bonstetten mit «her Voice»",
+      "start": "2027-05-25T19:30:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Gemeindesaal Bonstetten"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-affoltern.ch/termine/podium-her-voice/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 193.01,
+        "y": 54.5,
+        "lat": 47.31977,
+        "lon": 8.47045,
+        "kanton": "ZH",
+        "plz": "8906",
+        "ort": "Bonstetten",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Affoltern",
+        "url": "https://svp-bezirk-affoltern.ch/"
+      },
+      "beschreibung": "Link zu her Vo!ce: https://her-voice.ch/",
+      "quelle": "SVP Bezirk Affoltern",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
       "id": "svp:svp.ch/aktuell/termine/oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-nationalrat-franz-grueter/",
       "slug": "oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-natio",
       "status": "aktiv",
@@ -2064,6 +2230,60 @@
       ]
     },
     {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet/",
+      "slug": "svp-an-der-toessemer-dorfet-2027-08-20",
+      "status": "aktiv",
+      "titel": "SVP an der Tössemer Dorfet",
+      "start": "2027-08-20",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet-2/",
+      "slug": "svp-an-der-toessemer-dorfet-2027-08-21",
+      "status": "aktiv",
+      "titel": "SVP an der Tössemer Dorfet",
+      "start": "2027-08-21",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
       "id": "svp:svp-kriens.ch/termine/sommerevent-svp-kriens/",
       "slug": "sommerevent-svp-kriens-2027-08-21",
       "status": "aus",
@@ -2096,6 +2316,33 @@
         "ort": "Kriens",
         "genau": true
       }
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet-3/",
+      "slug": "svp-an-der-toessemer-dorfet-2027-08-22",
+      "status": "aktiv",
+      "titel": "SVP an der Tössemer Dorfet",
+      "start": "2027-08-22",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet-3/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
     },
     {
       "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-3/",
@@ -2206,6 +2453,33 @@
       ]
     },
     {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-4/",
+      "slug": "svp-an-der-seemer-dorfet-2027-09-03",
+      "status": "aktiv",
+      "titel": "SVP an der Seemer Dorfet",
+      "start": "2027-09-03",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-4/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
       "id": "svp:svp-dietlikon.ch/termine/sternmarsch-svp-sektionen-hardwaldgemeinden-2/",
       "slug": "svp-anlass-hardwaldgemeinden-sternmarsch-2027-09-03",
       "status": "aus",
@@ -2229,11 +2503,65 @@
         "name": "SVP Dietlikon",
         "url": "https://svp-dietlikon.ch/"
       },
-      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: &#x6b;on&#x74;ak&#x74;@s&#x76;&#x70;-&#x64;&#x69;et&#x6c;ik&#x6f;n.&#x63;&#x68;",
+      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: &#x6b;on&#x74;ak&#x74;@s&#x76;p-&#x64;ie&#x74;li&#x6b;on&#x2e;ch",
       "quelle": "SVP Dietlikon",
       "prio": 5,
       "gefunden_am": "2026-12-02",
       "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-3/",
+      "slug": "svp-an-der-seemer-dorfet-2027-09-04",
+      "status": "aktiv",
+      "titel": "SVP an der Seemer Dorfet",
+      "start": "2027-09-04",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-3/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-2/",
+      "slug": "svp-an-der-seemer-dorfet-2027-09-05",
+      "status": "aktiv",
+      "titel": "SVP an der Seemer Dorfet",
+      "start": "2027-09-05",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
     },
     {
       "id": "svp:svp-lu.ch/termine/sempachertag-traditioneller-parteianlass/",
@@ -2296,6 +2624,39 @@
       "quelle": "SVP Graubünden",
       "prio": 4,
       "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp-bezirk-affoltern.ch/termine/podium-bonstetten-im-gemeindesaal-2/",
+      "slug": "podium-bonstetten-2027-09-28",
+      "status": "aktiv",
+      "titel": "Podium Bonstetten",
+      "start": "2027-09-28T19:30:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Gemeindesaal Bonstetten"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-affoltern.ch/termine/podium-bonstetten-im-gemeindesaal-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 193.01,
+        "y": 54.5,
+        "lat": 47.31977,
+        "lon": 8.47045,
+        "kanton": "ZH",
+        "plz": "8906",
+        "ort": "Bonstetten",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Affoltern",
+        "url": "https://svp-bezirk-affoltern.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Affoltern",
+      "prio": 5,
+      "gefunden_am": "2026-12-14"
     },
     {
       "id": "svp:svp-thurgau.ch/aktuell/termine/wega-die-thurgauer-messe-2/",
@@ -2475,5 +2836,5 @@
       ]
     }
   ],
-  "zuletzt_geholt": "2026-12-10T00:17:35.484Z"
+  "zuletzt_geholt": "2026-12-15T00:09:03.015Z"
 }
