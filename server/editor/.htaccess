@@ -1,0 +1,13 @@
+# Editor doris-valasek.ch/editor/ – Anmeldung über index.php
+# Die Website selbst sperrt PHP komplett. Hier dürfen genau drei Dateien laufen, alles andere bleibt gesperrt.
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "^(index|api|passwort)\.php$">
+  Require all granted
+</FilesMatch>
+<FilesMatch "(^_|\.(html|mjs|json|log|md)$)">
+  Require all denied
+</FilesMatch>
+<IfModule mod_expires.c>
+  ExpiresActive Off
+</IfModule>

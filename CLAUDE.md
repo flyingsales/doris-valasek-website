@@ -3,13 +3,26 @@
 Persönliche Website von Doris Elisabeth Valasek Dobsa, Senior Advisor bei Pro Schweiz (Zürich).
 Betreuung: FlyingSales.ch – Norman Irion (GitHub: flyingsales).
 
-## Editor für Doris (ohne Claude)
+## Texte ändern: immer über den Editor (zuerst lesen)
 
-Kleine Textänderungen macht Doris am einfachsten im Editor: **https://flyingsales.ch/doris-editor/** (Benutzer `doris`, eigenes Passwort; ändern unter /doris-editor/passwort.php). doris-valasek.ch/admin/ leitet dorthin weiter. Bearbeitbar sind die Seitentexte (Startseite, Über mich, Standpunkte-, Anlässe-, Medien- und Linkseite) und die Standpunkte-Beiträge in allen drei Sprachen, mit Fett, Kursiv und Links.
-- «Veröffentlichen» im Editor speichert direkt auf `main` (Server-Kopie `~/private/doris-cms-repo`, eigener Deploy-Key), danach lädt «Veröffentlichen» die Seite hoch (ca. 5 Minuten). Der Server schreibt nur in `quelle/inhalte/*.json`, `quelle/standpunkte/*.md` und `quelle/assets/bilder/`; Löschen ist abgeschaltet.
-- Dateien des Editors: `server/doris-editor/` (index.html wird mit `node server/doris-editor/baue-index.mjs` aus `quelle/inhalte/editor.mjs` erzeugt und von Hand nach flyingsales.ch/doris-editor/ hochgeladen). Welche Felder erscheinen, steht in `quelle/inhalte/felder.mjs` (nur mit Auftrag von Norman ändern).
+Wenn Doris einen Text, einen Standpunkt oder ein Bild darin ändern will: **nicht über GitHub arbeiten**, kein Branch, kein Pull Request. So geht es:
 
-## So laufen Änderungen ab (wichtig)
+1. **https://doris-valasek.ch/editor/** im Browser öffnen. Doris meldet sich selbst an (Benutzer `doris`). Nie nach dem Passwort fragen und es nie eintippen.
+2. Links «Seitentexte» oder «Standpunkte» wählen und die Seite öffnen.
+3. Text ändern, in Deutsch, Französisch und Italienisch.
+4. Doris die Änderung zeigen. Erst nach ihrem Ja auf «Veröffentlichen» klicken. Nach etwa 5 Minuten ist sie online.
+
+Alles Übrige in dieser Datei gilt nur für Umbauten (neue Seiten, Gestaltung, Anlässe, Technik).
+
+### Technik des Editors (für Norman)
+
+- Dateien: `server/editor/`. `editor.html` entsteht mit `node server/editor/baue-editor.mjs` aus `quelle/inhalte/editor.mjs`; die Felder stehen in `quelle/inhalte/felder.mjs` (nur mit Auftrag von Norman ändern). Danach von Hand nach `public_html/doris-valasek.ch/editor/` hochladen; die automatische Veröffentlichung lädt kein PHP hoch und löscht den Ordner nicht.
+- Vor jedem Hochladen: `node server/editor-werkzeug/pruefen.mjs` (braucht Docker, berührt weder GitHub noch den Server).
+- Geheimnisse liegen nur auf dem Server in `~/private/doris-editor/`: `config.php` (GitHub-Schlüssel, nur für dieses Repo), `benutzer.json`, `editor.log`.
+- Neuer Passwort-Link, 7 Tage gültig: `php ~/private/doris-editor/einladung.php doris`
+- Geschrieben wird nur in `quelle/inhalte/*.json`, `quelle/standpunkte/*.md` und `quelle/assets/bilder/`, direkt auf `main`. Löschen ist abgeschaltet. Alten Stand zurückholen: den betreffenden Eintrag auf GitHub rückgängig machen.
+
+## So laufen Umbauten ab
 
 1. Nie direkt auf `main` arbeiten. Für jede Änderung einen neuen Branch anlegen, z. B. `aenderung/foto-startseite`.
 2. Änderung machen, committen, pushen und einen **Pull Request** auf `main` eröffnen. Im Pull Request kurz auf Deutsch beschreiben, was geändert wurde und warum.
