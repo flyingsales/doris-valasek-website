@@ -323,6 +323,96 @@
       }
     },
     {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-aeschi-16/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-thomas-aeschi-2026-12-21",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Thomas Aeschi",
+      "start": "2026-12-21T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Gasthof Rössli",
+        "strasse": "Hammerstr. 2",
+        "plz": "6312",
+        "stadt": "Steinhausen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-aeschi-16/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 194.38,
+        "y": 68.23,
+        "lat": 47.19615,
+        "lon": 8.4862,
+        "kanton": "ZG",
+        "plz": "6312",
+        "ort": "Steinhausen",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Thomas Aeschi",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-christian-imark-und-nationalrat-remy-wyssmann-4/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-christian-imark-und-nationa-2026-12-22",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Christian Imark und Nationalrat Rémy Wyssmann",
+      "start": "2026-12-22T12:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Rösslitreppe Balsthal",
+        "strasse": "",
+        "plz": "4710",
+        "stadt": "Balsthal"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-christian-imark-und-nationalrat-remy-wyssmann-4/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 134.29,
+        "y": 55.5,
+        "lat": 47.31508,
+        "lon": 7.69377,
+        "kanton": "SO",
+        "plz": "4710",
+        "ort": "Balsthal",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Christian Imark",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Rémy Wyssmann",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp-so.ch/aktuell/termine/munzinger-gedenkmarsch/",
+        "https://www.svp-schwarzbubenland.ch/termine/munzinger-gedenkmarsch/"
+      ]
+    },
+    {
       "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalraetin-stefanie-heimgartner-und-nationalrat-thomas-burgherr-und-nationalrat-andreas-glarner-und-benjamin-giezendanner-und-nationalrat-christoph-r/",
       "slug": "svp-bi-de-luet-mit-nationalrat-alois-huber-und-nationalrae-2026-12-22",
       "status": "aktiv",
@@ -394,6 +484,137 @@
       ],
       "titel_eigen": true,
       "beschreibung_eigen": true
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-blocher-44/",
+      "slug": "svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-bloch-2026-12-28",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrätin Magdalena Martullo-Blocher",
+      "start": "2026-12-28T12:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Dorf Vella",
+        "strasse": "",
+        "plz": "7144",
+        "stadt": "Vella"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-blocher-44/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 247.5,
+        "y": 120.43,
+        "lat": 46.71818,
+        "lon": 9.17185,
+        "kanton": "GR",
+        "plz": "7144",
+        "ort": "Vella",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Magdalena Martullo-Blocher",
+          "rolle": "Nationalrätin"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-roman-buergi-und-nationalrat-marcel-dettling-und-staenderat-pirmin-schwander/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-roman-buergi-und-nationalra-2026-12-29",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Roman Bürgi und Nationalrat Marcel Dettling und Ständerat Pirmin Schwander",
+      "start": "2026-12-29T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Rest. Distel",
+        "strasse": "Mittlere Altmatt 12",
+        "plz": "6418",
+        "stadt": "Rothenthurm"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-roman-buergi-und-nationalrat-marcel-dettling-und-staenderat-pirmin-schwander/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 208.88,
+        "y": 78.37,
+        "lat": 47.10302,
+        "lon": 8.67541,
+        "kanton": "SZ",
+        "plz": "6418",
+        "ort": "Rothenthurm",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Roman Bürgi",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Marcel Dettling",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Pirmin Schwander",
+          "rolle": "Ständerat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-roman-hug-6/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-roman-hug-2026-12-30",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Roman Hug",
+      "start": "2026-12-30T12:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Schnapsmarkt",
+        "strasse": "",
+        "plz": "7130",
+        "stadt": "Ilanz"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-roman-hug-6/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 249.73,
+        "y": 114.24,
+        "lat": 46.77337,
+        "lon": 9.20279,
+        "kanton": "GR",
+        "plz": "7130",
+        "ort": "Ilanz",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Roman Hug",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-hitzkirch.ch/termine/neujahrsgruss-2027-svp-hitzkirch/",
@@ -527,6 +748,134 @@
       }
     },
     {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-franz-grueter-und-nationalraetin-vroni-thalmann-bieri-4/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-franz-grueter-und-nationalr-2027-01-05",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Franz Grüter und Nationalrätin Vroni Thalmann-Bieri",
+      "start": "2027-01-05T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant Fisch",
+        "strasse": "Hauptstrasse 9",
+        "plz": "6145",
+        "stadt": "Fischbach LU"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-franz-grueter-und-nationalraetin-vroni-thalmann-bieri-4/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 150.62,
+        "y": 73.51,
+        "lat": 47.15244,
+        "lon": 7.9083,
+        "kanton": "LU",
+        "plz": "6145",
+        "ort": "Fischbach LU",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Franz Grüter",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Vroni Thalmann-Bieri",
+          "rolle": "Nationalrätin"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "Türöffnung 19:00 Uhr",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-christian-imark-und-nationalrat-remy-wyssmann-3/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-christian-imark-und-nationa-2027-01-06",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Christian Imark und Nationalrat Rémy Wyssmann",
+      "start": "2027-01-06T18:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Fussgängerzone Olten und Solothurn"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-christian-imark-und-nationalrat-remy-wyssmann-3/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 122.09,
+        "y": 67.21,
+        "lat": 47.21,
+        "lon": 7.53228,
+        "kanton": "SO",
+        "plz": "4500",
+        "ort": "Solothurn",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Christian Imark",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Rémy Wyssmann",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-therese-schlaepfer-13/",
+      "slug": "svp-bi-de-luet-mit-nationalraetin-therese-schlaepfer-2027-01-06",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrätin Therese Schläpfer",
+      "start": "2027-01-06T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant Bahnhof",
+        "strasse": "",
+        "plz": "8444",
+        "stadt": "Henggart"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-therese-schlaepfer-13/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 208.6,
+        "y": 27.14,
+        "lat": 47.56375,
+        "lon": 8.68238,
+        "kanton": "ZH",
+        "plz": "8444",
+        "ort": "Henggart",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Therese Schläpfer",
+          "rolle": "Nationalrätin"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
       "id": "svp:svp-kriens.ch/termine/neujahrstreffen-svp-kriens/",
       "slug": "neujahrstreffen-svp-kriens-2027-01-06",
       "status": "aus",
@@ -559,6 +908,145 @@
         "ort": "Kriens",
         "genau": true
       }
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-stettler-10/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-thomas-stettler-2027-01-07",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Roland Rino Büchel und Nationalrat Benjamin Giezendanner",
+      "start": "2027-01-07T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant de la Balance",
+        "strasse": "",
+        "plz": "2345",
+        "stadt": "Les Breuleux"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-stettler-10/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 83.89,
+        "y": 65.77,
+        "lat": 47.22228,
+        "lon": 7.0279,
+        "kanton": "JU",
+        "plz": "2345",
+        "ort": "La Chaux-des-Breuleux",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Roland Rino Büchel",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Benjamin Giezendanner",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-christian-imark-11/",
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-roland-rino-buechel-und-nationalrat-benjamin-giezendanner/",
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-walter-gartmann-12/"
+      ]
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-michael-goette-24/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-michael-goette-2027-01-08",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Michael Götte",
+      "start": "2027-01-08T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Rössli Tufertschwil",
+        "strasse": "Tufertschwil 20",
+        "plz": "9604",
+        "stadt": "Lütisburg"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-michael-goette-24/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 239.6,
+        "y": 45.1,
+        "lat": 47.39714,
+        "lon": 9.08923,
+        "kanton": "SG",
+        "plz": "9604",
+        "ort": "Lütisburg",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Michael Götte",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "19:30 Uhr: Jahresrückblick des Präsidenten 20:00 Uhr: fakultatives Nachtessen (Fondue oder à la Carte) Ab ca. 21:00 Uhr: SVP bi de Lüt mit Nationalrat Michael Götte",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-nicolas-kolly-13/"
+      ]
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-manuel-strupler-und-nationalrat-michael-goette/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-manuel-strupler-und-nationa-2027-01-11",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Manuel Strupler und Nationalrat Michael Götte",
+      "start": "2027-01-11T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Stefan Wick AG",
+        "strasse": "Werkhofstrasse 6",
+        "plz": "9402",
+        "stadt": "Mörschwil"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-manuel-strupler-und-nationalrat-michael-goette/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 264.68,
+        "y": 36.78,
+        "lat": 47.46675,
+        "lon": 9.42409,
+        "kanton": "SG",
+        "plz": "9402",
+        "ort": "Mörschwil",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Manuel Strupler",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Michael Götte",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-thalwil.ch/termine/neujahrsempfang-svp-thalwil-und-friends/",
@@ -605,30 +1093,18 @@
       "online": false,
       "quelle_url": "https://www.svp-sz.ch/aktuell/termine/oeffentlicher-informationsabend-zum-vertragspaket-eu-schweiz/",
       "kategorie": "eu",
-      "rednerinnen": [
-        {
-          "name": "Benjamin Giezendanner",
-          "rolle": "Nationalrat"
-        },
-        {
-          "name": "Franz Grüter",
-          "rolle": "Nationalrat"
-        },
-        {
-          "name": "Gregor Rutz",
-          "rolle": "Nationalrat"
-        }
-      ],
+      "rednerinnen": [],
       "veranstalter": {
         "name": "SVP Kanton Schwyz",
         "url": "https://www.svp-sz.ch/"
       },
       "beschreibung": "",
       "quelle": "SVP Kanton Schwyz",
-      "prio": 4,
+      "prio": 3,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
-        "https://www.svp-morschach.ch/termine"
+        "https://www.svp-morschach.ch/termine",
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-gregor-rutz-und-nationalrat-franz-grueter-und-nationalrat-benjamin-giezendanner-2/"
       ],
       "geo": {
         "x": 222.36,
@@ -640,6 +1116,51 @@
         "ort": "Lachen SZ",
         "genau": true
       }
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-martin-haab-und-nationalrat-martin-huebscher/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-martin-haab-und-nationalrat-2027-01-12",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Martin Haab und Nationalrat Martin Hübscher",
+      "start": "2027-01-12T20:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Rigelhüsli",
+        "strasse": "",
+        "plz": "8906",
+        "stadt": "Bonstetten"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-martin-haab-und-nationalrat-martin-huebscher/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 193.01,
+        "y": 54.5,
+        "lat": 47.31977,
+        "lon": 8.47045,
+        "kanton": "ZH",
+        "plz": "8906",
+        "ort": "Bonstetten",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Martin Haab",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Martin Hübscher",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-thurgau.ch/aktuell/termine/svp-bi-de-luet-informationen-und-diskussionen-ueber-die-eu-vertraege/",
@@ -674,8 +1195,11 @@
       },
       "beschreibung": "",
       "quelle": "SVP Thurgau",
-      "prio": 4,
-      "gefunden_am": "2026-12-02"
+      "prio": 3,
+      "gefunden_am": "2026-12-02",
+      "weitere_quellen": [
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-pascal-schmid-6/"
+      ]
     },
     {
       "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag/",
@@ -703,6 +1227,47 @@
       "quelle": "SVP Obwalden",
       "prio": 4,
       "gefunden_am": "2026-12-02"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-michael-goette-23/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-michael-goette-2027-01-14",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Michael Götte",
+      "start": "2027-01-14T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Hafen-Treff",
+        "strasse": "Hauptstrasse 65",
+        "plz": "9323",
+        "stadt": "Steinach"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-michael-goette-23/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 265.63,
+        "y": 33,
+        "lat": 47.50047,
+        "lon": 9.43796,
+        "kanton": "SG",
+        "plz": "9323",
+        "ort": "Steinach",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Michael Götte",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-eschenbach-sg.ch/termine/neujahrsapero-svp-see-gaster/",
@@ -738,6 +1303,51 @@
       "prio": 5,
       "gefunden_am": "2026-12-02",
       "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-monika-rueegger-und-nationalrat-franz-grueter/",
+      "slug": "svp-bi-de-luet-mit-nationalraetin-monika-rueegger-und-nati-2027-01-14",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrätin Monika Rüegger und Nationalrat Franz Grüter",
+      "start": "2027-01-14T20:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant Metzgern",
+        "strasse": "",
+        "plz": "6060",
+        "stadt": "Sarnen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-monika-rueegger-und-nationalrat-franz-grueter/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 175.36,
+        "y": 101.41,
+        "lat": 46.89971,
+        "lon": 8.23082,
+        "kanton": "OW",
+        "plz": "6060",
+        "ort": "Ramersberg",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Monika Rüegger",
+          "rolle": "Nationalrätin"
+        },
+        {
+          "name": "Franz Grüter",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-bezirk-dietikon.ch/termine/albisgueetlitagung/",
@@ -933,6 +1543,181 @@
       "anmeldung_pdf": true
     },
     {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-markus-schnyder-13/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-markus-schnyder-2027-01-15",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Markus Schnyder",
+      "start": "2027-01-15T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Gipserhütte 10",
+        "strasse": "",
+        "plz": "8755",
+        "stadt": "Ennenda"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-markus-schnyder-13/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 239.61,
+        "y": 85.27,
+        "lat": 47.03587,
+        "lon": 9.07822,
+        "kanton": "GL",
+        "plz": "8755",
+        "ort": "Ennenda",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Markus Schnyder",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-remy-wyssmann-6/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-remy-wyssmann-2027-01-16",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Rémy Wyssmann",
+      "start": "2027-01-16T09:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Metzgerei Ruf",
+        "strasse": "",
+        "plz": "4654",
+        "stadt": "Lostorf"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-remy-wyssmann-6/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 153.33,
+        "y": 47.74,
+        "lat": 47.38407,
+        "lon": 7.94624,
+        "kanton": "SO",
+        "plz": "4654",
+        "ort": "Lostorf",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Rémy Wyssmann",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-bruno-walliser-und-nationalrat-martin-huebscher/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-bruno-walliser-und-national-2027-01-17",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Bruno Walliser und Nationalrat Martin Hübscher",
+      "start": "2027-01-17T10:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "TCS Parkplatz Gibswil",
+        "strasse": "",
+        "plz": "8636",
+        "stadt": "Hinwil"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-bruno-walliser-und-nationalrat-martin-huebscher/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 226.63,
+        "y": 58.56,
+        "lat": 47.2784,
+        "lon": 8.91407,
+        "kanton": "ZH",
+        "plz": "8636",
+        "ort": "Wald ZH",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Bruno Walliser",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Martin Hübscher",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-hurter-3/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-thomas-hurter-2027-01-18",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Marcel Dettling und Nationalrat Erich Hess",
+      "start": "2027-01-18T20:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant zum alten Schützenhaus",
+        "strasse": "",
+        "plz": "8200",
+        "stadt": "Schaffhausen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-hurter-3/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 204.76,
+        "y": 11.66,
+        "lat": 47.70355,
+        "lon": 8.63458,
+        "kanton": "SH",
+        "plz": "8200",
+        "ort": "Schaffhausen",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Marcel Dettling",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Erich Hess",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-marcel-dettling-und-nationalrat-erich-hess/"
+      ]
+    },
+    {
       "id": "bezirk-svp-andelfingen-ch:2027-01-20:neujahrsessen",
       "slug": "neujahrsessen-2027-01-20",
       "status": "aus",
@@ -967,6 +1752,50 @@
       }
     },
     {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-matter-33/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-thomas-matter-2027-01-21",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Martin Hübscher",
+      "start": "2027-01-21T18:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Neujahrshöck SVP Meilen",
+        "strasse": "",
+        "plz": "8706",
+        "stadt": "Meilen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-matter-33/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 206.25,
+        "y": 59.56,
+        "lat": 47.27252,
+        "lon": 8.64454,
+        "kanton": "ZH",
+        "plz": "8706",
+        "ort": "Meilen",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Martin Hübscher",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-martin-huebscher-30/"
+      ]
+    },
+    {
       "id": "svp:svp-fr.ch/aktuell/termine/neujahrsanlass-svp-freiburg/",
       "slug": "neujahrsanlass-svp-freiburg-2027-01-22",
       "status": "aus",
@@ -998,6 +1827,47 @@
         "https://www.svp-sense.ch/termine/neujahrsanlass-svp-freiburg/"
       ],
       "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-nina-fehr-duesel-16/",
+      "slug": "svp-bi-de-luet-mit-nationalraetin-nina-fehr-duesel-2027-01-22",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrätin Nina Fehr Düsel",
+      "start": "2027-01-22T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Cafe Montanari",
+        "strasse": "Dorfstrasse 17",
+        "plz": "8620",
+        "stadt": "Wetzikon ZH"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-nina-fehr-duesel-16/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 217.39,
+        "y": 53.58,
+        "lat": 47.32467,
+        "lon": 8.79318,
+        "kanton": "ZH",
+        "plz": "8620",
+        "ort": "Wetzikon ZH",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Nina Fehr Düsel",
+          "rolle": "Nationalrätin"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "Fondue-Abend mit NR Nina Fehr Düsel und den Kantonsratskandidaten",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-lu.ch/termine/wahlveranstaltung-mit-podium/",
@@ -1078,6 +1948,186 @@
       "programm_eigen": true
     },
     {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-christian-imark-10/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-christian-imark-2027-01-22",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Thomas de Courten und Nationalrätin Sandra Sollberger",
+      "start": "2027-01-22T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant alte Reithalle",
+        "strasse": "",
+        "plz": "3600",
+        "stadt": "Thun"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-christian-imark-10/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 129.3,
+        "y": 117.79,
+        "lat": 46.75488,
+        "lon": 7.62584,
+        "kanton": "BE",
+        "plz": "3600",
+        "ort": "Thun",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Sandra Sollberger",
+          "rolle": "Nationalrätin"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-nicolas-kolly-und-nationalrat-pierre-andre-page/",
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-thomas-de-courten-und-nationalraetin-sandra-sollberger-6/"
+      ]
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-jacques-nicolet-und-nationalrat-yvan-pahud/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-jacques-nicolet-und-nationa-2027-01-24",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Jacques Nicolet und Nationalrat Yvan Pahud",
+      "start": "2027-01-24T12:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Grande Salle",
+        "strasse": "",
+        "plz": "1426",
+        "stadt": "Concise"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-jacques-nicolet-und-nationalrat-yvan-pahud/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 60.24,
+        "y": 106.64,
+        "lat": 46.85308,
+        "lon": 6.72063,
+        "kanton": "VD",
+        "plz": "1426",
+        "ort": "Concise",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Jacques Nicolet",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Yvan Pahud",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-gregor-rutz-und-nationalrat-franz-grueter-und-nationalrat-benjamin-giezendanner/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-gregor-rutz-und-nationalrat-2027-01-25",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Gregor Rutz und Nationalrat Franz Grüter und Nationalrat Benjamin Giezendanner",
+      "start": "2027-01-25T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant zum Doktorhaus",
+        "strasse": "Alte Winterthurerstrasse 31",
+        "plz": "8304",
+        "stadt": "Wallisellen"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-gregor-rutz-und-nationalrat-franz-grueter-und-nationalrat-benjamin-giezendanner/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 202.25,
+        "y": 43.63,
+        "lat": 47.41635,
+        "lon": 8.59477,
+        "kanton": "ZH",
+        "plz": "8304",
+        "ort": "Wallisellen",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Gregor Rutz",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Franz Grüter",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Benjamin Giezendanner",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-mike-egger-10/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-mike-egger-2027-01-26",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Mike Egger",
+      "start": "2027-01-26T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Bernegger Holzbau",
+        "strasse": "",
+        "plz": "9472",
+        "stadt": "Grabs"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-mike-egger-10/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 267.13,
+        "y": 68.53,
+        "lat": 47.1807,
+        "lon": 9.4458,
+        "kanton": "SG",
+        "plz": "9472",
+        "ort": "Grabs",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Mike Egger",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
       "id": "svp:svp-lu.ch/termine/eu-anlass/",
       "slug": "eu-anlass-2027-01-27",
       "status": "aktiv",
@@ -1106,10 +2156,11 @@
       },
       "beschreibung": "Öffentlicher Anlass der SVP Kanton Luzern zum Vertragspaket zwischen der Schweiz und der EU, mit Nationalrätin Magdalena Martullo-Blocher und Nationalrat Franz Grüter.",
       "quelle": "SVP Kanton Luzern",
-      "prio": 4,
+      "prio": 3,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
-        "https://www.svp-sempach.ch/termine/eu-anlass/"
+        "https://www.svp-sempach.ch/termine/eu-anlass/",
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-blocher-und-nationalrat-franz-grueter/"
       ],
       "geo": {
         "x": 165.83,
@@ -1123,6 +2174,47 @@
       },
       "rednerinnen_eigen": true,
       "beschreibung_eigen": true
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-blocher-41/",
+      "slug": "svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-bloch-2027-01-28",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrätin Magdalena Martullo-Blocher",
+      "start": "2027-01-28T18:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Autocity Emil Frey Zürich Nord",
+        "strasse": "",
+        "plz": "8050",
+        "stadt": "Zürich"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-blocher-41/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 199.07,
+        "y": 44.34,
+        "lat": 47.41043,
+        "lon": 8.55257,
+        "kanton": "ZH",
+        "plz": "8050",
+        "ort": "Zürich",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Magdalena Martullo-Blocher",
+          "rolle": "Nationalrätin"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-bezirk-dietikon.ch/termine/svp-bi-de-lueuet/",
@@ -1159,6 +2251,50 @@
       }
     },
     {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-ernst-wandfluh-11/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-ernst-wandfluh-2027-01-29",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Sylvain Freymond",
+      "start": "2027-01-29T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant alte Reithalle",
+        "strasse": "",
+        "plz": "3600",
+        "stadt": "Thun"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-ernst-wandfluh-11/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 129.3,
+        "y": 117.79,
+        "lat": 46.75488,
+        "lon": 7.62584,
+        "kanton": "BE",
+        "plz": "3600",
+        "ort": "Thun",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Sylvain Freymond",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-sylvain-freymond/"
+      ]
+    },
+    {
       "id": "svp:svp.ch/aktuell/termine/delegiertenversammlung-der-svp-schweiz-vom-30-januar-2027/",
       "slug": "delegiertenversammlung-der-svp-schweiz-vom-30-januar-2027-2027-01-30",
       "status": "aus",
@@ -1181,6 +2317,133 @@
       ],
       "kategorie": "weitere",
       "geo": null
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-martin-huebscher-29/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-martin-huebscher-2027-01-30",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Martin Hübscher",
+      "start": "2027-01-30T14:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Ziegelhütte Hüttenkopfstrasse 83",
+        "strasse": "",
+        "plz": "8051",
+        "stadt": "Zürich"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-martin-huebscher-29/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 201.13,
+        "y": 45.02,
+        "lat": 47.40398,
+        "lon": 8.57973,
+        "kanton": "ZH",
+        "plz": "8051",
+        "ort": "Zürich",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Martin Hübscher",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-mauro-tuena-25/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-mauro-tuena-2027-02-03",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Mauro Tuena",
+      "start": "2027-02-03T19:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant Schwert",
+        "strasse": "",
+        "plz": "8477",
+        "stadt": "Oberstammheim"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-mauro-tuena-25/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 217.2,
+        "y": 19.33,
+        "lat": 47.63272,
+        "lon": 8.79848,
+        "kanton": "ZH",
+        "plz": "8477",
+        "ort": "Oberstammheim",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Mauro Tuena",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-lukas-reimann-und-nationalrat-erich-vontobel/",
+      "slug": "svp-bi-de-luet-mit-nationalrat-lukas-reimann-und-nationalr-2027-02-04",
+      "status": "aktiv",
+      "titel": "SVP bi de Lüt mit Nationalrat Lukas Reimann und Nationalrat Erich Vontobel",
+      "start": "2027-02-04T20:00:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Mülisaal",
+        "strasse": "Hegifeldstrasse 6",
+        "plz": "8404",
+        "stadt": "Winterthur"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-lukas-reimann-und-nationalrat-erich-vontobel/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 213.83,
+        "y": 31.05,
+        "lat": 47.52781,
+        "lon": 8.75105,
+        "kanton": "ZH",
+        "plz": "8404",
+        "ort": "Reutlingen (Winterthur)",
+        "genau": true
+      },
+      "rednerinnen": [
+        {
+          "name": "Lukas Reimann",
+          "rolle": "Nationalrat"
+        },
+        {
+          "name": "Erich Vontobel",
+          "rolle": "Nationalrat"
+        }
+      ],
+      "veranstalter": {
+        "name": "SVP Schweiz",
+        "url": "https://www.svp.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Schweiz",
+      "prio": 3,
+      "gefunden_am": "2026-12-21"
     },
     {
       "id": "svp:svp-lu.ch/termine/aschermittwoch2027/",
@@ -1230,9 +2493,43 @@
       "beschreibung_eigen": true
     },
     {
+      "id": "svp:svp-bezirk-winterthur.ch/termine/podium-elsau-mit-martin-huebscher-und-martin-huber/",
+      "slug": "podium-elsau-mit-martin-huebscher-und-martin-huber-2027-02-22",
+      "status": "aktiv",
+      "titel": "Podium Elsau mit Martin Hübscher und Martin Huber",
+      "start": "2027-02-22",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-winterthur.ch/termine/podium-elsau-mit-martin-huebscher-und-martin-huber/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 217.66,
+        "y": 33.92,
+        "lat": 47.50143,
+        "lon": 8.80121,
+        "kanton": "ZH",
+        "plz": "8352",
+        "ort": "Elsau",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Winterthur",
+        "url": "https://svp-bezirk-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp-wiesendangen.ch/termine/podium-elsau-mit-martin-huebscher-und-martin-huber/"
+      ]
+    },
+    {
       "id": "svp:svp-bezirk-winterthur.ch/termine/podium-in-neftenbach/",
       "slug": "podium-in-neftenbach-2027-02-24",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "Podium in Neftenbach",
       "start": "2027-02-24T20:00:00+01:00",
       "ende": null,
@@ -1263,7 +2560,8 @@
         "plz": "8413",
         "ort": "Neftenbach",
         "genau": true
-      }
+      },
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-bezirkbuelach.ch/aktuell/termine/mobilisierungsanlass-svp-kanton-zuerich/",
@@ -1332,7 +2630,7 @@
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga/",
       "slug": "svp-an-der-wohga-2027-03-04",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der WOHGA",
       "start": "2027-03-04",
       "ende": null,
@@ -1360,12 +2658,43 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-bezirk-winterthur.ch/termine/stand-an-der-woga/",
+      "slug": "stand-an-der-woga-2027-03-04",
+      "status": "aktiv",
+      "titel": "Stand an der WOGA",
+      "start": "2027-03-04",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-winterthur.ch/termine/stand-an-der-woga/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Winterthur",
+        "url": "https://svp-bezirk-winterthur.ch/"
+      },
+      "beschreibung": "Donnerstag bis Sonntag",
+      "quelle": "SVP Bezirk Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp-wiesendangen.ch/termine/stand-an-der-woga/"
+      ]
     },
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga-2/",
       "slug": "svp-an-der-wohga-2027-03-05",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der WOHGA",
       "start": "2027-03-05",
       "ende": null,
@@ -1393,12 +2722,13 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga-3/",
       "slug": "svp-an-der-wohga-2027-03-06",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der WOHGA",
       "start": "2027-03-06",
       "ende": null,
@@ -1426,12 +2756,13 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-wohga-4/",
       "slug": "svp-an-der-wohga-2027-03-07",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der WOHGA",
       "start": "2027-03-07",
       "ende": null,
@@ -1459,7 +2790,8 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-bezirk-dietikon.ch/termine/prof-frank-urbaniok/",
@@ -1488,6 +2820,36 @@
       "prio": 5,
       "gefunden_am": "2026-12-02",
       "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-bezirk-winterthur.ch/termine/wahlpodium-zell/",
+      "slug": "wahlpodium-zell-2027-03-15",
+      "status": "aktiv",
+      "titel": "Wahlpodium Zell",
+      "start": "2027-03-15T20:00:00+01:00",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-bezirk-winterthur.ch/termine/wahlpodium-zell/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 205.59,
+        "y": 42.61,
+        "kanton": "ZH",
+        "genau": false
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Bezirk Winterthur",
+        "url": "https://svp-bezirk-winterthur.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Bezirk Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-21",
+      "weitere_quellen": [
+        "https://www.svp-wiesendangen.ch/termine/wahlpodium-zell/"
+      ]
     },
     {
       "id": "svp:svp-pfaeffikon.ch/termine/podiumsveranstaltung/",
@@ -2232,7 +3594,7 @@
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet/",
       "slug": "svp-an-der-toessemer-dorfet-2027-08-20",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der Tössemer Dorfet",
       "start": "2027-08-20",
       "ende": null,
@@ -2254,12 +3616,13 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet-2/",
       "slug": "svp-an-der-toessemer-dorfet-2027-08-21",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der Tössemer Dorfet",
       "start": "2027-08-21",
       "ende": null,
@@ -2281,7 +3644,8 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-kriens.ch/termine/sommerevent-svp-kriens/",
@@ -2320,7 +3684,7 @@
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-toessemer-dorfet-3/",
       "slug": "svp-an-der-toessemer-dorfet-2027-08-22",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der Tössemer Dorfet",
       "start": "2027-08-22",
       "ende": null,
@@ -2342,7 +3706,8 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-3/",
@@ -2455,7 +3820,7 @@
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-4/",
       "slug": "svp-an-der-seemer-dorfet-2027-09-03",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der Seemer Dorfet",
       "start": "2027-09-03",
       "ende": null,
@@ -2477,7 +3842,8 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-dietlikon.ch/termine/sternmarsch-svp-sektionen-hardwaldgemeinden-2/",
@@ -2503,7 +3869,7 @@
         "name": "SVP Dietlikon",
         "url": "https://svp-dietlikon.ch/"
       },
-      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: &#x6b;on&#x74;ak&#x74;@s&#x76;p-&#x64;ie&#x74;li&#x6b;on&#x2e;ch",
+      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: k&#x6f;&#x6e;ta&#x6b;t@&#x73;&#x76;p&#x2d;&#x64;ie&#x74;li&#x6b;&#x6f;n&#x2e;&#x63;h",
       "quelle": "SVP Dietlikon",
       "prio": 5,
       "gefunden_am": "2026-12-02",
@@ -2512,7 +3878,7 @@
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-3/",
       "slug": "svp-an-der-seemer-dorfet-2027-09-04",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der Seemer Dorfet",
       "start": "2027-09-04",
       "ende": null,
@@ -2534,12 +3900,13 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-winterthur.ch/termine/svp-an-der-seemer-dorfet-2/",
       "slug": "svp-an-der-seemer-dorfet-2027-09-05",
-      "status": "aktiv",
+      "status": "aus",
       "titel": "SVP an der Seemer Dorfet",
       "start": "2027-09-05",
       "ende": null,
@@ -2561,7 +3928,8 @@
       "beschreibung": "",
       "quelle": "SVP Winterthur",
       "prio": 5,
-      "gefunden_am": "2026-12-14"
+      "gefunden_am": "2026-12-14",
+      "ausgeblendet_grund": "Regel: gesellig/intern"
     },
     {
       "id": "svp:svp-lu.ch/termine/sempachertag-traditioneller-parteianlass/",
@@ -2836,5 +4204,5 @@
       ]
     }
   ],
-  "zuletzt_geholt": "2026-12-15T00:09:03.015Z"
+  "zuletzt_geholt": "2026-12-21T14:03:00.919Z"
 }
