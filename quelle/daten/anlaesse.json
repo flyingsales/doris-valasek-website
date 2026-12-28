@@ -1993,6 +1993,45 @@
       ]
     },
     {
+      "id": "svp:svp-lu.ch/termine/bauen-ausserhalb-der-bauzone/",
+      "slug": "bauen-ausserhalb-der-bauzone-2027-01-22",
+      "status": "aktiv",
+      "titel": "Bauen ausserhalb der Bauzone",
+      "start": "2027-01-22T19:30:00+01:00",
+      "ende": null,
+      "ort": {
+        "name": "Restaurant Port, Entlebuch"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-lu.ch/termine/bauen-ausserhalb-der-bauzone/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 162.81,
+        "y": 91.09,
+        "lat": 46.99352,
+        "lon": 8.06712,
+        "kanton": "LU",
+        "plz": "6162",
+        "ort": "Entlebuch",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Kanton Luzern",
+        "url": "https://www.svp-lu.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Kanton Luzern",
+      "prio": 4,
+      "gefunden_am": "2026-12-28",
+      "weitere_quellen": [
+        "https://www.svp-wahlkreisentlebuch.ch/termine/bauen-ausserhalb-der-bauzone/",
+        "https://www.svp-wahlkreisluzernland.ch/termine/bauen-ausserhalb-der-bauzone/",
+        "https://www.svp-wahlkreissursee.ch/termine/bauen-ausserhalb-der-bauzone/",
+        "https://www.svp-wahlkreiswillisau.ch/aktuell/termine/bauen-ausserhalb-der-bauzone/"
+      ]
+    },
+    {
       "id": "svp:svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalrat-jacques-nicolet-und-nationalrat-yvan-pahud/",
       "slug": "svp-bi-de-luet-mit-nationalrat-jacques-nicolet-und-nationa-2027-01-24",
       "status": "aktiv",
@@ -2144,10 +2183,6 @@
         {
           "name": "Magdalena Martullo-Blocher",
           "rolle": "Nationalrätin"
-        },
-        {
-          "name": "Franz Grüter",
-          "rolle": "Nationalrat"
         }
       ],
       "veranstalter": {
@@ -2156,11 +2191,14 @@
       },
       "beschreibung": "Öffentlicher Anlass der SVP Kanton Luzern zum Vertragspaket zwischen der Schweiz und der EU, mit Nationalrätin Magdalena Martullo-Blocher und Nationalrat Franz Grüter.",
       "quelle": "SVP Kanton Luzern",
-      "prio": 3,
+      "prio": 2,
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
         "https://www.svp-sempach.ch/termine/eu-anlass/",
-        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-blocher-und-nationalrat-franz-grueter/"
+        "https://www.svp.ch/aktuell/termine/svp-bi-de-luet-mit-nationalraetin-magdalena-martullo-blocher-und-nationalrat-franz-grueter/",
+        "https://unterwerfungsvertrag.ch/aktuelles/veranstaltung/nichts-mehr-zu-sagen-unterwerfen-zahlen/",
+        "https://www.svp.ch/aktuell/termine/oeffentlicher-informationsanlass-zum-eu-vertragspaket-mit-nationalraetin-magdalena-martullo-blocher/",
+        "https://www.svp-nw.ch/termine/oeffentlicher-informationsanlass-zum-eu-vertragspaket/"
       ],
       "geo": {
         "x": 165.83,
@@ -2215,6 +2253,37 @@
       "quelle": "SVP Schweiz",
       "prio": 3,
       "gefunden_am": "2026-12-21"
+    },
+    {
+      "id": "svp:svp-zuerich.ch/aktuell/termine/stadt-zuerich-wahlauftakt-2/",
+      "slug": "stadt-zuerich-wahlauftakt-2027-01-28",
+      "status": "aktiv",
+      "titel": "Stadt Zürich: Wahlauftakt",
+      "start": "2027-01-28T18:00:00+01:00",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-zuerich.ch/aktuell/termine/stadt-zuerich-wahlauftakt-2/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 194.26,
+        "y": 45.86,
+        "lat": 47.39733,
+        "lon": 8.48849,
+        "kanton": "ZH",
+        "plz": "8064",
+        "ort": "Zürich",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Kanton Zürich",
+        "url": "https://www.svp-zuerich.ch/"
+      },
+      "beschreibung": "Emil Frey AG, Thurgauerstrasse 35, Zürich-Oerlikon. Weitere Informationen folgen.",
+      "quelle": "SVP Kanton Zürich",
+      "prio": 4,
+      "gefunden_am": "2026-12-28"
     },
     {
       "id": "svp:svp-bezirk-dietikon.ch/termine/svp-bi-de-lueuet/",
@@ -2520,10 +2589,11 @@
       },
       "beschreibung": "",
       "quelle": "SVP Bezirk Winterthur",
-      "prio": 5,
+      "prio": 4,
       "gefunden_am": "2026-12-21",
       "weitere_quellen": [
-        "https://www.svp-wiesendangen.ch/termine/podium-elsau-mit-martin-huebscher-und-martin-huber/"
+        "https://www.svp-wiesendangen.ch/termine/podium-elsau-mit-martin-huebscher-und-martin-huber/",
+        "https://www.svp-zuerich.ch/aktuell/termine/bezirk-winterthur-elsau-podium/"
       ]
     },
     {
@@ -2689,6 +2759,40 @@
       "gefunden_am": "2026-12-21",
       "weitere_quellen": [
         "https://www.svp-wiesendangen.ch/termine/stand-an-der-woga/"
+      ]
+    },
+    {
+      "id": "svp:svp-zuerich.ch/aktuell/termine/bezirk-affoltern-bonstetten-referat-von-prof-dr-urbaniok/",
+      "slug": "bezirk-affoltern-bonstetten-referat-von-prof-dr-urbaniok-2027-03-04",
+      "status": "aktiv",
+      "titel": "Bezirk Affoltern / Bonstetten: Referat von Prof. Dr. Urbaniok",
+      "start": "2027-03-04T19:30:00+01:00",
+      "ende": null,
+      "ort": null,
+      "online": false,
+      "quelle_url": "https://www.svp-zuerich.ch/aktuell/termine/bezirk-affoltern-bonstetten-referat-von-prof-dr-urbaniok/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 193.01,
+        "y": 54.5,
+        "lat": 47.31977,
+        "lon": 8.47045,
+        "kanton": "ZH",
+        "plz": "8906",
+        "ort": "Bonstetten",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Kanton Zürich",
+        "url": "https://www.svp-zuerich.ch/"
+      },
+      "beschreibung": "Referat von Prof. Dr. Urbaniok unter dem Titel „Schattenseiten der Migration“, Gemeindesaal, Am Rainli 4, Bonstetten. Ticket für 10 Franken bei Eventfrog erhältlich.",
+      "quelle": "SVP Kanton Zürich",
+      "prio": 4,
+      "gefunden_am": "2026-12-28",
+      "weitere_quellen": [
+        "https://www.svp-bezirk-affoltern.ch/termine/bezirk-affoltern-bonstetten-referat-von-prof-dr-urbaniok/"
       ]
     },
     {
@@ -3121,6 +3225,39 @@
       }
     },
     {
+      "id": "svp:svp-wald.ch/termine/wahltreff-svp-bezirk-hinwil/",
+      "slug": "wahltreff-svp-bezirk-hinwil-2027-04-04",
+      "status": "aktiv",
+      "titel": "Wahltreff SVP Bezirk Hinwil",
+      "start": "2027-04-04T16:00:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Urs Blaser, Erlosenhof Hinwil"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-wald.ch/termine/wahltreff-svp-bezirk-hinwil/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 221.42,
+        "y": 56.29,
+        "lat": 47.29965,
+        "lon": 8.84572,
+        "kanton": "ZH",
+        "plz": "8340",
+        "ort": "Hinwil",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Wald",
+        "url": "https://svp-wald.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Wald",
+      "prio": 5,
+      "gefunden_am": "2026-12-28"
+    },
+    {
       "id": "svp:svp-ow.ch/termine/anlass-zum-eu-unterwerfungsvertrag-2/",
       "slug": "anlass-zum-eu-unterwerfungsvertrag-2027-04-22",
       "status": "aktiv",
@@ -3220,6 +3357,39 @@
       "weitere_quellen": [
         "https://www.udc.ch/actualites/agenda/udc-proche-de-vous-avec-le-conseiller-national-paolo-pamini-12/"
       ]
+    },
+    {
+      "id": "svp:svp-winterthur.ch/termine/go-kart-race/",
+      "slug": "vollgas-fuer-winterthur-svp-go-kart-race-2027-04-26",
+      "status": "aktiv",
+      "titel": "Vollgas für Winterthur - SVP Go-Kart-Race",
+      "start": "2027-04-26",
+      "ende": null,
+      "ort": {
+        "name": "Tempodrom, Steigstrasse 5, Winterthur"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-winterthur.ch/termine/go-kart-race/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 215.69,
+        "y": 33.5,
+        "lat": 47.50553,
+        "lon": 8.77514,
+        "kanton": "ZH",
+        "plz": "8409",
+        "ort": "Winterthur",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Winterthur",
+        "url": "https://svp-winterthur.ch/"
+      },
+      "beschreibung": "Abends. Anmeldung nötig. Weitere Informationen folgen.",
+      "quelle": "SVP Winterthur",
+      "prio": 5,
+      "gefunden_am": "2026-12-28"
     },
     {
       "id": "svp:svp-bern.ch/aktuell/termine/bea-5/",
@@ -3505,7 +3675,8 @@
         "https://www.svp-wahlkreisluzernland.ch/termine/eu-anlass-in-perlen/",
         "https://www.svp-wahlkreissursee.ch/termine/eu-anlass-in-perlen/",
         "https://www.svp-wahlkreiswillisau.ch/aktuell/termine/eu-anlass-in-perlen/",
-        "https://unterwerfungsvertrag.ch/aktuelles/veranstaltung/oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-nationalrat-franz-grueter/"
+        "https://unterwerfungsvertrag.ch/aktuelles/veranstaltung/oeffentlicher-informationsabend-zum-eu-vertragspaket-schweiz-mit-nationalrat-franz-grueter/",
+        "https://www.svp-zug.ch/termine/eu-unterwerfungsvertrag-was-kommt-auf-die-schweiz-zu/"
       ],
       "prio": 2
     },
@@ -3760,7 +3931,8 @@
       "gefunden_am": "2026-12-02",
       "weitere_quellen": [
         "https://www.svp-gr.ch/aktuell/termine/wahlauftakt-svp-ch/",
-        "https://www.svp-ow.ch/termine/nationaler-wahlauftakt-der-svp-schweiz/"
+        "https://www.svp-ow.ch/termine/nationaler-wahlauftakt-der-svp-schweiz/",
+        "https://www.svp-pfaeffikon.ch/termine/wahlauftakt-svp-kanton-zuerich/"
       ],
       "geo": {
         "x": 179.1,
@@ -3869,7 +4041,7 @@
         "name": "SVP Dietlikon",
         "url": "https://svp-dietlikon.ch/"
       },
-      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: k&#x6f;&#x6e;ta&#x6b;t@&#x73;&#x76;p&#x2d;&#x64;ie&#x74;li&#x6b;&#x6f;n&#x2e;&#x63;h",
+      "beschreibung": "Abmarsch: 18.00 Uhr\nStart Veranstaltung beim Turm: 19.00 Uhr\nWeitere Infos: &#x6b;on&#x74;&#x61;kt&#x40;sv&#x70;&#x2d;di&#x65;tl&#x69;&#x6b;on&#x2e;&#x63;h",
       "quelle": "SVP Dietlikon",
       "prio": 5,
       "gefunden_am": "2026-12-02",
@@ -3930,6 +4102,39 @@
       "prio": 5,
       "gefunden_am": "2026-12-14",
       "ausgeblendet_grund": "Regel: gesellig/intern"
+    },
+    {
+      "id": "svp:svp-wald.ch/termine/gipfeltreffen-in-baeretswil-ghoech/",
+      "slug": "gipfeltreffen-in-baeretswil-ghoech-2027-09-12",
+      "status": "aktiv",
+      "titel": "Gipfeltreffen in Bäretswil, Ghöch",
+      "start": "2027-09-12T09:30:00+02:00",
+      "ende": null,
+      "ort": {
+        "name": "Ghöch, Bäretswil"
+      },
+      "online": false,
+      "quelle_url": "https://www.svp-wald.ch/termine/gipfeltreffen-in-baeretswil-ghoech/",
+      "kategorie": "weitere",
+      "geo": {
+        "x": 222.25,
+        "y": 52.15,
+        "lat": 47.33675,
+        "lon": 8.85771,
+        "kanton": "ZH",
+        "plz": "8344",
+        "ort": "Bäretswil",
+        "genau": true
+      },
+      "rednerinnen": [],
+      "veranstalter": {
+        "name": "SVP Wald",
+        "url": "https://svp-wald.ch/"
+      },
+      "beschreibung": "",
+      "quelle": "SVP Wald",
+      "prio": 5,
+      "gefunden_am": "2026-12-28"
     },
     {
       "id": "svp:svp-lu.ch/termine/sempachertag-traditioneller-parteianlass/",
@@ -4204,5 +4409,5 @@
       ]
     }
   ],
-  "zuletzt_geholt": "2026-12-21T14:03:00.919Z"
+  "zuletzt_geholt": "2026-12-28T15:22:17.776Z"
 }
